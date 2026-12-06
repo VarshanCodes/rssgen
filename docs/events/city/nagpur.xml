@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Nagpur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Nagpur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/nagpur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Hack The Hardware</title>
+<link>https://techsnap.in/hackathons/hack-the-hardware-a545205c</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/hack-the-hardware-a545205c</guid>
+<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
+<dc:creator><![CDATA[St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur]]></dc:creator>
+<category>Hackathons</category>
+<category>Nagpur</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b053d34a3967_hack-the-hardware.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 – 20 Dec 2026 · Nagpur, Maharashtra · Hack The Hardware is a hackathon organised by St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur, listed on Unstop. Applications close on 11 Dec 2026.]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b053d34a3967_hack-the-hardware.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026 – 20 Dec 2026</li><li><b>📍 Where:</b> Nagpur, Maharashtra</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur</li></ul><p>Hack The Hardware is a hackathon organised by St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur, listed on Unstop. Applications close on 11 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/hack-the-hardware-a545205c">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b053d34a3967_hack-the-hardware.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b053d34a3967_hack-the-hardware.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b053d34a3967_hack-the-hardware.png"/>
+</item>
+</channel>
+</rss>

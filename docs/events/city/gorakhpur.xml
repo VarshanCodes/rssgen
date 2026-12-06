@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Gorakhpur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Gorakhpur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/gorakhpur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Mantrastra</title>
+<link>https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554</link>
+<guid isPermaLink="false">unstop:1810554</guid>
+<pubDate>Sat, 14 Nov 2026 10:59:06 GMT</pubDate>
+<dc:creator><![CDATA[Madan Mohan Malaviya University of Technology]]></dc:creator>
+<category>Hackathons</category>
+<category>Gorakhpur</category>
+<category>Uttar Pradesh</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af839ce4dcd4_1-800kb.jpeg" alt="" style="max-width:100%;height:auto"><br>14 Nov 2026 – 26 Dec 2026 · Gorakhpur, Uttar Pradesh · About the Competition MANTRASTRA is a three-round AI Engineering Competition designed to evaluate participants&#39; ability to understand, debug, develop, and optimise software using AI tools. The competition focuses on AI-assisted software engineering, code comprehension, and agentic development. Elig…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af839ce4dcd4_1-800kb.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Nov 2026 – 26 Dec 2026</li><li><b>📍 Where:</b> Gorakhpur, Uttar Pradesh</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Madan Mohan Malaviya University of Technology</li><li><b>⏳ Register by:</b> 20 Dec 2026</li><li><b>🏆 Prizes:</b> ₹12,000</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>About the Competition MANTRASTRA is a three-round AI Engineering Competition designed to evaluate participants&#39; ability to understand, debug, develop, and optimise software using AI tools. The competition focuses on AI-assisted software engineering, code comprehension, and agentic development. Eligibility &amp; Team Formation Open to students of all academic years from all colleges and universities. Team size: 2–4 members. Inter-college teams are allowed. Inter-specialisation and interdisciplinary teams are allowed. Each participant can register as a member of only one team. Registration is free and can be completed on Unstop. Competition Format The competition will consist of three rounds: Round 1: Build with AI Interested students will have the opportunity to attend an offline workshop covering Prompt Engineering, Git &amp; GitHub, and Agentic AI tools, followed by a quiz. Students who do not opt for the workshop will directly participate in an online quiz conducted through Unstop. The quiz will evaluate fundamental knowledge of AI, programming, software development, and related concepts. Use of AI tools or external AI assistance is strictly prohibited during the quiz. Participants must…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af839ce4dcd4_1-800kb.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af839ce4dcd4_1-800kb.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af839ce4dcd4_1-800kb.jpeg"/>
+</item>
+</channel>
+</rss>

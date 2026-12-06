@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Roorkee</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Roorkee</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/roorkee.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>DataForge || E-Summit&#39;27</title>
+<link>https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285</link>
+<guid isPermaLink="false">unstop:1832285</guid>
+<pubDate>Wed, 02 Dec 2026 16:46:44 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology Roorkee]]></dc:creator>
+<category>Hackathons</category>
+<category>Conferences &amp; Summits</category>
+<category>Roorkee</category>
+<category>Uttarakhand</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp" alt="" style="max-width:100%;height:auto"><br>4 Dec 2026 – 31 Jan 2027 · Roorkee, Uttarakhand (online + in person) · DATAFORGE 2027 is IIT Roorkee’s flagship AI/ML innovation challenge under E-Summit 2027, designed to turn curious minds into intelligent-solution creators. From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI pr…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 4 Dec 2026 – 31 Jan 2027</li><li><b>📍 Where:</b> Roorkee, Uttarakhand (online + in person)</li><li><b>🏷️ Category:</b> Hackathons, Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Indian Institute of Technology Roorkee</li><li><b>⏳ Register by:</b> 26 Dec 2026</li><li><b>🏆 Prizes:</b> ₹80,000</li><li><b>👥 Team:</b> 1–4 members</li></ul><p>DATAFORGE 2027 is IIT Roorkee’s flagship AI/ML innovation challenge under E-Summit 2027, designed to turn curious minds into intelligent-solution creators. From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI product development. DATAFORGE brings together coders, data scientists, ML engineers, and problem-solvers to push the limits of artificial intelligence. Across structured rounds—quiz, concept proposal, and an intense 24-hour on-ground finale—teams will tackle industry-grade challenges ranging from predictive analytics and generative AI to computer vision and NLP. With domain experts, mentorship, and the high-energy atmosphere of E-Summit’27, DATAFORGE is where India&#39;s brightest innovators gather to forge AI solutions that scale to real impact. Eligibility Criteria: Open to students from all colleges across India. Team size: 3-5 members. Participants from any discipline can join. Cross-college teams allowed. No prior AI/ML experience required — beginners welcome. One team leader must be designated. Rules: Each team must have 3-5 members with one registered team leader. Cross-discipline and…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp" length="0" type="image/webp"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp" medium="image" type="image/webp"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp"/>
+</item>
+</channel>
+</rss>

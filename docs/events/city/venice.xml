@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Venice</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Venice</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/venice.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>CPG Social at BevNET in Venice: Drinks for Consumer-Brand Founders, Investors and Operators</title>
+<link>https://techsnap.in/events/cpg-social-at-bevnet-in-venice-drinks-for-consumer-brand-founders-inve-d46c665e</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/cpg-social-at-bevnet-in-venice-drinks-for-consumer-brand-founders-inve-d46c665e</guid>
+<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
+<dc:creator><![CDATA[Lunr Capital and Kaizntree]]></dc:creator>
+<category>Other Events</category>
+<category>Venice</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ip/12068efe-4202-46a9-9acd-2ec76b689c76.png" alt="" style="max-width:100%;height:auto"><br>7 Dec 2026 · Venice · Free CPG Social in Venice, Los Angeles, Sun 6 Dec 2026, 4–6 pm PT: drinks and light bites for founders, investors and operators ahead of BevNET week.]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ip/12068efe-4202-46a9-9acd-2ec76b689c76.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 7 Dec 2026</li><li><b>📍 Where:</b> Venice</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Lunr Capital and Kaizntree</li></ul><p>Free CPG Social in Venice, Los Angeles, Sun 6 Dec 2026, 4–6 pm PT: drinks and light bites for founders, investors and operators ahead of BevNET week.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cpg-social-at-bevnet-in-venice-drinks-for-consumer-brand-founders-inve-d46c665e">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ip/12068efe-4202-46a9-9acd-2ec76b689c76.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ip/12068efe-4202-46a9-9acd-2ec76b689c76.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ip/12068efe-4202-46a9-9acd-2ec76b689c76.png"/>
+</item>
+</channel>
+</rss>

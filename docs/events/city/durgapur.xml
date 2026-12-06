@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Durgapur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Durgapur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/durgapur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Build with Google AI studio</title>
+<link>https://techsnap.in/events/build-with-google-ai-studio-2a73c92b</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-with-google-ai-studio-2a73c92b</guid>
+<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Bengal College of Engineering and Technology - Durgapur, India]]></dc:creator>
+<category>Workshops</category>
+<category>Durgapur</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QR6xbO0" alt="" style="max-width:100%;height:auto"><br>6 Dec 2026 – 13 Dec 2026 · Durgapur · Build with Google AI Studio is an AI-powered application development event organized by GDG On Campus BCET, exclusively for 1st and 2nd year students. The event aims to introduce participants to modern AI-assisted development tools and provide hands-on experience in transforming ideas into function…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QR6xbO0" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 6 Dec 2026 – 13 Dec 2026</li><li><b>📍 Where:</b> Durgapur</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus Bengal College of Engineering and Technology - Durgapur, India</li></ul><p>Build with Google AI Studio is an AI-powered application development event organized by GDG On Campus BCET, exclusively for 1st and 2nd year students. The event aims to introduce participants to modern AI-assisted development tools and provide hands-on experience in transforming ideas into functional web applications. The session will begin with an introduction to Google Stitch for AI-powered UI/UX design, followed by Google AI Studio for application development.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-with-google-ai-studio-2a73c92b">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QR6xbO0" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QR6xbO0" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QR6xbO0"/>
+</item>
+</channel>
+</rss>

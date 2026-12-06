@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Training &amp; FDPs — upcoming</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming training &amp; fdps in India and online</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/category/training.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>FDP - Design Thinking and Methodology Module</title>
+<link>https://techsnap.in/events/fdp-design-thinking-and-methodology-module-2ea2ae2b</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/fdp-design-thinking-and-methodology-module-2ea2ae2b</guid>
+<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
+<dc:creator><![CDATA[FOUNDATION FOR SCIENCE INNOVATION AND DEVELOPMENT]]></dc:creator>
+<category>Training &amp; FDPs</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/December/04/1796366101614-8c25f47f-e9aa-481d-8762-df2a0eb587f8.png" alt="" style="max-width:100%;height:auto"><br>7 Dec 2026 – 12 Dec 2026 · Bengaluru, Karnataka · FDP - Design Thinking and Methodology Module is an in-person event organised by FOUNDATION FOR SCIENCE INNOVATION AND DEVELOPMENT in Bangalore. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/December/04/1796366101614-8c25f47f-e9aa-481d-8762-df2a0eb587f8.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 7 Dec 2026 – 12 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Training &amp; FDPs</li><li><b>🏢 Organizer:</b> FOUNDATION FOR SCIENCE INNOVATION AND DEVELOPMENT</li></ul><p>FDP - Design Thinking and Methodology Module is an in-person event organised by FOUNDATION FOR SCIENCE INNOVATION AND DEVELOPMENT in Bangalore. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/fdp-design-thinking-and-methodology-module-2ea2ae2b">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://media.konfhub.com/event_poster/2026/December/04/1796366101614-8c25f47f-e9aa-481d-8762-df2a0eb587f8.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/December/04/1796366101614-8c25f47f-e9aa-481d-8762-df2a0eb587f8.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/December/04/1796366101614-8c25f47f-e9aa-481d-8762-df2a0eb587f8.png"/>
+</item>
+</channel>
+</rss>

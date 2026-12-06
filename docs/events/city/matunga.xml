@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Matunga</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Matunga</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/matunga.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Codathon</title>
+<link>https://unstop.com/hackathons/codathon-vortex-140-institute-of-chemical-technology-mumbai-1800622</link>
+<guid isPermaLink="false">unstop:1800622</guid>
+<pubDate>Mon, 23 Nov 2026 11:58:58 GMT</pubDate>
+<dc:creator><![CDATA[Institute of chemical technology, Mumbai]]></dc:creator>
+<category>Hackathons</category>
+<category>Matunga</category>
+<category>Maharashtra</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef54549b857_logo.jpeg" alt="" style="max-width:100%;height:auto"><br>18 Nov 2026 – 18 Dec 2026 · Matunga, Maharashtra · Event Overview: Codathon 14.0 brings a fresh, marine-inspired adventure designed to test creativity, logic, and problem-solving skills through light-hearted challenges. Instead of high-pressure competition, participants navigate interesting logical obstacles and surface with clever solutions. Philo…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef54549b857_logo.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Nov 2026 – 18 Dec 2026</li><li><b>📍 Where:</b> Matunga, Maharashtra</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Institute of chemical technology, Mumbai</li><li><b>⏳ Register by:</b> 18 Dec 2026</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>Event Overview: Codathon 14.0 brings a fresh, marine-inspired adventure designed to test creativity, logic, and problem-solving skills through light-hearted challenges. Instead of high-pressure competition, participants navigate interesting logical obstacles and surface with clever solutions. Philosophy: This event addresses a growing concern: many rely on LLMs to write code, which degenerates problem-solving skills and logical thinking. Programming has always been about integrating science, engineering, coding, logic, and willingness to struggle through ideas. We want to create a space where participants can genuinely test their abilities. Participation: Individual event only. Participants may bring their own laptops (optional). Lab computers might not have tools for every language.</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/codathon-vortex-140-institute-of-chemical-technology-mumbai-1800622">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef54549b857_logo.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef54549b857_logo.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef54549b857_logo.jpeg"/>
+</item>
+</channel>
+</rss>

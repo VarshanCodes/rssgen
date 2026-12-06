@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # "Run workflow" button in the Actions tab
   push:
     branches: [main]
-    paths: [accounts.txt, feeds.config.json, scripts/**, .github/workflows/hackathon-feed.yml] # rebuild when accounts/keywords change
+    paths: [accounts.txt, feeds.config.json, scripts/build-feed.js, .github/workflows/hackathon-feed.yml] # rebuild when accounts/keywords change
 
 permissions:
   contents: write

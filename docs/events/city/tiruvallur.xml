@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Tiruvallur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Tiruvallur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/tiruvallur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>DATAXSCAPE 2.0</title>
+<link>https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806</link>
+<guid isPermaLink="false">unstop:1834806</guid>
+<pubDate>Tue, 01 Dec 2026 07:09:13 GMT</pubDate>
+<dc:creator><![CDATA[Panimalar Engineering College (PEC), Chennai]]></dc:creator>
+<category>Hackathons</category>
+<category>Tiruvallur</category>
+<category>Tamil Nadu</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png" alt="" style="max-width:100%;height:auto"><br>30 Nov 2026 – 13 Dec 2026 · Tiruvallur, Tamil Nadu · Eligibility: Open to all UG/PG students in engineering disciplines Team size: 3–4 members Inter-college teams: Allowed Inter-specialization teams: Allowed Internet access: Permitted Judging Parameters: Data cleaning accuracy Analytical creativity Quality of insights Dashboard visualization Problem-…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 30 Nov 2026 – 13 Dec 2026</li><li><b>📍 Where:</b> Tiruvallur, Tamil Nadu</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Panimalar Engineering College (PEC), Chennai</li><li><b>⏳ Register by:</b> 13 Dec 2026</li><li><b>👥 Team:</b> 3–4 members</li></ul><p>Eligibility: Open to all UG/PG students in engineering disciplines Team size: 3–4 members Inter-college teams: Allowed Inter-specialization teams: Allowed Internet access: Permitted Judging Parameters: Data cleaning accuracy Analytical creativity Quality of insights Dashboard visualization Problem-solving &amp; consistency Machine learning Deep learning Computer vision Data transformation Rules: Each participant can join only one team. Plagiarism or code/dashboard copying is prohibited. Only permitted tools/software may be used. All submissions must respect deadlines. Jury&#39;s decision is final and binding. Offline presence at the venue is mandatory. Format: 24-hour datathon with multiple missions. Each mission provides a dataset + real-world challenge. Tasks include cleaning, analysis, visualization, ML, CV, DL and transformations. No eliminations: all teams play till the end. Live leaderboard tracks team progress. Cash prize for overall winners (first 3 prizes) + special categories. Cash Prizes: 1st prize: ₹75,000 2nd prize: ₹50,000 3rd prize: ₹30,000 Event Timeline: Registration deadline: December 13, 2026 Preliminary round: December 15, 2026 Finalist announcement: December 18, 2026…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png"/>
+</item>
+</channel>
+</rss>

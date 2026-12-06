@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Surat</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Surat</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/surat.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Scetathon 2.0</title>
+<link>https://unstop.com/hackathons/scetathon-20-sarvajanik-college-of-engineering-and-technology-scet-surat-1843198</link>
+<guid isPermaLink="false">unstop:1843198</guid>
+<pubDate>Sat, 05 Dec 2026 04:14:21 GMT</pubDate>
+<dc:creator><![CDATA[Sarvajanik College of Engineering and Technology (SCET), Surat]]></dc:creator>
+<category>Hackathons</category>
+<category>Surat</category>
+<category>Gujarat</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f8522e8c41_logo.png" alt="" style="max-width:100%;height:auto"><br>3 Dec 2026 – 26 Dec 2026 · Surat, Gujarat (online + in person) · Scetathon 2.0 – Important Instructions Welcome to Scetathon 2.0 – Make What’s Next! All event-related information, including: Eligibility criteria Themes and problem statements Rules and guidelines Round details and submission instructions Evaluation criteria Important dates and timelines is availa…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f8522e8c41_logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 3 Dec 2026 – 26 Dec 2026</li><li><b>📍 Where:</b> Surat, Gujarat (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Sarvajanik College of Engineering and Technology (SCET), Surat</li><li><b>⏳ Register by:</b> 26 Dec 2026</li><li><b>🏆 Prizes:</b> ₹30,000</li><li><b>👥 Team:</b> 3–5 members</li></ul><p>Scetathon 2.0 – Important Instructions Welcome to Scetathon 2.0 – Make What’s Next! All event-related information, including: Eligibility criteria Themes and problem statements Rules and guidelines Round details and submission instructions Evaluation criteria Important dates and timelines is available on our official website. Please read all the guidelines carefully before registering. Registration: Complete your team registration through this Unstop portal.</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/scetathon-20-sarvajanik-college-of-engineering-and-technology-scet-surat-1843198">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f8522e8c41_logo.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f8522e8c41_logo.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f8522e8c41_logo.png"/>
+</item>
+</channel>
+</rss>
