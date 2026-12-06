@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSS Feed Generator</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1c1f24; --muted: #667085; --line: #e4e7ec;
+    --accent: #e8590c; --accent-ink: #fff; --ok: #12805c; --warn: #b54708; --bad: #b42318;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111317; --card: #1a1d23; --text: #e8eaed; --muted: #98a2b3; --line: #2b3039; --accent: #ff7a2e; --accent-ink: #111; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 18px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; }
+  h1 svg { flex: none; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 18px; }
+  form .row { display: flex; gap: 8px; }
+  input[type=text], input[type=password], select {
+    font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px;
+  }
+  input[type=text] { flex: 1; min-width: 0; }
+  button { font: inherit; font-weight: 600; border: 0; border-radius: 8px; padding: 10px 16px; cursor: pointer; background: var(--accent); color: var(--accent-ink); }
+  button.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); font-weight: 500; }
+  button:disabled { opacity: .6; cursor: wait; }
+  .opts { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; color: var(--muted); font-size: 14px; align-items: center; }
+  .opts label { display: flex; align-items: center; gap: 6px; }
+  .opts select { padding: 4px 8px; }
+  .examples { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .examples a { color: inherit; margin-right: 10px; cursor: pointer; text-decoration: underline dotted; }
+  .feedbox { display: flex; gap: 8px; align-items: center; }
+  .feedbox input { flex: 1; font-family: ui-monospace, Consolas, monospace; font-size: 13px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  .err { color: var(--bad); white-space: pre-wrap; }
+  .items { display: grid; gap: 10px; margin-top: 14px; }
+  .item { display: flex; gap: 12px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: inherit; }
+  .item:hover { border-color: var(--accent); }
+  .item img, .item .noimg { width: 96px; height: 72px; object-fit: cover; border-radius: 6px; flex: none; background: var(--line); }
+  .item b { display: block; font-weight: 600; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .item small { color: var(--muted); }
+  .platforms { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; font-size: 14px; }
+  .platforms div { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .g { background: var(--ok); } .y { background: var(--warn); } .r { background: var(--bad); }
+  .recent a { display: block; color: inherit; font-size: 14px; padding: 4px 0; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="color:var(--accent)"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.4" fill="currentColor"/></svg>
+    RSS Feed Generator
+  </h1>
+  <p class="sub">Paste a website or social media profile link. Copy the feed URL into your RSS reader.</p>
+
+  <div class="card">
+    <form id="form">
+      <div class="row">
+        <input type="text" id="url" placeholder="https://example.com/blog  ·  youtube.com/@channel  ·  instagram.com/name" autocomplete="off" autofocus>
+        <button id="go">Generate</button>
+      </div>
+      <div class="opts">
+        <label>Posts <select id="limit"><option>10</option><option selected>20</option><option>30</option><option>50</option></select></label>
+        <label title="Fetch each article page to include the full text (websites only, slower)"><input type="checkbox" id="full"> Full article text</label>
+        <label title="Ignore the site's own RSS feed and read posts from the page itself"><input type="checkbox" id="scrape"> Read from page instead of site feed</label>
+        <label id="keywrap" class="hidden">Access key <input type="password" id="key" size="12"></label>
+      </div>
+      <div class="examples">Try:
+        <a data-u="https://www.theverge.com">The Verge</a>
+        <a data-u="https://www.youtube.com/@NASA">YouTube</a>
+        <a data-u="https://www.reddit.com/r/technology">Reddit</a>
+        <a data-u="https://bsky.app/profile/bsky.app">Bluesky</a>
+        <a data-u="https://www.instagram.com/natgeo/">Instagram</a>
+        <a data-u="https://x.com/NASA">X</a>
+      </div>
+    </form>
+  </div>
+
+  <div class="card hidden" id="result"></div>
+
+  <div class="card hidden" id="recentCard">
+    <h2>Your recent feeds</h2>
+    <div class="recent" id="recent"></div>
+  </div>
+
+  <div class="card">
+    <h2>What works</h2>
+    <div class="platforms" id="platforms"></div>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+let status = {};
+
+function feedUrl(u) {
+  const p = new URLSearchParams({ url: u });
+  if ($('limit').value !== '20') p.set('limit', $('limit').value);
+  if ($('full').checked) p.set('full', '1');
+  if ($('scrape').checked) p.set('mode', 'scrape');
+  if ($('key').value) p.set('key', $('key').value);
+  return `${status.publicUrl || location.origin}/feed?${p}`;
+}
+
+function timeAgo(d) {
+  if (!d) return '';
+  const s = (Date.now() - new Date(d)) / 1000;
+  if (s < 3600) return `${Math.max(1, Math.round(s / 60))} min ago`;
+  if (s < 86400) return `${Math.round(s / 3600)} h ago`;
+  if (s < 86400 * 30) return `${Math.round(s / 86400)} d ago`;
+  return new Date(d).toLocaleDateString();
+}
+
+async function run(e) {
+  e?.preventDefault();
+  let u = $('url').value.trim();
+  if (!u) return;
+  if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
+  const out = $('result');
+  const btn = $('go');
+  btn.disabled = true; btn.textContent = 'Working…';
+  out.classList.remove('hidden');
+  out.innerHTML = '<p class="meta">Fetching posts… websites without a feed can take 10–20 seconds the first time.</p>';
+  const fu = feedUrl(u);
+  try {
+    const r = await fetch('/api/preview?' + fu.split('?')[1]);
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.statusText);
+    out.innerHTML = `
+      <h2>${esc(data.title)}</h2>
+      <div class="feedbox"><input type="text" id="feedurl" readonly value="${esc(fu)}"><button id="copy">Copy</button><button class="ghost" id="open">Open</button></div>
+      <p class="meta">${data.items.length} posts · ${esc(data.platform)} · source: ${esc(data.source || 'n/a')}</p>
+      <div class="items">${data.items.map((it) => `
+        <a class="item" href="${esc(it.link)}" target="_blank" rel="noopener">
+          ${it.image ? `<img src="${esc(it.image)}" loading="lazy" referrerpolicy="no-referrer" alt="">` : '<span class="noimg"></span>'}
+          <span><b>${esc(it.title)}</b><small>${esc(timeAgo(it.date))}${it.hasContent ? ' · has content' : ''}</small></span>
+        </a>`).join('')}</div>`;
+    $('copy').onclick = async () => {
+      await navigator.clipboard.writeText(fu).catch(() => { $('feedurl').select(); document.execCommand('copy'); });
+      $('copy').textContent = 'Copied!'; setTimeout(() => ($('copy').textContent = 'Copy'), 1500);
+    };
+    $('open').onclick = () => window.open(fu, '_blank');
+    saveRecent(data.title, u, fu);
+  } catch (err) {
+    out.innerHTML = `<h2>Could not build this feed</h2><p class="err">${esc(err.message)}</p>`;
+  } finally {
+    btn.disabled = false; btn.textContent = 'Generate';
+  }
+}
+
+function saveRecent(title, url, fu) {
+  const list = JSON.parse(localStorage.recent || '[]').filter((x) => x.url !== url);
+  list.unshift({ title, url, fu });
+  localStorage.recent = JSON.stringify(list.slice(0, 15));
+  showRecent();
+}
+function showRecent() {
+  const list = JSON.parse(localStorage.recent || '[]');
+  $('recentCard').classList.toggle('hidden', !list.length);
+  $('recent').innerHTML = list.map((x, i) => `<a data-i="${i}" title="${esc(x.url)}">${esc(x.title)} <small style="color:var(--muted)">— ${esc(x.url)}</small></a>`).join('');
+  $('recent').querySelectorAll('a').forEach((a) => (a.onclick = () => { $('url').value = list[a.dataset.i].url; run(); }));
+}
+
+function showPlatforms() {
+  const row = (c, name, note) => `<div><span class="dot ${c}"></span><b>${name}</b><br><small style="color:var(--muted)">${note}</small></div>`;
+  $('platforms').innerHTML = [
+    row('g', 'Websites & blogs', 'Uses the site feed, or reads posts from the page'),
+    row('g', 'YouTube', 'Official feed for channels & playlists'),
+    row('g', 'Reddit', 'Subreddits and users'),
+    row('g', 'Bluesky', 'Free public API, with images'),
+    row('g', 'Mastodon, Substack, Medium, Tumblr', 'Built-in feeds, detected automatically'),
+    row(status.instagramToken || status.instagramSession ? 'g' : 'y', 'Instagram',
+      status.instagramToken ? 'Official API token set (your account)' : status.instagramSession ? 'Using your session cookie' : 'Public profiles, best effort — often blocked'),
+    row(status.facebookToken || status.rssBridge ? 'y' : 'r', 'Facebook',
+      status.facebookToken ? 'Page token set (pages you manage)' : status.rssBridge ? 'Via RSS-Bridge, best effort' : 'Needs a token or RSS-Bridge (see README)'),
+    row(status.xToken || status.nitter ? 'g' : 'y', 'X (Twitter)',
+      status.xToken ? 'Official API token set' : status.nitter ? 'Via your Nitter instance' : 'Best effort, often rate-limited'),
+  ].join('');
+}
+
+document.querySelectorAll('.examples a').forEach((a) => (a.onclick = () => { $('url').value = a.dataset.u; run(); }));
+$('form').onsubmit = run;
+$('key').value = localStorage.getItem('accessKey') || '';
+$('key').onchange = () => localStorage.setItem('accessKey', $('key').value);
+fetch('/api/status').then((r) => r.json()).then((s) => {
+  status = s;
+  $('keywrap').classList.toggle('hidden', !s.keyRequired);
+  showPlatforms();
+});
+showPlatforms();
+showRecent();
+</script>
+</body>
+</html>
