@@ -72,7 +72,8 @@ Without setup, it uses X's embed timeline. It's often rate-limited and may show 
 
 Every 3 hours, GitHub Actions ([.github/workflows/hackathon-feed.yml](.github/workflows/hackathon-feed.yml)) starts RSSHub, reads the Instagram accounts in [feeds.config.json](feeds.config.json), keeps the posts that mention a keyword, saves their images into `docs/images` and publishes `docs/` with GitHub Pages. Posts already collected stay in the feed, so a run that Instagram blocks never empties it.
 
-- **Add or remove accounts / keywords:** edit `feeds.config.json` (on github.com, click the file, then the pencil icon).
+- **Add or remove accounts:** edit [accounts.txt](accounts.txt) on github.com (pencil icon), paste one Instagram link per line, and commit. The feed rebuilds by itself.
+- **Change keywords:** edit `keywords` in `feeds.config.json`.
 - **Run it now:** Actions tab → "Update hackathon feed" → Run workflow.
 - **If GitHub gets blocked by Instagram:** add a repository secret `INSTAGRAM_COOKIE` (`sessionid=...; ds_user_id=...` from a spare account), or run `publish-feed.bat` on your PC while `start.bat` is running. It builds the same feed here and uploads it.
 - GitHub pauses scheduled workflows after 60 days without repository activity; open the Actions tab and re-enable it if that happens.

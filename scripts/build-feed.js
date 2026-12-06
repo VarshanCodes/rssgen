@@ -22,7 +22,20 @@ const STATE = path.join(OUT, 'items.json');
 
 const cfg = JSON.parse(await fs.readFile(path.join(ROOT, 'feeds.config.json'), 'utf8'));
 const list = (env, fallback) => (env != null ? env.split(',') : fallback).map((s) => s.trim()).filter(Boolean);
-const accounts = list(process.env.FEED_ACCOUNTS, cfg.accounts).map((a) => a.replace(/^@/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//, '').replace(/\/.*$/, ''));
+// accounts.txt: one Instagram link or username per line (easy to edit on github.com).
+const fromTxt = await fs
+  .readFile(path.join(ROOT, 'accounts.txt'), 'utf8')
+  .then((t) => t.split(/\r?\n/).filter((l) => !l.trim().startsWith('#')))
+  .catch(() => []);
+const toUsername = (a) =>
+  a.trim().replace(/^@/, '').replace(/^(https?:\/\/)?(www\.|m\.)?instagram\.com\//i, '').replace(/[/?#].*$/, '').toLowerCase();
+const accounts = [
+  ...new Set(
+    list(process.env.FEED_ACCOUNTS, [...cfg.accounts, ...fromTxt])
+      .map(toUsername)
+      .filter((a) => /^[a-z0-9._]{1,30}$/.test(a)),
+  ),
+];
 const keywords = list(process.env.FEED_KEYWORDS, cfg.keywords).map((k) => k.toLowerCase());
 const RSSHUB = (process.env.RSSHUB_URL || 'http://localhost:1200').replace(/\/$/, '');
 const SITE = cfg.siteUrl.replace(/\/$/, '');

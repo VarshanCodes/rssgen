@@ -1,0 +1,7 @@
+# Instagram accounts for the hackathon feed.
+# Paste one profile link (or username) per line, then click "Commit changes".
+# The feed rebuilds automatically in a few minutes. Lines starting with # are ignored.
+#
+# Feed URL: https://varshancodes.github.io/rssgen/hackathons.xml
+
+https://www.instagram.com/sritcse/
