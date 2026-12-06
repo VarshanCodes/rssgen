@@ -5,3 +5,6 @@
 # Feed URL: https://varshancodes.github.io/rssgen/hackathons.xml
 
 https://www.instagram.com/sritcse/
+https://www.instagram.com/loyolacollegeofficial/
+https://www.instagram.com/ddgdvc_official/
+https://www.instagram.com/dyso_medias/
