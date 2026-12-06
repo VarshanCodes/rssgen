@@ -78,6 +78,20 @@ Every 3 hours, GitHub Actions ([.github/workflows/hackathon-feed.yml](.github/wo
 - **If GitHub gets blocked by Instagram:** add a repository secret `INSTAGRAM_COOKIE` (`sessionid=...; ds_user_id=...` from a spare account), or run `publish-feed.bat` on your PC while `start.bat` is running. It builds the same feed here and uploads it.
 - GitHub pauses scheduled workflows after 60 days without repository activity; open the Actions tab and re-enable it if that happens.
 
+## Hackathon & event feeds from Unstop, KnowAFest and TechSnap
+
+**All feeds:** https://varshancodes.github.io/rssgen/events/ (lists every feed link with counts)
+
+Every 3 hours, [.github/workflows/events-feed.yml](.github/workflows/events-feed.yml) runs [scripts/build-events.js](scripts/build-events.js). It reads upcoming listings from Unstop's public API, KnowAFest's RSS feed and TechSnap's hackathon/event pages, then publishes:
+
+- `events/all.xml` (all), `events/online.xml`
+- `events/category/<name>.xml`: hackathon, competition, workshop, coding-contest, conference, webinar, meetup, tech-fest, cultural, training, other
+- `events/hackathons/<state>.xml`: hackathons only, e.g. `tamil-nadu.xml`
+- `events/state/<state>.xml` and `events/city/<city>.xml`, e.g. `city/chennai.xml`
+- `events/events.json`: every event with structured fields (dates, city, state, mode, categories, organizer, prize), for apps
+
+Events drop out after they end. Coordinators' phone numbers and emails are removed; readers find them on the event page. HackathonRadar isn't included: its list loads with JavaScript and its data is offered through a paid API.
+
 ## Using it on your phone / RSS reader app
 
 Your reader has to be able to reach this server:
