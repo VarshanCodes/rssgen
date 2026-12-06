@@ -2,7 +2,7 @@ name: Update hackathon feed
 
 on:
   schedule:
-    - cron: '23 */3 * * *' # every 3 hours
+    - cron: '23 */6 * * *' # every 6 hours (50 accounts; gentler on the Instagram account)
   workflow_dispatch: # "Run workflow" button in the Actions tab
   push:
     branches: [main]
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     services:
       rsshub:
         image: diygod/rsshub:latest
