@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '23 */3 * * *' # every 3 hours
   workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: [feeds.config.json, scripts/**, .github/workflows/hackathon-feed.yml] # rebuild when accounts/keywords change
 
 permissions:
   contents: write

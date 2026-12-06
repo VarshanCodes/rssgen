@@ -4,6 +4,6 @@
   "siteUrl": "https://varshancodes.github.io/rssgen",
   "feedFile": "hackathons.xml",
   "maxItems": 100,
-  "keywords": ["hackathon", "hackfest", "hack fest", "codeathon", "codathon", "ideathon", "buildathon", "devfest", "hack night", "coding competition"],
-  "accounts": []
+  "keywords": ["hackathon", "hackfest", "hack fest", "codeathon", "codathon", "ideathon", "buildathon", "innovathon", "datathon", "designathon", "devfest", "hack night", "coding competition"],
+  "accounts": ["sritcse"]
 }
