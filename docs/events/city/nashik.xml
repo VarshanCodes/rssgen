@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Nashik</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Nashik</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/nashik.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Mon, 07 Dec 2026 09:01:56 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>SCOPEX 2026</title>
+<link>https://www.knowafest.com/event/scopex-2026</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/scopex-2026</guid>
+<pubDate>Tue, 01 Dec 2026 15:09:30 GMT</pubDate>
+<dc:creator><![CDATA[Symbiosis Institute of Operations Management]]></dc:creator>
+<category>Tech Fests &amp; Symposiums</category>
+<category>Nashik</category>
+<category>Maharashtra</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/310/SCOPEX-Logo.png" alt="" style="max-width:100%;height:auto"><br>18 Dec 2026 · Nashik, Maharashtra · SCOPEX is one of SIOM’s most prestigious industry events – celebrates and showcases the pinnacle of Operational &amp; Supply Chain Excellence, bringing together industry leaders, experts, and practitioners from diverse industries.Organizations from Large Enterprises, SMEs, Start-ups, and Agri-Businesse…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/310/SCOPEX-Logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Dec 2026</li><li><b>📍 Where:</b> Nashik, Maharashtra</li><li><b>🏷️ Category:</b> Tech Fests &amp; Symposiums</li><li><b>🏢 Organizer:</b> Symbiosis Institute of Operations Management</li></ul><p>SCOPEX is one of SIOM’s most prestigious industry events – celebrates and showcases the pinnacle of Operational &amp; Supply Chain Excellence, bringing together industry leaders, experts, and practitioners from diverse industries.Organizations from Large Enterprises, SMEs, Start-ups, and Agri-Businesses compete to demonstrate breakthrough methodologies, innovative practices, and transformation stories that drive operational success.The event provides a dynamic platform for benchmarking, collaboration, and visibility among India’s top supply chain professionals.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/scopex-2026">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/310/SCOPEX-Logo.png" length="0" type="image/png"/><media:content url="https://www.knowafest.com/storage/310/SCOPEX-Logo.png" medium="image" type="image/png"/><media:thumbnail url="https://www.knowafest.com/storage/310/SCOPEX-Logo.png"/>
+</item>
+</channel>
+</rss>
