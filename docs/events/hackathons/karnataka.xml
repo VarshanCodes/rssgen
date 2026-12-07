@@ -6,23 +6,9 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 07 Dec 2026 09:01:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 23:22:48 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Hackyard Hacker Night: Bengaluru</title>
-<link>https://techsnap.in/hackathons/hackyard-hacker-night-bengaluru-dd513355</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/hackyard-hacker-night-bengaluru-dd513355</guid>
-<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
-<dc:creator><![CDATA[Shyamol Konwar]]></dc:creator>
-<category>Hackathons</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/y0/a0eedeab-4424-471c-8667-499447e1a947.png" alt="" style="max-width:100%;height:auto"><br>6 Dec 2026 · Bengaluru, Karnataka · One night, a small room of founders building AI and deep tech products for global markets. Hackyard and Nehal Agrawal are hosting a hacker night in Bengaluru: build, demo what you&#39;re working on, and meet people shipping at the same pace. No panels, no slides. We&#39;re keeping it to 15 to 20 people. It…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/y0/a0eedeab-4424-471c-8667-499447e1a947.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 6 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Shyamol Konwar</li></ul><p>One night, a small room of founders building AI and deep tech products for global markets. Hackyard and Nehal Agrawal are hosting a hacker night in Bengaluru: build, demo what you&#39;re working on, and meet people shipping at the same pace. No panels, no slides. We&#39;re keeping it to 15 to 20 people. It&#39;s also a first look at the Hackyard Hacker House. From 26 Dec to 23 Jan, 20 founders live and build together in Bengaluru, ending with Demo Day in front of investors. Come meet the team behind it.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/hackyard-hacker-night-bengaluru-dd513355">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/y0/a0eedeab-4424-471c-8667-499447e1a947.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/y0/a0eedeab-4424-471c-8667-499447e1a947.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/y0/a0eedeab-4424-471c-8667-499447e1a947.png"/>
-</item>
 <item>
 <title>Bangalore Hackathon: Beyond tool calling with MCP</title>
 <link>https://techsnap.in/hackathons/bangalore-hackathon-beyond-tool-calling-with-mcp-1130b5e0</link>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Sanquelim</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Sanquelim</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/sanquelim.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Mon, 07 Dec 2026 23:22:48 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Bitathon 2027</title>
+<link>https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626</link>
+<guid isPermaLink="false">unstop:1842626</guid>
+<pubDate>Mon, 07 Dec 2026 16:18:14 GMT</pubDate>
+<dc:creator><![CDATA[Goa Institute of Management (GIM), Goa]]></dc:creator>
+<category>Competitions</category>
+<category>Sanquelim</category>
+<category>Goa</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16db19dff27_GIM_Goa.jpeg" alt="" style="max-width:100%;height:auto"><br>4 Dec 2026 – 13 Feb 2027 · Sanquelim, Goa · Bitathon is a data analytics and mining championship hosted by Cognition-The Data Science and Analytics Club, Goa Institute of Management in association with SAS. This hackathon is open to graduate and postgraduate students across India who are passionate about data crunching, data manipulation, an…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16db19dff27_GIM_Goa.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 4 Dec 2026 – 13 Feb 2027</li><li><b>📍 Where:</b> Sanquelim, Goa</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Goa Institute of Management (GIM), Goa</li><li><b>⏳ Register by:</b> 22 Jan 2027</li><li><b>👥 Team:</b> 1–3 members</li></ul><p>Bitathon is a data analytics and mining championship hosted by Cognition-The Data Science and Analytics Club, Goa Institute of Management in association with SAS. This hackathon is open to graduate and postgraduate students across India who are passionate about data crunching, data manipulation, and analysis. The event encourages young minds to take up challenging data problems and tackle them meticulously. Why Should You Participate: Coveted SAS Data Science Training and Certifications and Cash Prizes worth up to INR 19 Lakhs! How to Participate: Only those students who are currently enrolled in any full-time UG or PG program are allowed to participate in the hackathon. Each team can have a minimum of 1 person and a maximum of 3 people. Accommodation: Free accommodation will be available for Bitathon Rounds 2 &amp; 3 (February 11-13, 2027) at GIM, Goa Campus. Bitathon Gala Dinner: The dinner and musical events can provide an excellent opportunity to chat and have a good time with fellow students from across the country, together with our guests, on February 12, 2027, at GIM, Goa Campus. Eligibility: Only those students who are currently enrolled in any full-time UG or PG program are…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16db19dff27_GIM_Goa.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16db19dff27_GIM_Goa.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16db19dff27_GIM_Goa.jpeg"/>
+</item>
+</channel>
+</rss>

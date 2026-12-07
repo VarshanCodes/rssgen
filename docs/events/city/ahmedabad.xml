@@ -1,27 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Ahmedabad</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Ahmedabad</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/ahmedabad.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 07 Dec 2026 09:01:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 23:22:48 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Gift-city Gandhinagar | Claude Code Build Day</title>
-<link>https://techsnap.in/events/gift-city-gandhinagar-claude-code-build-day-ad3e1ce0</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/gift-city-gandhinagar-claude-code-build-day-ad3e1ce0</guid>
-<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
-<dc:creator><![CDATA[Mehul Patel]]></dc:creator>
-<category>Other Events</category>
-<category>Ahmedabad</category>
-<category>Gujarat</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/cv/d936f4df-cb41-443c-b726-46cba0157076.png" alt="" style="max-width:100%;height:auto"><br>6 Dec 2026 · Ahmedabad, Gujarat · Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude! An evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released Claude Fable 5.2, so come build something with it. How it works We&#39;ll start with a short intr…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/cv/d936f4df-cb41-443c-b726-46cba0157076.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 6 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Mehul Patel</li></ul><p>Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude! An evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released Claude Fable 5.2, so come build something with it. How it works We&#39;ll start with a short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox We&#39;ll share two problem statements. Pick one, or bring your own idea and build that instead You&#39;ll work in a small team, often with people you&#39;re meeting for the first time.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/gift-city-gandhinagar-claude-code-build-day-ad3e1ce0">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/cv/d936f4df-cb41-443c-b726-46cba0157076.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/cv/d936f4df-cb41-443c-b726-46cba0157076.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/cv/d936f4df-cb41-443c-b726-46cba0157076.png"/>
-</item>
+
 </channel>
 </rss>

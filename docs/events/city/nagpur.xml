@@ -6,9 +6,23 @@
 <description>Upcoming events in Nagpur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/nagpur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 07 Dec 2026 09:01:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 23:22:48 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Craft N Code (Maharashtra)</title>
+<link>https://unstop.com/hackathons/craft-n-code-maharashtra-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-1747120</link>
+<guid isPermaLink="false">unstop:1747120</guid>
+<pubDate>Mon, 07 Dec 2026 17:49:27 GMT</pubDate>
+<dc:creator><![CDATA[International Institute of Information Technology (IIIT), Bhubaneswar]]></dc:creator>
+<category>Competitions</category>
+<category>Nagpur</category>
+<category>Maharashtra</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png" alt="" style="max-width:100%;height:auto"><br>1 Sept 2026 – 6 Feb 2027 · Nagpur, Maharashtra · Craft N Code – Maharashtra State Qualifier This State Round is exclusively for students studying in colleges across Maharashtra. Please register only if your institution is located in Maharashtra. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Maharashtra S…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 1 Sept 2026 – 6 Feb 2027</li><li><b>📍 Where:</b> Nagpur, Maharashtra</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> International Institute of Information Technology (IIIT), Bhubaneswar</li><li><b>⏳ Register by:</b> 8 Jan 2027</li><li><b>🏆 Prizes:</b> ₹50,000</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>Craft N Code – Maharashtra State Qualifier This State Round is exclusively for students studying in colleges across Maharashtra. Please register only if your institution is located in Maharashtra. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Maharashtra State Qualifier, organized by ACM Student Chapter, VNIT Nagpur. This qualifier provides an opportunity for Maharashtra&#39;s talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon, hosted by IIIT Bhubaneswar. The Maharashtra State Qualifier will follow a structured evaluation process where teams will get the opportunity to understand the challenge, brainstorm innovative ideas, develop technology-driven solutions, and present their projects. Participants will be evaluated on their problem-solving approach, innovation, technical implementation, creativity, presentation, and overall impact of their solutions. Important Dates Registration Deadline: 26 December 2026 Offline Hackathon Round: 9th-10th January Craft N Code is more than just a coding competition, it is a platform for solving real-world problems through technology…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/craft-n-code-maharashtra-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-1747120">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png"/>
+</item>
 <item>
 <title>Hack The Hardware</title>
 <link>https://techsnap.in/hackathons/hack-the-hardware-a545205c</link>
