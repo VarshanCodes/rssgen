@@ -6,7 +6,7 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:45:51 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -289,6 +289,20 @@
 <description><![CDATA[<img src="https://images.lumacdn.com/api-uploads/gb/c4e33ae5-3b16-460a-bd0a-34ea7e5866f5.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Bengaluru, Karnataka · Part of Hack Summit 2026. See the full summit: https://magicball.dev/hack-summit-2026 Most teams already have useful skills, MCP servers and agent files. They sit on individual laptops and in scattered repos, every engineer sets them up by hand, and agent output changes from run to run. The hard pr…]]></description>
 <content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/api-uploads/gb/c4e33ae5-3b16-460a-bd0a-34ea7e5866f5.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Vikram Bhandari</li></ul><p>Part of Hack Summit 2026. See the full summit: https://magicball.dev/hack-summit-2026 Most teams already have useful skills, MCP servers and agent files. They sit on individual laptops and in scattered repos, every engineer sets them up by hand, and agent output changes from run to run. The hard problem: how do you get reviewed, shared pieces composed into agents that behave the same every time? We work it by assembling a software factory and seeing how well it one-shots a CRM.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/build-a-software-factory-that-one-shots-a-crm-hack-hour-by-observal-2e6ef372">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://images.lumacdn.com/api-uploads/gb/c4e33ae5-3b16-460a-bd0a-34ea7e5866f5.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/api-uploads/gb/c4e33ae5-3b16-460a-bd0a-34ea7e5866f5.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/api-uploads/gb/c4e33ae5-3b16-460a-bd0a-34ea7e5866f5.png"/>
+</item>
+<item>
+<title>Build &amp; Hired Sprint</title>
+<link>https://unstop.com/hackathons/build-hired-sprint-workelate-1844651</link>
+<guid isPermaLink="false">unstop:1844651</guid>
+<pubDate>Sat, 05 Dec 2026 06:54:56 GMT</pubDate>
+<dc:creator><![CDATA[Workelate]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13af66af99d_screenshot_2026-12-05_at_11_59_46_am.png" alt="" style="max-width:100%;height:auto"><br>5 Dec 2026 – 19 Dec 2026 · Bengaluru, Karnataka · About the Event WorkElate, in collaboration with Paytm as the venue partner, presents Build &amp; Hired Sprint 2.0, a one-day, in-person developer hiring hackathon designed for experienced software professionals. The event brings together 30–40 selected developers with 1–5 years of professional experie…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13af66af99d_screenshot_2026-12-05_at_11_59_46_am.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 5 Dec 2026 – 19 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Workelate</li><li><b>⏳ Register by:</b> 19 Dec 2026</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>About the Event WorkElate, in collaboration with Paytm as the venue partner, presents Build &amp; Hired Sprint 2.0, a one-day, in-person developer hiring hackathon designed for experienced software professionals. The event brings together 30–40 selected developers with 1–5 years of professional experience for an intensive 10-hour building sprint. Participants will work on a fresh problem statement, develop practical solutions, demonstrate their implementations and interact with an evaluation jury. Hosted at the Paytm office in Bengaluru, this event provides developers with an opportunity to showcase their technical capabilities, engage with fellow professionals and explore potential career opportunities. Event Highlights 30–40 selected experienced developers. 1–5 years of professional experience. 10-hour intensive development sprint. Individual participation. Fresh problem statement announced on the event day. Live solution demonstrations and jury evaluation. Networking opportunities with fellow developers and industry professionals. Potential career opportunities through WorkElate. Eligibility Criteria Developers with 1–5 years of professional software development experience are elig…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/build-hired-sprint-workelate-1844651">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13af66af99d_screenshot_2026-12-05_at_11_59_46_am.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13af66af99d_screenshot_2026-12-05_at_11_59_46_am.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13af66af99d_screenshot_2026-12-05_at_11_59_46_am.png"/>
 </item>
 <item>
 <title>Inceptrix 3.0</title>

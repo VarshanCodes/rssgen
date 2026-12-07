@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Station Austin</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Station Austin</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/station-austin.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Mon, 07 Dec 2026 00:45:51 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Austin Startup Meetup December: Ecosystem Resources, Lightning Pitches and a JetBrains Raffle at STATION Austin</title>
+<link>https://techsnap.in/events/austin-startup-meetup-december-ecosystem-resources-lightning-pitches-a-cc61f4bc</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/austin-startup-meetup-december-ecosystem-resources-lightning-pitches-a-cc61f4bc</guid>
+<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
+<dc:creator><![CDATA[Austin Startup Meetup]]></dc:creator>
+<category>Competitions</category>
+<category>Meetups</category>
+<category>Station Austin</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/9/6/b/9/600_531698585.jpeg" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Station Austin · Free Austin Startup Meetup on Mon 7 Dec 2026, 6–9 pm CT at STATION Austin, 701 Brazos St: ecosystem updates, lightning pitches and networking.]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/9/6/b/9/600_531698585.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Station Austin</li><li><b>🏷️ Category:</b> Competitions, Meetups</li><li><b>🏢 Organizer:</b> Austin Startup Meetup</li></ul><p>Free Austin Startup Meetup on Mon 7 Dec 2026, 6–9 pm CT at STATION Austin, 701 Brazos St: ecosystem updates, lightning pitches and networking.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/austin-startup-meetup-december-ecosystem-resources-lightning-pitches-a-cc61f4bc">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/9/6/b/9/600_531698585.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/9/6/b/9/600_531698585.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/9/6/b/9/600_531698585.jpeg"/>
+</item>
+</channel>
+</rss>

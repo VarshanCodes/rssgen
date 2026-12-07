@@ -6,9 +6,23 @@
 <description>Upcoming events in Mumbai</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/mumbai.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:45:51 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>CYBERSECURITY: Inside the 2026 Payout API Attacks</title>
+<link>https://techsnap.in/events/cybersecurity-inside-the-2026-payout-api-attacks-da75e621</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/cybersecurity-inside-the-2026-payout-api-attacks-da75e621</guid>
+<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
+<dc:creator><![CDATA[Bloofocus]]></dc:creator>
+<category>Other Events</category>
+<category>Mumbai</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/we/b86dec84-b176-4edf-8bcc-b7f1e796e577.png" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Mumbai, Maharashtra · Between August and November 2026, more than 150 complaints from Indian NBFCs reported losses above ₹300 crore from attacks on their own payout and disbursement APIs. Most security teams saw nothing unusual while the money moved, because the attacks looked like normal business traffic. This evening…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/we/b86dec84-b176-4edf-8bcc-b7f1e796e577.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Bloofocus</li></ul><p>Between August and November 2026, more than 150 complaints from Indian NBFCs reported losses above ₹300 crore from attacks on their own payout and disbursement APIs. Most security teams saw nothing unusual while the money moved, because the attacks looked like normal business traffic. This evening is for security managers, SOC administrators, threat hunters and detection engineers. The first session takes apart ARTEX, the attack tool named in CERT-In&#39;s November advisory, and the fraud methods behind these losses.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cybersecurity-inside-the-2026-payout-api-attacks-da75e621">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/we/b86dec84-b176-4edf-8bcc-b7f1e796e577.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/we/b86dec84-b176-4edf-8bcc-b7f1e796e577.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/we/b86dec84-b176-4edf-8bcc-b7f1e796e577.png"/>
+</item>
 <item>
 <title>Hacknova&#39;27 2.0</title>
 <link>https://techsnap.in/hackathons/hacknova-27-2-0-15164151</link>

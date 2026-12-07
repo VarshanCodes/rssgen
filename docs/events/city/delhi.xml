@@ -6,9 +6,36 @@
 <description>Upcoming events in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 06 Dec 2026 16:10:24 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:45:51 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>OAISC Studio Hours-7 MSIT</title>
+<link>https://techsnap.in/events/oaisc-studio-hours-7-msit-bd33664f</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/oaisc-studio-hours-7-msit-bd33664f</guid>
+<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Other Events</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[7 Dec 2026 · Delhi, Delhi]]></description>
+<content:encoded><![CDATA[<ul><li><b>📅 When:</b> 7 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>Source: TechSnap · <a href="https://techsnap.in/events/oaisc-studio-hours-7-msit-bd33664f">View details and register</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Indian Defence Summit</title>
+<link>https://techsnap.in/events/indian-defence-summit-dc95acba</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/indian-defence-summit-dc95acba</guid>
+<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
+<dc:creator><![CDATA[TraiCon Events]]></dc:creator>
+<category>Conferences &amp; Summits</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Delhi, Delhi · After 7 resounding successful editions of the Indian Defence Conclave, We are thrilled to present the next milestone: our 8th Annual of Indian Defence Conclave; the focal point of this remarkable event is exploration and implementation of Power, Precision, Protection of disruptive technologies, str…]]></description>
+<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> TraiCon Events</li></ul><p>After 7 resounding successful editions of the Indian Defence Conclave, We are thrilled to present the next milestone: our 8th Annual of Indian Defence Conclave; the focal point of this remarkable event is exploration and implementation of Power, Precision, Protection of disruptive technologies, strategically aimed at securing and enhancing India&#39;s defence capabilities. The conclave stands as a unique opportunity for the defence industry to harness the potential emerging technological advancements.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/indian-defence-summit-dc95acba">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png"/>
+</item>
 <item>
 <title>Cybersecurity Unfiltered | Hack, Defend &amp; Connect</title>
 <link>https://techsnap.in/hackathons/cybersecurity-unfiltered-hack-defend-connect-ed71c69f</link>
