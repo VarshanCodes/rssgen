@@ -6,9 +6,37 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 08 Dec 2026 11:20:17 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:49:34 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>The Harness Engineering Challenge: Fix the Agent, Not the Model | Hack Hour by Failproof AI</title>
+<link>https://techsnap.in/hackathons/the-harness-engineering-challenge-fix-the-agent-not-the-model-hack-hou-9cfd9341</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/the-harness-engineering-challenge-fix-the-agent-not-the-model-hack-hou-9cfd9341</guid>
+<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
+<dc:creator><![CDATA[Magicball]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Bengaluru, Karnataka · Part of Hack Summit 2026. See the full summit: https://magicball.dev/hack-summit-2026 Your agent works in the demo and fails in production. We have spent our time on why, and the fix is not a better prompt. We show our method, then you use it to raise a failing agent’s success rate with runtime pol…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Magicball</li></ul><p>Part of Hack Summit 2026. See the full summit: https://magicball.dev/hack-summit-2026 Your agent works in the demo and fails in production. We have spent our time on why, and the fix is not a better prompt. We show our method, then you use it to raise a failing agent’s success rate with runtime policies only, on a live leaderboard that shows whose harness gains the most. You’ll use: The Failproof CLI, a prepared challenge repo and one fixed model for everyone. It skips a step, calls the wrong tool, loops, or declares success on a task it did not finish.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/the-harness-engineering-challenge-fix-the-agent-not-the-model-hack-hou-9cfd9341">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png"/>
+</item>
+<item>
+<title>Tech Auction</title>
+<link>https://techsnap.in/events/tech-auction-af11c04a</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/tech-auction-af11c04a</guid>
+<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus RV Institute of Technology and Management - Bengaluru, India]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_fuSqpm9" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Bengaluru, Karnataka · Tech Auction is the ultimate test of strategic bidding, resource management, and rapid development! This is not your typical hackathon where you pick your favorite tools and start coding. Here, your technology stack isn&#39;t given to you—it must be won. Prize Pool: Rs. 4000 (Winner: Rs. 2500 + Runner-…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_fuSqpm9" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> GDG on Campus RV Institute of Technology and Management - Bengaluru, India</li></ul><p>Tech Auction is the ultimate test of strategic bidding, resource management, and rapid development! This is not your typical hackathon where you pick your favorite tools and start coding. Here, your technology stack isn&#39;t given to you—it must be won. Prize Pool: Rs. 4000 (Winner: Rs. 2500 + Runner-Up: Rs. 1500) Registration Fee: Rs. 200 Registration Link: https://www.robofiesta.in Date: 10/12/2026 Event Structure: Round 1: MCQs Round(1 hr) A pen-and-paper quiz will be held, with each question paper consisting of 10 MCQ questions. +3 for a correct answer and -1 for a wrong answer.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tech-auction-af11c04a">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_fuSqpm9" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_fuSqpm9" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_fuSqpm9"/>
+</item>
 <item>
 <title>AI Builder Night: Atlan ⛌ AWS, Bangalore</title>
 <link>https://techsnap.in/events/ai-builder-night-atlan-aws-bangalore-dec1ef56</link>

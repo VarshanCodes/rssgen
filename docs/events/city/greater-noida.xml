@@ -1,27 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Greater Noida</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Greater Noida</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/greater-noida.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 08 Dec 2026 11:20:17 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:49:34 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Foodpreneur</title>
-<link>https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963</link>
-<guid isPermaLink="false">unstop:1844963</guid>
-<pubDate>Sat, 05 Dec 2026 15:34:44 GMT</pubDate>
-<dc:creator><![CDATA[Birla Institute of Management Technology (BIMTECH), Greater Noida]]></dc:creator>
-<category>Competitions</category>
-<category>Greater Noida</category>
-<category>Uttar Pradesh</category>
-<category>Unstop</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142f053b957_" alt="" style="max-width:100%;height:auto"><br>5 Dec 2026 – 7 Dec 2026 · Greater Noida, Uttar Pradesh (online + in person) · Foodpreneur: Taste Meets Tactics The Food and Beverages industry in India is witnessing remarkable growth, driven by innovation and evolving consumer demands. To mark a 16-year legacy, Food Conduit is proud to bring back its flagship event, &quot;Foodpreneur&quot;. This is not just a cooking contest; it is a…]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142f053b957_" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 5 Dec 2026 – 7 Dec 2026</li><li><b>📍 Where:</b> Greater Noida, Uttar Pradesh (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Birla Institute of Management Technology (BIMTECH), Greater Noida</li><li><b>⏳ Register by:</b> 7 Dec 2026</li><li><b>👥 Team:</b> 2–2 members</li></ul><p>Foodpreneur: Taste Meets Tactics The Food and Beverages industry in India is witnessing remarkable growth, driven by innovation and evolving consumer demands. To mark a 16-year legacy, Food Conduit is proud to bring back its flagship event, &quot;Foodpreneur&quot;. This is not just a cooking contest; it is a dynamic F&amp;B entrepreneurship competition designed to test your culinary artistry alongside your commercial viability. The event challenges participants to think like leaders in critical business situations, sharpening skills in decision-making, teamwork, and adaptability. With the theme &quot;The Night Market Hustle&quot; and the tagline &quot;Bites, Beats, and Bold Founders&quot;, are you ready to prove your mettle in this high-stakes environment? Guidelines: Format &amp; Process: The competition follows a funnel process starting with an online screening and culminating in an on-campus showdown. Preliminary Screening: Online Quiz Description: Registered teams will undergo an online quiz/screening process to test their culinary knowledge and aptitude. Goal: This stage serves as the elimination round to identify the top talent. The Grand Finale: Round 2 (On-Campus) Venue: BIMTECH (Campus Lawn). Shortlisting: On…</p><p>Source: Unstop · <a href="https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142f053b957_" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142f053b957_" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142f053b957_"/>
-</item>
+
 </channel>
 </rss>

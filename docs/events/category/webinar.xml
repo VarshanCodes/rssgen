@@ -6,9 +6,35 @@
 <description>Upcoming webinars in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/webinar.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 08 Dec 2026 11:20:17 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:49:34 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Automate Your Weekly Marketing Report: Google Ads, GA4 &amp; Meta in One Prompt</title>
+<link>https://techsnap.in/events/automate-your-weekly-marketing-report-google-ads-ga4-meta-in-one-promp-bf805ad1</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/automate-your-weekly-marketing-report-google-ads-ga4-meta-in-one-promp-bf805ad1</guid>
+<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
+<dc:creator><![CDATA[Big Data & AI]]></dc:creator>
+<category>Webinars</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/2/2/7/a/600_537308826.jpeg" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Online · What if your weekly marketing report took one prompt instead of half a day? Every Monday someone exports data from Google Ads, GA4 and Meta, pastes it into a spreadsheet and builds the same report again. In this live session we replace that whole routine with a single plain-English prompt. You&#39;ll s…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/2/2/7/a/600_537308826.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Webinars</li><li><b>🏢 Organizer:</b> Big Data &amp; AI</li></ul><p>What if your weekly marketing report took one prompt instead of half a day? Every Monday someone exports data from Google Ads, GA4 and Meta, pastes it into a spreadsheet and builds the same report again. In this live session we replace that whole routine with a single plain-English prompt. You&#39;ll see Terno AI pull spend, clicks, conversions and revenue from each platform, compute week-over-week changes and write the summary your team actually reads. Then we save it as a reusable report you can run again next week in seconds.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/automate-your-weekly-marketing-report-google-ads-ga4-meta-in-one-promp-bf805ad1">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/2/2/7/a/600_537308826.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/2/2/7/a/600_537308826.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/2/2/7/a/600_537308826.jpeg"/>
+</item>
+<item>
+<title>AWS Migration Blueprint for SMBs: Zero Downtime, 30-Day Transition Strategies</title>
+<link>https://techsnap.in/events/aws-migration-blueprint-for-smbs-zero-downtime-30-day-transition-strat-0848ed42</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/aws-migration-blueprint-for-smbs-zero-downtime-30-day-transition-strat-0848ed42</guid>
+<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
+<dc:creator><![CDATA[Amazon Web Services Meetup by Cloud.in]]></dc:creator>
+<category>Webinars</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/b/b/b/f/600_537468063.jpeg" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Online · Cloud migration doesn&#39;t have to mean downtime, disruption or a six-month project. For SMBs, every hour offline costs revenue and customer trust. That&#39;s why we built a blueprint that gets you onto AWS in 30 days, with zero downtime. Join our free live webinar: AWS Migration Blueprint for SMBs: Zero…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/b/b/b/f/600_537468063.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Webinars</li><li><b>🏢 Organizer:</b> Amazon Web Services Meetup by Cloud.in</li></ul><p>Cloud migration doesn&#39;t have to mean downtime, disruption or a six-month project. For SMBs, every hour offline costs revenue and customer trust. That&#39;s why we built a blueprint that gets you onto AWS in 30 days, with zero downtime. Join our free live webinar: AWS Migration Blueprint for SMBs: Zero Downtime, 30-Day Transition Strategies What we&#39;ll cover: - A week-by-week 30-day migration roadmap - Zero-downtime cutover strategies - Workload assessment and choosing the right migration approach - Cost optimization from day one - Live Q&amp;A with AWS migration experts 🔗 Register here</p><p>Source: TechSnap · <a href="https://techsnap.in/events/aws-migration-blueprint-for-smbs-zero-downtime-30-day-transition-strat-0848ed42">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/b/b/b/f/600_537468063.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/b/b/b/f/600_537468063.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/b/b/b/f/600_537468063.jpeg"/>
+</item>
 <item>
 <title>Agent Skills + MCP: Don&#39;t build agents, build skills</title>
 <link>https://techsnap.in/events/agent-skills-plus-mcp-don-t-build-agents-build-skills-7ed7eb35</link>
