@@ -6,7 +6,7 @@
 <description>Upcoming events in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 08 Dec 2026 23:49:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -64,20 +64,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b105e42f390f_your_paragraph_text_37.png" alt="" style="max-width:100%;height:auto"><br>2 Dec 2026 – 12 Dec 2026 · Delhi, Delhi · Serverpod × Flutter: Mobile App Development Workshop From an idea to a working mobile application — learn to build with Flutter and Serverpod! Ready to take your app development skills beyond the basics? Join us for a hands-on Mobile App Development Workshop, where you&#39;ll explore how to build mobil…]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b105e42f390f_your_paragraph_text_37.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 2 Dec 2026 – 12 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Hackers Cult</li><li><b>⏳ Register by:</b> 11 Dec 2026</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>Serverpod × Flutter: Mobile App Development Workshop From an idea to a working mobile application — learn to build with Flutter and Serverpod! Ready to take your app development skills beyond the basics? Join us for a hands-on Mobile App Development Workshop, where you&#39;ll explore how to build mobile applications using Flutter and Serverpod. This workshop will introduce you to Flutter for building cross-platform mobile interfaces and Serverpod for powering your applications with backend functionality. Through practical demonstrations and guided development, you&#39;ll understand how frontend and backend technologies come together to create functional mobile applications. Whether you&#39;re a beginner exploring mobile development or a developer looking to expand your tech stack, this workshop will give you an opportunity to learn, experiment and build. What You&#39;ll Learn Introduction to Flutter: Understand Flutter and its role in cross-platform mobile app development. Building Mobile Interfaces: Learn the fundamentals of creating mobile app interfaces using Flutter. Introduction to Serverpod: Explore Serverpod and how it simplifies backend development for Flutter applications. Backend Integr…</p><p>Source: Unstop · <a href="https://unstop.com/workshops-webinars/serverpod-mobile-app-development-workshop-hackers-cult-1839758">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b105e42f390f_your_paragraph_text_37.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b105e42f390f_your_paragraph_text_37.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b105e42f390f_your_paragraph_text_37.png"/>
-</item>
-<item>
-<title>Indian Defence Summit</title>
-<link>https://techsnap.in/events/indian-defence-summit-dc95acba</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/indian-defence-summit-dc95acba</guid>
-<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
-<dc:creator><![CDATA[TraiCon Events]]></dc:creator>
-<category>Conferences &amp; Summits</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Delhi, Delhi · After 7 resounding successful editions of the Indian Defence Conclave, We are thrilled to present the next milestone: our 8th Annual of Indian Defence Conclave; the focal point of this remarkable event is exploration and implementation of Power, Precision, Protection of disruptive technologies, str…]]></description>
-<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> TraiCon Events</li></ul><p>After 7 resounding successful editions of the Indian Defence Conclave, We are thrilled to present the next milestone: our 8th Annual of Indian Defence Conclave; the focal point of this remarkable event is exploration and implementation of Power, Precision, Protection of disruptive technologies, strategically aimed at securing and enhancing India&#39;s defence capabilities. The conclave stands as a unique opportunity for the defence industry to harness the potential emerging technological advancements.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/indian-defence-summit-dc95acba">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/November/17/1794893296240-81632816-acad-4add-89b3-c850998ed8e9.png"/>
 </item>
 <item>
 <title>Gurugram QA Meetup- AI in Testing: Workshop + Hackathon</title>

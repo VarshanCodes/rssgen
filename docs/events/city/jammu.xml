@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Jammu</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Jammu</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/jammu.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>DevFest Jammu 2026 | Know Before You Go !</title>
+<link>https://techsnap.in/events/devfest-jammu-2026-know-before-you-go-589e332a</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/devfest-jammu-2026-know-before-you-go-589e332a</guid>
+<pubDate>Wed, 09 Dec 2026 12:01:51 GMT</pubDate>
+<dc:creator><![CDATA[GDG Jammu]]></dc:creator>
+<category>Hackathons</category>
+<category>Meetups</category>
+<category>Jammu</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EuvEqP6" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Jammu · Are you excited for DevFest Jammu 2026 but have questions about tickets, registration, volunteering, the event experience, or what to expect? We are hosting a dedicated Doubt Clearing &amp; Information Session to help you understand everything about DevFest Jammu 2026. Join the GDG Jammu team for an in…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EuvEqP6" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Jammu</li><li><b>🏷️ Category:</b> Hackathons, Meetups</li><li><b>🏢 Organizer:</b> GDG Jammu</li></ul><p>Are you excited for DevFest Jammu 2026 but have questions about tickets, registration, volunteering, the event experience, or what to expect? We are hosting a dedicated Doubt Clearing &amp; Information Session to help you understand everything about DevFest Jammu 2026. Join the GDG Jammu team for an interactive session where we will walk you through the event, explain the registration and ticketing process, discuss volunteering opportunities, and answer all your questions.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/devfest-jammu-2026-know-before-you-go-589e332a">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EuvEqP6" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EuvEqP6" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EuvEqP6"/>
+</item>
+</channel>
+</rss>
