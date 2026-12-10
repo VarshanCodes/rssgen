@@ -6,9 +6,21 @@
 <description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:45:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>AWS Student Community Day PU 2026</title>
+<link>https://techsnap.in/events/aws-student-community-day-pu-2026-ca3bade4</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/aws-student-community-day-pu-2026-ca3bade4</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[AWS Student Builder Group at Parul University]]></dc:creator>
+<category>Meetups</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/October/23/1792754772517-106367a9-6495-4427-8691-de3af8f2e60a.png" alt="" style="max-width:100%;height:auto"><br>11 Dec 2026 – 12 Dec 2026 · Not given · AWS Student Builder Group – Parul University is a dynamic, student-led community supported by Amazon Web Services (AWS), dedicated to empowering students to learn, build, and innovate with cloud technologies. Our mission is to equip aspiring builders with the skills, resources, and opportunities to…]]></description>
+<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/October/23/1792754772517-106367a9-6495-4427-8691-de3af8f2e60a.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Dec 2026 – 12 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> AWS Student Builder Group at Parul University</li></ul><p>AWS Student Builder Group – Parul University is a dynamic, student-led community supported by Amazon Web Services (AWS), dedicated to empowering students to learn, build, and innovate with cloud technologies. Our mission is to equip aspiring builders with the skills, resources, and opportunities to explore cloud computing, artificial intelligence, and emerging technologies while collaborating with peers and industry experts.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/aws-student-community-day-pu-2026-ca3bade4">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://media.konfhub.com/event_poster/2026/October/23/1792754772517-106367a9-6495-4427-8691-de3af8f2e60a.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/October/23/1792754772517-106367a9-6495-4427-8691-de3af8f2e60a.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/October/23/1792754772517-106367a9-6495-4427-8691-de3af8f2e60a.png"/>
+</item>
 <item>
 <title>DevFest Jammu 2026 | Know Before You Go !</title>
 <link>https://techsnap.in/events/devfest-jammu-2026-know-before-you-go-589e332a</link>

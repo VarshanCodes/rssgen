@@ -6,9 +6,93 @@
 <description>Upcoming events in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:45:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>AI Buildathon for Economic Growth | Growth Teams x SAFL</title>
+<link>https://techsnap.in/hackathons/ai-buildathon-for-economic-growth-growth-teams-x-safl-a3022441</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/ai-buildathon-for-economic-growth-growth-teams-x-safl-a3022441</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[Secure AI Futures Lab | SAFL]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qa/05b2f180-cfbe-4d9d-ac62-8e97b549204e.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Bengaluru, Karnataka · Growth strategy research for a region can take practitioners months. What could you build in a week? A builder hackathon by Secure AI Futures Lab and Growth Teams. Pick a track:1. Track 1: Tools for economic development work, like a sector prioritisation tool for an Indian state.2. Track 2: Knowled…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qa/05b2f180-cfbe-4d9d-ac62-8e97b549204e.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Secure AI Futures Lab | SAFL</li></ul><p>Growth strategy research for a region can take practitioners months. What could you build in a week? A builder hackathon by Secure AI Futures Lab and Growth Teams. Pick a track:1. Track 1: Tools for economic development work, like a sector prioritisation tool for an Indian state.2. Track 2: Knowledge products, like an interactive explainer of India&#39;s labour market. The day (briefly):A short framing talk by Growth Teams, then building, and lunch together. We wrap up by 2 PM.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/ai-buildathon-for-economic-growth-growth-teams-x-safl-a3022441">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qa/05b2f180-cfbe-4d9d-ac62-8e97b549204e.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qa/05b2f180-cfbe-4d9d-ac62-8e97b549204e.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qa/05b2f180-cfbe-4d9d-ac62-8e97b549204e.png"/>
+</item>
+<item>
+<title>Logs, Metrics &amp; Traces at Scale, Without the Bill Shock (Bengaluru)</title>
+<link>https://techsnap.in/events/logs-metrics-traces-at-scale-without-the-bill-shock-bengaluru-fe67928f</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/logs-metrics-traces-at-scale-without-the-bill-shock-bengaluru-fe67928f</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[ClickHouse Events]]></dc:creator>
+<category>Workshops</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/2l/3f86d619-160c-4c78-bafd-186dd5909870.png" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Bengaluru, Karnataka · 📝 This workshop is free. Request a spot here on Luma (registrations are approved by the ClickHouse team), or register on clickhouse.com: https://clickhouse.com/company/events/202612-APJ-Bengaluru-Logs-Metrics-Traces-at-Scale Never sample. Retain everything. Let your agents investigate. Join ClickH…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/2l/3f86d619-160c-4c78-bafd-186dd5909870.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> ClickHouse Events</li></ul><p>📝 This workshop is free. Request a spot here on Luma (registrations are approved by the ClickHouse team), or register on clickhouse.com: https://clickhouse.com/company/events/202612-APJ-Bengaluru-Logs-Metrics-Traces-at-Scale Never sample. Retain everything. Let your agents investigate. Join ClickHouse for a hands-on evening on running full-fidelity observability at scale, without the bill shock. A ClickHouse solutions architect will show how ClickHouse Observability keeps every log, metric and trace, with fast queries over high-cardinality data and low-cost, long-term retention.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/logs-metrics-traces-at-scale-without-the-bill-shock-bengaluru-fe67928f">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/2l/3f86d619-160c-4c78-bafd-186dd5909870.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/2l/3f86d619-160c-4c78-bafd-186dd5909870.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/2l/3f86d619-160c-4c78-bafd-186dd5909870.png"/>
+</item>
+<item>
+<title>Build Agents That Do Things</title>
+<link>https://techsnap.in/events/build-agents-that-do-things-952f1d63</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-agents-that-do-things-952f1d63</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[KNOTiC]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0tsQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--033fe0f510fc932be42e9529e17dcac81688b98c/com_bce816f6e4dce8a8_20261207141533.png" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Bengaluru, Karnataka · Bangalore Hackathon: Beyond Tool Calling with MCP Bangalore Hackathon: Beyond Tool Calling with MCP is a one-day, in-person hackathon for AI engineers, developers and builders. The goal is to go past simple function calling and build production-style AI agents that discover, call and chain real-wor…]]></description>
+<content:encoded><![CDATA[<p><img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0tsQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--033fe0f510fc932be42e9529e17dcac81688b98c/com_bce816f6e4dce8a8_20261207141533.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> KNOTiC</li></ul><p>Bangalore Hackathon: Beyond Tool Calling with MCP Bangalore Hackathon: Beyond Tool Calling with MCP is a one-day, in-person hackathon for AI engineers, developers and builders. The goal is to go past simple function calling and build production-style AI agents that discover, call and chain real-world tools using the Model Context Protocol (MCP). Hosted by Hackmamba and KNOTiC, with support from Google for Developers, the event challenges participants to build working agentic systems around real-world problem statements.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-agents-that-do-things-952f1d63">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0tsQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--033fe0f510fc932be42e9529e17dcac81688b98c/com_bce816f6e4dce8a8_20261207141533.png" length="0" type="image/png"/><media:content url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0tsQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--033fe0f510fc932be42e9529e17dcac81688b98c/com_bce816f6e4dce8a8_20261207141533.png" medium="image" type="image/png"/><media:thumbnail url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0tsQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--033fe0f510fc932be42e9529e17dcac81688b98c/com_bce816f6e4dce8a8_20261207141533.png"/>
+</item>
+<item>
+<title>Sarvam Guild : Model Research</title>
+<link>https://techsnap.in/events/sarvam-guild-model-research-1b33b9ad</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/sarvam-guild-model-research-1b33b9ad</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[Arnav Singla]]></dc:creator>
+<category>Other Events</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/h7/8495ee71-ce32-4367-aba2-3296aad7498f.png" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Bengaluru, Karnataka · Sarvam Guild is a small, in-person evening for people leading product and engineering at digital-native companies. The next edition is on model research.We’ll cover the newest checkpoint of our 105B model ; the latest from Saaras, our speech recognition model, and Bulbul, our text to speech model;…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/h7/8495ee71-ce32-4367-aba2-3296aad7498f.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Arnav Singla</li></ul><p>Sarvam Guild is a small, in-person evening for people leading product and engineering at digital-native companies. The next edition is on model research.We’ll cover the newest checkpoint of our 105B model ; the latest from Saaras, our speech recognition model, and Bulbul, our text to speech model; and Sarvam Prism, our decision model built on 105BThe people who trained these models will be in the room for open discussion, and there’s time to meet peers over coffee and food.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/sarvam-guild-model-research-1b33b9ad">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/h7/8495ee71-ce32-4367-aba2-3296aad7498f.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/h7/8495ee71-ce32-4367-aba2-3296aad7498f.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/h7/8495ee71-ce32-4367-aba2-3296aad7498f.png"/>
+</item>
+<item>
+<title>International Conference on Indian Knowledge Systems &amp; SDGs 2026</title>
+<link>https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[Department of Humanities, NMKRV College]]></dc:creator>
+<category>Conferences &amp; Summits</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893/og" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 – 11 Dec 2026 · Bengaluru, Karnataka · Two-day international conference on Indian Knowledge Systems and the UN Sustainable Development Goals, with paper presentations and invited talks. Fees from ₹500 for UG/PG students. Checked on the organiser&#39;s page on 1 Dec 2026.]]></description>
+<content:encoded><![CDATA[<p><img src="https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893/og" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026 – 11 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Department of Humanities, NMKRV College</li></ul><p>Two-day international conference on Indian Knowledge Systems and the UN Sustainable Development Goals, with paper presentations and invited talks. Fees from ₹500 for UG/PG students. Checked on the organiser&#39;s page on 1 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/international-conference-on-indian-knowledge-systems-sdgs-2026-2cf67893/og"/>
+</item>
+<item>
+<title>First Person Robotics 01</title>
+<link>https://techsnap.in/events/first-person-robotics-01-73e7e772</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/first-person-robotics-01-73e7e772</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Competitions</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/br/d0e6ba83-1a51-4cea-86fd-6d7fd2d1c471.png" alt="" style="max-width:100%;height:auto"><br>11 Dec 2026 – 12 Dec 2026 · Bengaluru, Karnataka · An evening for the people actually building robot brains in India. Hosted by Saturn Labs Friday, 11 December · Evening 📍 Venue revealed to confirmed guests 👥 25 seats. That&#39;s it. 🍻 Food and drinks on us all night First Person Robotics is starting, and the first one is for the people in the trenc…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/br/d0e6ba83-1a51-4cea-86fd-6d7fd2d1c471.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Dec 2026 – 12 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Competitions</li></ul><p>An evening for the people actually building robot brains in India. Hosted by Saturn Labs Friday, 11 December · Evening 📍 Venue revealed to confirmed guests 👥 25 seats. That&#39;s it. 🍻 Food and drinks on us all night First Person Robotics is starting, and the first one is for the people in the trenches. We&#39;re bringing together a small group from across Bengaluru who are training their own VLAs or deep in egocentric data. Expect real talk, good music, and food and drinks on us for the night. No pitch decks or panels, and nobody gets on stage to read out a résumé.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/first-person-robotics-01-73e7e772">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/br/d0e6ba83-1a51-4cea-86fd-6d7fd2d1c471.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/br/d0e6ba83-1a51-4cea-86fd-6d7fd2d1c471.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/br/d0e6ba83-1a51-4cea-86fd-6d7fd2d1c471.png"/>
+</item>
 <item>
 <title>Can Your Agent Prove Its Fix Worked? Catch the Double Booking Before You Ship | Hack Hour by Noveum AI</title>
 <link>https://techsnap.in/hackathons/can-your-agent-prove-its-fix-worked-catch-the-double-booking-before-yo-ee3b9d50</link>
@@ -92,20 +176,6 @@
 <description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Bengaluru, Karnataka · Part of Hack Summit 2026. See the full summit: https://magicball.dev/hack-summit-2026 Your agent works in the demo and fails in production. We have spent our time on why, and the fix is not a better prompt. We show our method, then you use it to raise a failing agent’s success rate with runtime pol…]]></description>
 <content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Magicball</li></ul><p>Part of Hack Summit 2026. See the full summit: https://magicball.dev/hack-summit-2026 Your agent works in the demo and fails in production. We have spent our time on why, and the fix is not a better prompt. We show our method, then you use it to raise a failing agent’s success rate with runtime policies only, on a live leaderboard that shows whose harness gains the most. You’ll use: The Failproof CLI, a prepared challenge repo and one fixed model for everyone. It skips a step, calls the wrong tool, loops, or declares success on a task it did not finish.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/the-harness-engineering-challenge-fix-the-agent-not-the-model-hack-hou-9cfd9341">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7i/e4043c4f-89a7-4b2a-af8e-b511637e4b8a.png"/>
-</item>
-<item>
-<title>BGLS AI Conference 2026 Bengaluru: Law, Governance &amp; Innovation</title>
-<link>https://techsnap.in/events/bgls-ai-conference-2026-bengaluru-law-governance-innovation-e8a3ad83</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/bgls-ai-conference-2026-bengaluru-law-governance-innovation-e8a3ad83</guid>
-<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
-<dc:creator><![CDATA[Bespoke Global Legal Summit]]></dc:creator>
-<category>Conferences &amp; Summits</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://pub-789138f13dba424ba1107caed2e3cbfc.r2.dev/bgls-ai-conference-2026-bengaluru/cover/1793030482953-xruli1pc-BGLS-AI-Conference-09th-December.jpeg" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Bengaluru, Karnataka · One-day conference on how AI is changing law, governance and business: AI regulation and the EU AI Act, AI in legal practice and IP, AI and cybersecurity liability, and data privacy, with 70+ speakers. Paid delegate passes. Checked on the organiser&#39;s page on 1 Dec 2026.]]></description>
-<content:encoded><![CDATA[<p><img src="https://pub-789138f13dba424ba1107caed2e3cbfc.r2.dev/bgls-ai-conference-2026-bengaluru/cover/1793030482953-xruli1pc-BGLS-AI-Conference-09th-December.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Bespoke Global Legal Summit</li></ul><p>One-day conference on how AI is changing law, governance and business: AI regulation and the EU AI Act, AI in legal practice and IP, AI and cybersecurity liability, and data privacy, with 70+ speakers. Paid delegate passes. Checked on the organiser&#39;s page on 1 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/bgls-ai-conference-2026-bengaluru-law-governance-innovation-e8a3ad83">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://pub-789138f13dba424ba1107caed2e3cbfc.r2.dev/bgls-ai-conference-2026-bengaluru/cover/1793030482953-xruli1pc-BGLS-AI-Conference-09th-December.jpeg" length="0" type="image/jpeg"/><media:content url="https://pub-789138f13dba424ba1107caed2e3cbfc.r2.dev/bgls-ai-conference-2026-bengaluru/cover/1793030482953-xruli1pc-BGLS-AI-Conference-09th-December.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://pub-789138f13dba424ba1107caed2e3cbfc.r2.dev/bgls-ai-conference-2026-bengaluru/cover/1793030482953-xruli1pc-BGLS-AI-Conference-09th-December.jpeg"/>
 </item>
 <item>
 <title>GRO8 Founder &amp; Funder Mixer</title>
@@ -206,20 +276,6 @@
 <enclosure url="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg" length="0" type="image/jpeg"/><media:content url="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg"/>
 </item>
 <item>
-<title>Agent Skills + MCP: Don&#39;t build agents, build skills</title>
-<link>https://techsnap.in/events/agent-skills-plus-mcp-don-t-build-agents-build-skills-7ed7eb35</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/agent-skills-plus-mcp-don-t-build-agents-build-skills-7ed7eb35</guid>
-<pubDate>Tue, 08 Dec 2026 11:19:07 GMT</pubDate>
-<dc:creator><![CDATA[Indian Data Club]]></dc:creator>
-<category>Webinars</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/a/7/c/3/600_537462947.jpeg" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Bengaluru, Karnataka · **Agent Skills + MCP: Don&#39;t build agents, build skills. (Online Session)** AI agents are evolving, and the next step is not just building more agents but making them smarter with reusable skills and]]></description>
-<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/a/7/c/3/600_537462947.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Webinars</li><li><b>🏢 Organizer:</b> Indian Data Club</li></ul><p>**Agent Skills + MCP: Don&#39;t build agents, build skills. (Online Session)** AI agents are evolving, and the next step is not just building more agents but making them smarter with reusable skills and</p><p>Source: TechSnap · <a href="https://techsnap.in/events/agent-skills-plus-mcp-don-t-build-agents-build-skills-7ed7eb35">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://secure.meetupstatic.com/photos/event/a/7/c/3/600_537462947.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/a/7/c/3/600_537462947.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/a/7/c/3/600_537462947.jpeg"/>
-</item>
-<item>
 <title>GINCELERATOR 3.0 – Graduation &amp; Networking Meet</title>
 <link>https://techsnap.in/events/gincelerator-3-0-graduation-networking-meet-198c06bf</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/gincelerator-3-0-graduation-networking-meet-198c06bf</guid>
@@ -260,34 +316,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png" alt="" style="max-width:100%;height:auto"><br>5 Dec 2026 – 13 Dec 2026 · Bengaluru, Karnataka (online + in person) · Comminent presents Hacker Town is a two-round hackathon at IEEE Week 2026, organised by the BMSCE IEEE Student Branch. Teams take on real problems from the world of smart-city devices: how they talk to each other, survive failures, protect data and act on it. Round 1 is an online idea submission. S…]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 5 Dec 2026 – 13 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> BMSCE IEEE Student Branch</li><li><b>⏳ Register by:</b> 10 Dec 2026</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>Comminent presents Hacker Town is a two-round hackathon at IEEE Week 2026, organised by the BMSCE IEEE Student Branch. Teams take on real problems from the world of smart-city devices: how they talk to each other, survive failures, protect data and act on it. Round 1 is an online idea submission. Shortlisted teams then build for 24 hours at BMS College of Engineering, Bengaluru, on 12–13 December 2026. Why participate Real problems, not textbook ones. The problem statements are set by our industry partner, Comminent, and are built around how connected city systems actually behave. A career opening. Winning teams get direct interviews with Comminent, and candidates selected after the interviews may be offered a full-time paid internship. ₹50,000 prize pool and participation certificates. Free to enter. Round 1 costs nothing. Only teams selected for Round 2 pay the registration fee. Ideas first. Round 1 needs a short PPT, not code. Round 2 is a simulation-only build, so no hardware is needed. How the hackathon works Register and choose. Register your team, pick one track and one problem statement. The choice cannot be changed after you submit. Round 1: Idea submission (online, free)…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png"/>
-</item>
-<item>
-<title>Code Battle</title>
-<link>https://techsnap.in/events/code-battle-1969d52b</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/code-battle-1969d52b</guid>
-<pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus RV Institute of Technology and Management - Bengaluru, India]]></dc:creator>
-<category>Competitions</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_kFX3co0" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Bengaluru, Karnataka · Code Battle is a thrilling competitive coding event where logic, speed, and strategy take center stage. Participants face thought-provoking challenges designed to test their skills under pressure, with unexpected twists that keep the competition fierce and unpredictable. More than just a contest, i…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_kFX3co0" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> GDG on Campus RV Institute of Technology and Management - Bengaluru, India</li></ul><p>Code Battle is a thrilling competitive coding event where logic, speed, and strategy take center stage. Participants face thought-provoking challenges designed to test their skills under pressure, with unexpected twists that keep the competition fierce and unpredictable. More than just a contest, it’s an electrifying experience that celebrates problem-solving, teamwork, and the spirit of coding. Prize Pool: Rs. 3500 (Winner : Rs. 2500 + Runner-Up : Rs. 1000) Registration Fee: Rs.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/code-battle-1969d52b">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_kFX3co0" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_kFX3co0" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_kFX3co0"/>
-</item>
-<item>
-<title>Bug Squash</title>
-<link>https://techsnap.in/events/bug-squash-327f25df</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/bug-squash-327f25df</guid>
-<pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus RV Institute of Technology and Management - Bengaluru, India]]></dc:creator>
-<category>Competitions</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_RD8Z0z3" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Bengaluru, Karnataka · Bug Squash is a fast-paced debugging competition where participants must identify and fix bugs in given code snippets within a tight time frame. The challenge spans three increasingly difficult rounds — testing syntax knowledge, logical reasoning, code efficiency, and time management. Teams of two…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_RD8Z0z3" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> GDG on Campus RV Institute of Technology and Management - Bengaluru, India</li></ul><p>Bug Squash is a fast-paced debugging competition where participants must identify and fix bugs in given code snippets within a tight time frame. The challenge spans three increasingly difficult rounds — testing syntax knowledge, logical reasoning, code efficiency, and time management. Teams of two will compete to squash the most bugs in the shortest time. Strategy, focus, and precision will be key to conquering the final round and claiming victory! Prize Pool: Rs. 3500 (Winner : Rs. 2500 + Runner-Up : Rs. 1000) Registration Fee: Rs.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/bug-squash-327f25df">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_RD8Z0z3" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_RD8Z0z3" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_RD8Z0z3"/>
 </item>
 <item>
 <title>Great International AI Native Summit (GAINS)</title>
@@ -360,20 +388,6 @@
 <enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/1c/9b92f58b-a3cb-4643-b55a-7eb027cf488b.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/1c/9b92f58b-a3cb-4643-b55a-7eb027cf488b.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/1c/9b92f58b-a3cb-4643-b55a-7eb027cf488b.png"/>
 </item>
 <item>
-<title>IPPEC 2026: India Public Policy Education Conference</title>
-<link>https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1</guid>
-<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
-<dc:creator><![CDATA[Association for Public Policy Education (APPE) with CHRIST University]]></dc:creator>
-<category>Conferences &amp; Summits</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1/og" alt="" style="max-width:100%;height:auto"><br>7 Dec 2026 – 8 Dec 2026 · Bengaluru, Karnataka · Second edition of APPE&#39;s annual conference for educators, researchers, policymakers and students on public policy education, including how AI and regulatory reform are changing the field and how to prepare graduates for policy careers. Checked on the organiser&#39;s announcement on 1 Dec 2026.]]></description>
-<content:encoded><![CDATA[<p><img src="https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1/og" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 7 Dec 2026 – 8 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Association for Public Policy Education (APPE) with CHRIST University</li></ul><p>Second edition of APPE&#39;s annual conference for educators, researchers, policymakers and students on public policy education, including how AI and regulatory reform are changing the field and how to prepare graduates for policy careers. Checked on the organiser&#39;s announcement on 1 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/ippec-2026-india-public-policy-education-conference-123fe6d1/og"/>
-</item>
-<item>
 <title>IIM Bangalore Winter Research Methodology Workshop 2026</title>
 <link>https://techsnap.in/events/iim-bangalore-winter-research-methodology-workshop-2026-9aa1e95c</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/iim-bangalore-winter-research-methodology-workshop-2026-9aa1e95c</guid>
@@ -388,34 +402,6 @@
 <enclosure url="https://techsnap.in/events/iim-bangalore-winter-research-methodology-workshop-2026-9aa1e95c/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/iim-bangalore-winter-research-methodology-workshop-2026-9aa1e95c/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/iim-bangalore-winter-research-methodology-workshop-2026-9aa1e95c/og"/>
 </item>
 <item>
-<title>When Should We Pause AI?</title>
-<link>https://techsnap.in/events/when-should-we-pause-ai-5595f445</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/when-should-we-pause-ai-5595f445</guid>
-<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
-<dc:creator><![CDATA[Lossfunk Event Calendar]]></dc:creator>
-<category>Competitions</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o0/816f384a-d966-4b00-99a1-0fce08bcc5dc.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Bengaluru, Karnataka · As AI systems grow more capable, the question of whether and when we should slow down or pause their development is becoming increasingly urgent. What risks would justify a pause? Who should make that decision, and what evidence should they rely on? Would a pause make AI safer, or simply shift deve…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o0/816f384a-d966-4b00-99a1-0fce08bcc5dc.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Lossfunk Event Calendar</li></ul><p>As AI systems grow more capable, the question of whether and when we should slow down or pause their development is becoming increasingly urgent. What risks would justify a pause? Who should make that decision, and what evidence should they rely on? Would a pause make AI safer, or simply shift development to less accountable actors? This talk explores the technical, ethical, and governance challenges of pausing AI development, from identifying dangerous capability thresholds to designing credible mechanisms for oversight and enforcement.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/when-should-we-pause-ai-5595f445">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o0/816f384a-d966-4b00-99a1-0fce08bcc5dc.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o0/816f384a-d966-4b00-99a1-0fce08bcc5dc.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o0/816f384a-d966-4b00-99a1-0fce08bcc5dc.png"/>
-</item>
-<item>
-<title>Agentic Bengaluru: AAIF 1st Anniversary Celebration</title>
-<link>https://techsnap.in/events/agentic-bengaluru-aaif-1st-anniversary-celebration-c7f3375b</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/agentic-bengaluru-aaif-1st-anniversary-celebration-c7f3375b</guid>
-<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
-<dc:creator><![CDATA[AAIF Community Bengaluru]]></dc:creator>
-<category>Conferences &amp; Summits</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/us/1a126ade-69b0-4ca0-b4c7-54b11185ab4a.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Bengaluru, Karnataka · Agentic AI Turns One! 🎉 It’s been an incredible year for the Agentic AI Foundation (AAIF), and what better way to celebrate its first anniversary than by bringing the Bengaluru community together over coffee! This time, we’re keeping things a little different. No formal conference setup or long te…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/us/1a126ade-69b0-4ca0-b4c7-54b11185ab4a.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> AAIF Community Bengaluru</li></ul><p>Agentic AI Turns One! 🎉 It’s been an incredible year for the Agentic AI Foundation (AAIF), and what better way to celebrate its first anniversary than by bringing the Bengaluru community together over coffee! This time, we’re keeping things a little different. No formal conference setup or long technical sessions. Just a casual gathering at a café with fellow developers, builders, and open-source enthusiasts who are excited about the agentic AI ecosystem.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/agentic-bengaluru-aaif-1st-anniversary-celebration-c7f3375b">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/us/1a126ade-69b0-4ca0-b4c7-54b11185ab4a.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/us/1a126ade-69b0-4ca0-b4c7-54b11185ab4a.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/us/1a126ade-69b0-4ca0-b4c7-54b11185ab4a.png"/>
-</item>
-<item>
 <title>Harvesting Tomorrow Summit 2026 (THTS 2026)</title>
 <link>https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36</guid>
@@ -428,20 +414,6 @@
 <description><![CDATA[<img src="https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36/og" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 – 9 Dec 2026 · Bengaluru, Karnataka · Two-day agri-food innovation summit on climate resilience, agritech, rural finance and investment, with an Innovation Showcase where agrifood and climate-tech startups present to investors and corporates. Paid delegate passes. Checked on the organiser&#39;s page on 1 Dec 2026.]]></description>
 <content:encoded><![CDATA[<p><img src="https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36/og" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026 – 9 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> ThinkAg</li></ul><p>Two-day agri-food innovation summit on climate resilience, agritech, rural finance and investment, with an Innovation Showcase where agrifood and climate-tech startups present to investors and corporates. Paid delegate passes. Checked on the organiser&#39;s page on 1 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/harvesting-tomorrow-summit-2026-thts-2026-25b24d36/og"/>
-</item>
-<item>
-<title>Founder Breakfast Mixer</title>
-<link>https://techsnap.in/events/founder-breakfast-mixer-d3d3ae48</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/founder-breakfast-mixer-d3d3ae48</guid>
-<pubDate>Mon, 07 Dec 2026 00:42:02 GMT</pubDate>
-<dc:creator><![CDATA[Gowtham Abhimanyu]]></dc:creator>
-<category>Other Events</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/i2/bce2c695-02d0-4666-96f9-9a0fd811a49b.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Bengaluru, Karnataka · Start your morning with meaningful conversations and valuable connections! The Startup Zone, in association with DBS, invites you to an exclusive Founder Breakfast Mixer – a closed-door networking session bringing together founders and entrepreneurs over breakfast. Connect with fellow founders, exc…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/i2/bce2c695-02d0-4666-96f9-9a0fd811a49b.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Gowtham Abhimanyu</li></ul><p>Start your morning with meaningful conversations and valuable connections! The Startup Zone, in association with DBS, invites you to an exclusive Founder Breakfast Mixer – a closed-door networking session bringing together founders and entrepreneurs over breakfast. Connect with fellow founders, exchange experiences, share ideas, explore potential collaborations and build meaningful relationships within the startup ecosystem. Step away from your usual routine and spend your morning with people who understand the journey of building a business.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/founder-breakfast-mixer-d3d3ae48">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/i2/bce2c695-02d0-4666-96f9-9a0fd811a49b.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/i2/bce2c695-02d0-4666-96f9-9a0fd811a49b.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/i2/bce2c695-02d0-4666-96f9-9a0fd811a49b.png"/>
 </item>
 <item>
 <title>AIBoomi Demo Room | BLR</title>

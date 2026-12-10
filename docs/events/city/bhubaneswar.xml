@@ -6,9 +6,22 @@
 <description>Upcoming events in Bhubaneswar</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/bhubaneswar.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:45:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>LeetCode Daily Challenge Question</title>
+<link>https://techsnap.in/events/leetcode-daily-challenge-question-af826a28</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/leetcode-daily-challenge-question-af826a28</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus C. V. Raman Global University - Bhubaneswar, India]]></dc:creator>
+<category>Competitions</category>
+<category>Bhubaneswar</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ESYH42X" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 – 1 Jan 2027 · Bhubaneswar · 🚀 QUESTION OF THE DAY – COMING THIS THURSDAY! 💻 Hey Everyone! 👋 Our GDG Competitive Coding Group is starting a new initiative to make coding more fun, consistent, and engaging! 🎯 One Day, One Question, One Step Ahead! Every day, we&#39;ll share a coding question on LeetCode to help you: - 🧠 Streng…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ESYH42X" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026 – 1 Jan 2027</li><li><b>📍 Where:</b> Bhubaneswar</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> GDG on Campus C. V. Raman Global University - Bhubaneswar, India</li></ul><p>🚀 QUESTION OF THE DAY – COMING THIS THURSDAY! 💻 Hey Everyone! 👋 Our GDG Competitive Coding Group is starting a new initiative to make coding more fun, consistent, and engaging! 🎯 One Day, One Question, One Step Ahead! Every day, we&#39;ll share a coding question on LeetCode to help you: - 🧠 Strengthen logical thinking and problem-solving skills. - 💡 Improve your coding approach and understanding. - 📈 Build consistency and confidence in DSA. Got stuck while solving? Don&#39;t worry! You can ask your doubts, discuss approaches, and get guidance right here in the group.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/leetcode-daily-challenge-question-af826a28">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ESYH42X" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ESYH42X" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ESYH42X"/>
+</item>
 <item>
 <title>Craft N Code (Odisha)</title>
 <link>https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246</link>

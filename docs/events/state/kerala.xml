@@ -6,9 +6,23 @@
 <description>Upcoming events in Kerala</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/kerala.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:45:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>AIBoomi Demo Room Kochi</title>
+<link>https://techsnap.in/events/aiboomi-demo-room-kochi-9c70d7f0</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/aiboomi-demo-room-kochi-9c70d7f0</guid>
+<pubDate>Thu, 10 Dec 2026 03:44:02 GMT</pubDate>
+<dc:creator><![CDATA[AIBoomi]]></dc:creator>
+<category>Competitions</category>
+<category>Kochi</category>
+<category>Kerala</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/y8/1ffcb159-61e7-4570-b50a-db54eb457f06.png" alt="" style="max-width:100%;height:auto"><br>11 Dec 2026 · Kochi, Kerala · നമസ്കാരം കൊച്ചി! Demo Room is a small, curated room where AI-native founders show their product live and get honest feedback from other builders. No pitch competition. No networking mixer. Just founders helping founders improve their products. How it works Each founder gets a 25-minute slot. Demo y…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/y8/1ffcb159-61e7-4570-b50a-db54eb457f06.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Dec 2026</li><li><b>📍 Where:</b> Kochi, Kerala</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> AIBoomi</li></ul><p>നമസ്കാരം കൊച്ചി! Demo Room is a small, curated room where AI-native founders show their product live and get honest feedback from other builders. No pitch competition. No networking mixer. Just founders helping founders improve their products. How it works Each founder gets a 25-minute slot. Demo your real product with actual user flows. No decks. Tell the room what you&#39;re building, what&#39;s working and where you&#39;re stuck, then get feedback from your peers.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/aiboomi-demo-room-kochi-9c70d7f0">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/y8/1ffcb159-61e7-4570-b50a-db54eb457f06.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/y8/1ffcb159-61e7-4570-b50a-db54eb457f06.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/y8/1ffcb159-61e7-4570-b50a-db54eb457f06.png"/>
+</item>
 <item>
 <title>AIKARTYA: The National Finance Case Competition </title>
 <link>https://unstop.com/competitions/aikartya-the-national-finance-case-competition-kaivalya-2027-indian-institute-of-management-iim-kozhikode-k-1846941</link>

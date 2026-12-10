@@ -6,7 +6,7 @@
 <description>Upcoming events in Telangana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/telangana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 09 Dec 2026 12:02:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:45:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -64,20 +64,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1777a830dc4_q-logo.jpeg" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 – 14 Dec 2026 · Hyderabad, Telangana (online + in person) · Inside the World of Data Science &amp; AI A Real-Time Industry Professional&#39;s Perspective Data Science is transforming the way businesses understand information, solve problems, and make decisions. But what does working with data, building machine learning models, and developing AI-powered solutions lo…]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1777a830dc4_q-logo.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026 – 14 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana (online + in person)</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> RaiseTech</li><li><b>⏳ Register by:</b> 14 Dec 2026</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>Inside the World of Data Science &amp; AI A Real-Time Industry Professional&#39;s Perspective Data Science is transforming the way businesses understand information, solve problems, and make decisions. But what does working with data, building machine learning models, and developing AI-powered solutions look like in the real world? Join us for an insightful one-hour technical webinar with an experienced working professional who also has experience training students in Data Science and related technologies. This session is designed to give you a practical understanding of Data Science, beyond textbook explanations. Expect natural technical discussions, clear explanations, real-world perspectives, and insights into how different technologies come together in the industry. What will be discussed? The session will introduce you to important areas of the Data Science ecosystem, including: Understanding Data Science What Data Science is and why it matters. The Data Science lifecycle. How organizations use data to solve real-world problems. Python for Data Science Python fundamentals and its role in data analysis. NumPy and Pandas. Working with datasets and exploring data. Data Analysis and Visu…</p><p>Source: Unstop · <a href="https://unstop.com/workshops-webinars/inside-the-world-of-data-science-ai-raisetech-1848929">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1777a830dc4_q-logo.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1777a830dc4_q-logo.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1777a830dc4_q-logo.jpeg"/>
-</item>
-<item>
-<title>ML 101 · Episode 1</title>
-<link>https://techsnap.in/events/ml-101-episode-1-3b95ec58</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/ml-101-episode-1-3b95ec58</guid>
-<pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
-<dc:creator><![CDATA[Shahir]]></dc:creator>
-<category>Workshops</category>
-<category>Hyderabad</category>
-<category>Telangana</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/j8/44cc74fa-ca50-42e1-9927-3158c51adead.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 · Hyderabad, Telangana · In-person seats are full. An online repeat of this session runs Wed 9 Dec, 7–9 pm IST: luma.com/antyoeqj A small, hands-on workshop. In two hours, you train your own tiny model. You will: Understand machine learning basics by building your first tiny model. Train it on a real GPU. GPU time is on us…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/j8/44cc74fa-ca50-42e1-9927-3158c51adead.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Shahir</li></ul><p>In-person seats are full. An online repeat of this session runs Wed 9 Dec, 7–9 pm IST: luma.com/antyoeqj A small, hands-on workshop. In two hours, you train your own tiny model. You will: Understand machine learning basics by building your first tiny model. Train it on a real GPU. GPU time is on us. Check how it does on data it has never seen. Who it&#39;s for: developers, students and builders. Basic Python helps. No ML experience needed. Bring a laptop, a charger and your AI agent: Claude, ChatGPT, Gemini, whichever you use. 5 seats in person, 10 online. Registration needs approval.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ml-101-episode-1-3b95ec58">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/j8/44cc74fa-ca50-42e1-9927-3158c51adead.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/j8/44cc74fa-ca50-42e1-9927-3158c51adead.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/j8/44cc74fa-ca50-42e1-9927-3158c51adead.png"/>
 </item>
 <item>
 <title>Off Campus | Hyderabad</title>
