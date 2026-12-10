@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Antler Vc</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Antler Vc</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/antler-vc.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Thu, 10 Dec 2026 19:01:22 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Supabase Builder Day Austin: a 90-Minute Build Challenge at Antler, with Global Finals</title>
+<link>https://techsnap.in/events/supabase-builder-day-austin-a-90-minute-build-challenge-at-antler-with-3dbc9c3c</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/supabase-builder-day-austin-a-90-minute-build-challenge-at-antler-with-3dbc9c3c</guid>
+<pubDate>Thu, 10 Dec 2026 18:58:29 GMT</pubDate>
+<dc:creator><![CDATA[Supabase Community with Antler]]></dc:creator>
+<category>Competitions</category>
+<category>Antler Vc</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n7/86cfb3a2-4eb5-483a-a06d-0a95d5d09611.png" alt="" style="max-width:100%;height:auto"><br>11 Dec 2026 · Antler Vc · Free 90-minute build challenge at Antler VC, 800 Brazos St, Austin: Thu 10 Dec 2026, 5:30–8:30 pm CT. One of 14 cities; Austin finalists go to the global round.]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n7/86cfb3a2-4eb5-483a-a06d-0a95d5d09611.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Dec 2026</li><li><b>📍 Where:</b> Antler Vc</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Supabase Community with Antler</li></ul><p>Free 90-minute build challenge at Antler VC, 800 Brazos St, Austin: Thu 10 Dec 2026, 5:30–8:30 pm CT. One of 14 cities; Austin finalists go to the global round.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/supabase-builder-day-austin-a-90-minute-build-challenge-at-antler-with-3dbc9c3c">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n7/86cfb3a2-4eb5-483a-a06d-0a95d5d09611.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n7/86cfb3a2-4eb5-483a-a06d-0a95d5d09611.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n7/86cfb3a2-4eb5-483a-a06d-0a95d5d09611.png"/>
+</item>
+</channel>
+</rss>

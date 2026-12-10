@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Casagrand Avalon</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Casagrand Avalon</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/casagrand-avalon.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 10 Dec 2026 03:45:42 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 19:01:22 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Build &amp; Blend 20 | Doing Things AI</title>
-<link>https://techsnap.in/events/build-blend-20-doing-things-ai-8b1e585d</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-blend-20-doing-things-ai-8b1e585d</guid>
-<pubDate>Wed, 09 Dec 2026 12:01:51 GMT</pubDate>
-<dc:creator><![CDATA[Doing Things AI]]></dc:creator>
-<category>Other Events</category>
-<category>Casagrand Avalon</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/1j/36dbd8c4-80df-427b-90e5-e5b39438c47f.jpg" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Casagrand Avalon · Build &amp; Blend #20 | AI Builders Night | ₹300 Three hours. Open laptops. Real progress. Got an idea you&#39;ve been meaning to build? A side project that&#39;s been sitting unfinished? Or something you&#39;ve already built and want feedback on? This Wednesday, join Chennai&#39;s AI builders for an evening of buildi…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/1j/36dbd8c4-80df-427b-90e5-e5b39438c47f.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Casagrand Avalon</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Doing Things AI</li></ul><p>Build &amp; Blend #20 | AI Builders Night | ₹300 Three hours. Open laptops. Real progress. Got an idea you&#39;ve been meaning to build? A side project that&#39;s been sitting unfinished? Or something you&#39;ve already built and want feedback on? This Wednesday, join Chennai&#39;s AI builders for an evening of building, experimenting, and collaborating. No lengthy talks. No passive networking. Just people building things together. 💻 What Happens in the Room? Build: Work on your AI app, agent, automation, prototype, or side project.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-blend-20-doing-things-ai-8b1e585d">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/1j/36dbd8c4-80df-427b-90e5-e5b39438c47f.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/uploads/1j/36dbd8c4-80df-427b-90e5-e5b39438c47f.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/uploads/1j/36dbd8c4-80df-427b-90e5-e5b39438c47f.jpg"/>
-</item>
+
 </channel>
 </rss>

@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Parbhani District, Maharashtra, India</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Parbhani District, Maharashtra, India</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/parbhani-district-maharashtra-india.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 10 Dec 2026 03:45:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 19:01:22 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>CODEFEST 2026: Walk with AI</title>
-<link>https://techsnap.in/events/codefest-2026-walk-with-ai-7aad450f</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/codefest-2026-walk-with-ai-7aad450f</guid>
-<pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
-<dc:creator><![CDATA[Syed Asif]]></dc:creator>
-<category>Workshops</category>
-<category>Parbhani District, Maharashtra, India</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/November/01/1793555499732-35bb3b6d-2f9c-429f-8293-e1b3f7334486.png" alt="" style="max-width:100%;height:auto"><br>9 Dec 2026 · Parbhani District, Maharashtra, India · 🚀 CODEFEST 2026: Walk with AI 🤖 AI-Powered Coding Workshop Walk with AI. Code with Purpose. Create the Future. 🎯 What to Expect 🔹 Explore Artificial Intelligence: Understand the fundamentals of AI and its growing impact on technology. 🔹 Discover AI-Powered Coding: Learn how AI tools can suppor…]]></description>
-<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/November/01/1793555499732-35bb3b6d-2f9c-429f-8293-e1b3f7334486.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 9 Dec 2026</li><li><b>📍 Where:</b> Parbhani District, Maharashtra, India</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Syed Asif</li></ul><p>🚀 CODEFEST 2026: Walk with AI 🤖 AI-Powered Coding Workshop Walk with AI. Code with Purpose. Create the Future. 🎯 What to Expect 🔹 Explore Artificial Intelligence: Understand the fundamentals of AI and its growing impact on technology. 🔹 Discover AI-Powered Coding: Learn how AI tools can support coding, problem-solving, and software development. 🔹 Learn by Doing: Explore practical applications of AI and discover new ways to approach technical challenges. 🔹 Connect and Collaborate: Meet fellow students, technology enthusiasts, and aspiring innovators.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/codefest-2026-walk-with-ai-7aad450f">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://media.konfhub.com/event_poster/2026/November/01/1793555499732-35bb3b6d-2f9c-429f-8293-e1b3f7334486.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/November/01/1793555499732-35bb3b6d-2f9c-429f-8293-e1b3f7334486.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/November/01/1793555499732-35bb3b6d-2f9c-429f-8293-e1b3f7334486.png"/>
-</item>
+
 </channel>
 </rss>

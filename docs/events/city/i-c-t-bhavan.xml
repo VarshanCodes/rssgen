@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in I.c.t Bhavan</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in I.c.t Bhavan</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/i-c-t-bhavan.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Thu, 10 Dec 2026 19:01:22 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>IEEE REIGNITE</title>
+<link>https://techsnap.in/events/ieee-reignite-caf1165b</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ieee-reignite-caf1165b</guid>
+<pubDate>Thu, 10 Dec 2026 18:58:29 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Other Events</category>
+<category>I.c.t Bhavan</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n9/5ceb0c6e-aedc-4fbd-95fd-b894e1257abe.png" alt="" style="max-width:100%;height:auto"><br>11 Dec 2026 · I.c.t Bhavan · IEEE REIGNITE is an in-person event. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n9/5ceb0c6e-aedc-4fbd-95fd-b894e1257abe.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Dec 2026</li><li><b>📍 Where:</b> I.c.t Bhavan</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>IEEE REIGNITE is an in-person event. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ieee-reignite-caf1165b">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n9/5ceb0c6e-aedc-4fbd-95fd-b894e1257abe.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n9/5ceb0c6e-aedc-4fbd-95fd-b894e1257abe.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n9/5ceb0c6e-aedc-4fbd-95fd-b894e1257abe.png"/>
+</item>
+</channel>
+</rss>
