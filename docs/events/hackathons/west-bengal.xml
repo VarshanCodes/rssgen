@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Hackathons in West Bengal</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming hackathons in West Bengal</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/west-bengal.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 10 Dec 2026 19:01:22 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 11:15:07 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>Hack Sangram</title>
+<link>https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424</link>
+<guid isPermaLink="false">unstop:1823424</guid>
+<pubDate>Thu, 10 Dec 2026 04:41:02 GMT</pubDate>
+<dc:creator><![CDATA[Department of Information Technology, Jadavpur University]]></dc:creator>
+<category>Hackathons</category>
+<category>Kolkata</category>
+<category>West Bengal</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3442bf06a_1000597177.jpg" alt="" style="max-width:100%;height:auto"><br>24 Nov 2026 – 20 Dec 2026 · Kolkata, West Bengal · Think. Build. Innovate. Event Description Welcome to Hack Sangram, the flagship 12-hour inter-college hackathon of Kernel 1.0, the inaugural Techno-Management Fest organised by the Department of Information Technology, Jadavpur University. Bringing together creative minds, problem-solvers, and tech…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3442bf06a_1000597177.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 24 Nov 2026 – 20 Dec 2026</li><li><b>📍 Where:</b> Kolkata, West Bengal</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Department of Information Technology, Jadavpur University</li><li><b>⏳ Register by:</b> 15 Dec 2026</li><li><b>🏆 Prizes:</b> ₹10,000</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>Think. Build. Innovate. Event Description Welcome to Hack Sangram, the flagship 12-hour inter-college hackathon of Kernel 1.0, the inaugural Techno-Management Fest organised by the Department of Information Technology, Jadavpur University. Bringing together creative minds, problem-solvers, and technology enthusiasts across software development, web technologies, artificial intelligence, and Web3, Hack Sangram is an opportunity to experiment, collaborate, and build impactful working solutions under pressure. Competition Rounds Round 1: IDEATE (PPT Submission) – Teams must submit a presentation addressing their proposed solution for the initial screening round. Final Round: INNOVATE (Offline Hackathon) – Shortlisted teams will participate in a 12-hour offline hackathon to develop and demonstrate their solutions. Important Dates and Venue Registration and Round 1 (IDEATE) PPT Submission Deadline: 16 December 2026, 11:59 PM IST. PPT Screening Round Results: 17 December 2026, 8:00 PM IST. Final Hackathon (Offline – INNOVATE): 20 December 2026, 8:00 AM – 8:00 PM IST. Offline Finale Venue: SMCC Building, Jadavpur University, Salt Lake Campus. Eligibility and Team Formation Open to studen…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3442bf06a_1000597177.jpg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3442bf06a_1000597177.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3442bf06a_1000597177.jpg"/>
+</item>
 </channel>
 </rss>

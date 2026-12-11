@@ -6,9 +6,48 @@
 <description>Upcoming other events in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/other.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 10 Dec 2026 19:01:21 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 11:15:06 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Two Tokens · Ep 1: Garbage In, Garbage Out</title>
+<link>https://techsnap.in/events/two-tokens-ep-1-garbage-in-garbage-out-248be42f</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/two-tokens-ep-1-garbage-in-garbage-out-248be42f</guid>
+<pubDate>Fri, 11 Dec 2026 11:11:28 GMT</pubDate>
+<dc:creator><![CDATA[Think41]]></dc:creator>
+<category>Other Events</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[11 Dec 2026 · Bengaluru, Karnataka]]></description>
+<content:encoded><![CDATA[<ul><li><b>📅 When:</b> 11 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Think41</li></ul><p>Source: TechSnap · <a href="https://techsnap.in/events/two-tokens-ep-1-garbage-in-garbage-out-248be42f">View details and register</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Upgrade Your QA Career with Playwright and AI</title>
+<link>https://techsnap.in/events/upgrade-your-qa-career-with-playwright-and-ai-35de9af0</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/upgrade-your-qa-career-with-playwright-and-ai-35de9af0</guid>
+<pubDate>Fri, 11 Dec 2026 11:11:28 GMT</pubDate>
+<dc:creator><![CDATA[PRINCE SIR]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[11 Dec 2026 · Online]]></description>
+<content:encoded><![CDATA[<ul><li><b>📅 When:</b> 11 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> PRINCE SIR</li></ul><p>Source: TechSnap · <a href="https://techsnap.in/events/upgrade-your-qa-career-with-playwright-and-ai-35de9af0">View details and register</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Scale Smarter, Not Harder: Elastic Robot Orchestration Deep Dive [Ahmedabad]</title>
+<link>https://techsnap.in/events/scale-smarter-not-harder-elastic-robot-orchestration-deep-dive-ahmedab-e394ef13</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/scale-smarter-not-harder-elastic-robot-orchestration-deep-dive-ahmedab-e394ef13</guid>
+<pubDate>Fri, 11 Dec 2026 11:11:28 GMT</pubDate>
+<dc:creator><![CDATA[Suhani Singh]]></dc:creator>
+<category>Other Events</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Ahmedabad, Gujarat · In this session we look at how ERO moves you from fixed, hand-managed robot machines to on-demand automation capacity and then show it working live on Microsoft Azure. This session is for technical practitioners: RPA developers, solution architects, platform admins, CoE leads, and cloud/infrastruct…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Suhani Singh</li></ul><p>In this session we look at how ERO moves you from fixed, hand-managed robot machines to on-demand automation capacity and then show it working live on Microsoft Azure. This session is for technical practitioners: RPA developers, solution architects, platform admins, CoE leads, and cloud/infrastructure engineers who run unattended automations and want better utilization, lower overhead, and less time spent looking after VMs. What You&#39;ll Learn Introduction to Elastic Robot Orchestration Learn how ERO automatically scales your unattended robots in your own cloud.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/scale-smarter-not-harder-elastic-robot-orchestration-deep-dive-ahmedab-e394ef13">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png"/>
+</item>
 <item>
 <title>Futuready by H2S · Karnavati University, Gandhinagar</title>
 <link>https://techsnap.in/events/futuready-by-h2s-karnavati-university-gandhinagar-a1622b21</link>
@@ -434,19 +473,6 @@
 <enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/he/917f0e30-97ce-4991-b03e-3a277b9c1497.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/he/917f0e30-97ce-4991-b03e-3a277b9c1497.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/he/917f0e30-97ce-4991-b03e-3a277b9c1497.png"/>
 </item>
 <item>
-<title>SBOM and AI Vulnerabilities: How AccuKnox Stops the Attack</title>
-<link>https://techsnap.in/events/sbom-and-ai-vulnerabilities-how-accuknox-stops-the-attack-ee1b410c</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/sbom-and-ai-vulnerabilities-how-accuknox-stops-the-attack-ee1b410c</guid>
-<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
-<dc:creator><![CDATA[Kubernetes and Cloud Native Security India]]></dc:creator>
-<category>Other Events</category>
-<category>Online</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/e/a/3/9/600_536999961.jpeg" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Online · Software components and AI models can introduce vulnerabilities at different stages of development and deployment. Knowing what goes into your systems, where risks emerge, and how to address them is becoming increasingly important. Join Netpoleons and AccuKnox for a practical discussion on software…]]></description>
-<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/e/a/3/9/600_536999961.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Kubernetes and Cloud Native Security India</li></ul><p>Software components and AI models can introduce vulnerabilities at different stages of development and deployment. Knowing what goes into your systems, where risks emerge, and how to address them is becoming increasingly important. Join Netpoleons and AccuKnox for a practical discussion on software supply chain security and AI vulnerabilities, including: - Why SBOMs and AI-BOMs matter for security and regulatory compliance. - How vulnerable components and AI models make their way into production. - Where AI-specific risks emerge across models, training data, and agent behavior.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/sbom-and-ai-vulnerabilities-how-accuknox-stops-the-attack-ee1b410c">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://secure.meetupstatic.com/photos/event/e/a/3/9/600_536999961.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/e/a/3/9/600_536999961.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/e/a/3/9/600_536999961.jpeg"/>
-</item>
-<item>
 <title>AI Founders Mixer</title>
 <link>https://techsnap.in/events/ai-founders-mixer-0c6045fa</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-founders-mixer-0c6045fa</guid>
@@ -473,20 +499,6 @@
 <enclosure url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796412674.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796412674.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796412674.png"/>
 </item>
 <item>
-<title>Life Beyond Campus</title>
-<link>https://techsnap.in/events/life-beyond-campus-604c1107</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/life-beyond-campus-604c1107</guid>
-<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus Bangalore Institute of Technology - Bengaluru, India]]></dc:creator>
-<category>Other Events</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IZuJDe7" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Bengaluru, Karnataka · Life Beyond Campus An honest, practical look at what matters beyond classrooms and grades. College is more than attending lectures, completing assignments, and chasing CGPA. It is also about discovering your interests, building skills, gaining experience, and preparing for the opportunities waiting…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IZuJDe7" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Bangalore Institute of Technology - Bengaluru, India</li></ul><p>Life Beyond Campus An honest, practical look at what matters beyond classrooms and grades. College is more than attending lectures, completing assignments, and chasing CGPA. It is also about discovering your interests, building skills, gaining experience, and preparing for the opportunities waiting beyond campus. Life Beyond Campus, co-hosted by Google Developer Groups On Campus – BIT, is an interactive session designed especially for first-year students of CSE and allied branches at Bangalore Institute of Technology.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/life-beyond-campus-604c1107">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IZuJDe7" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IZuJDe7" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IZuJDe7"/>
-</item>
-<item>
 <title>Code Conquest</title>
 <link>https://techsnap.in/events/code-conquest-f67fedc6</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/code-conquest-f67fedc6</guid>
@@ -511,20 +523,6 @@
 <description><![CDATA[<img src="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Bengaluru, Karnataka · Interactive role-play game on how bias enters AI systems: teams investigate real cases of algorithmic failure in finance, healthcare and hiring, then discuss fixes with researchers. No coding background needed. Checked on the organiser&#39;s page on 1 Dec 2026.]]></description>
 <content:encoded><![CDATA[<p><img src="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Swissnex in India with Aapti Institute</li></ul><p>Interactive role-play game on how bias enters AI systems: teams investigate real cases of algorithmic failure in finance, healthcare and hiring, then discuss fixes with researchers. No coding background needed. Checked on the organiser&#39;s page on 1 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-bias-hunt-navigating-ethics-decisions-and-ai-accountability-f5c59f11">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg" length="0" type="image/jpeg"/><media:content url="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://swissnex.org/app/uploads/2026/11/FINAL_AI-Bias-Hunt_News-Page-Website-Banner-1200x628-c-default.jpg"/>
-</item>
-<item>
-<title>Off Campus | Mumbai</title>
-<link>https://techsnap.in/events/off-campus-mumbai-ed7ff2a7</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/off-campus-mumbai-ed7ff2a7</guid>
-<pubDate>Tue, 08 Dec 2026 23:47:58 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Other Events</category>
-<category>Mumbai</category>
-<category>Maharashtra</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://og-images.growthx.club/api/events/og?title=Off%20Campus%20%7C%20Mumbai&amp;imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2FMEDIA%2Fudayan_walvekar_4a7c6a024a%2F4e094ec847-offcampus_cover.png" alt="" style="max-width:100%;height:auto"><br>10 Dec 2026 · Mumbai, Maharashtra · GrowthX presents Off Campus, sponsored by AWS. Bringing together India&#39;s best student builders. We take you off campus to the best spots in your city, with…]]></description>
-<content:encoded><![CDATA[<p><img src="https://og-images.growthx.club/api/events/og?title=Off%20Campus%20%7C%20Mumbai&amp;imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2FMEDIA%2Fudayan_walvekar_4a7c6a024a%2F4e094ec847-offcampus_cover.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 10 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>GrowthX presents Off Campus, sponsored by AWS. Bringing together India&#39;s best student builders. We take you off campus to the best spots in your city, with…</p><p>Source: TechSnap · <a href="https://techsnap.in/events/off-campus-mumbai-ed7ff2a7">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://og-images.growthx.club/api/events/og?title=Off%20Campus%20%7C%20Mumbai&amp;imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2FMEDIA%2Fudayan_walvekar_4a7c6a024a%2F4e094ec847-offcampus_cover.png" length="0" type="image/jpeg"/><media:content url="https://og-images.growthx.club/api/events/og?title=Off%20Campus%20%7C%20Mumbai&amp;imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2FMEDIA%2Fudayan_walvekar_4a7c6a024a%2F4e094ec847-offcampus_cover.png" medium="image" type="image/jpeg"/><media:thumbnail url="https://og-images.growthx.club/api/events/og?title=Off%20Campus%20%7C%20Mumbai&amp;imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2FMEDIA%2Fudayan_walvekar_4a7c6a024a%2F4e094ec847-offcampus_cover.png"/>
 </item>
 <item>
 <title>Auto EV Bharat 2026</title>

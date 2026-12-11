@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 10 Dec 2026 19:01:21 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 11:15:06 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Scale Smarter, Not Harder: Elastic Robot Orchestration Deep Dive [Ahmedabad]</title>
+<link>https://techsnap.in/events/scale-smarter-not-harder-elastic-robot-orchestration-deep-dive-ahmedab-e394ef13</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/scale-smarter-not-harder-elastic-robot-orchestration-deep-dive-ahmedab-e394ef13</guid>
+<pubDate>Fri, 11 Dec 2026 11:11:28 GMT</pubDate>
+<dc:creator><![CDATA[Suhani Singh]]></dc:creator>
+<category>Other Events</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Ahmedabad, Gujarat · In this session we look at how ERO moves you from fixed, hand-managed robot machines to on-demand automation capacity and then show it working live on Microsoft Azure. This session is for technical practitioners: RPA developers, solution architects, platform admins, CoE leads, and cloud/infrastruct…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Suhani Singh</li></ul><p>In this session we look at how ERO moves you from fixed, hand-managed robot machines to on-demand automation capacity and then show it working live on Microsoft Azure. This session is for technical practitioners: RPA developers, solution architects, platform admins, CoE leads, and cloud/infrastructure engineers who run unattended automations and want better utilization, lower overhead, and less time spent looking after VMs. What You&#39;ll Learn Introduction to Elastic Robot Orchestration Learn how ERO automatically scales your unattended robots in your own cloud.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/scale-smarter-not-harder-elastic-robot-orchestration-deep-dive-ahmedab-e394ef13">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/1m/f22818d1-50f6-4403-89e1-a0c934d76578.png"/>
+</item>
 <item>
 <title>Futuready by H2S · Karnavati University, Gandhinagar</title>
 <link>https://techsnap.in/events/futuready-by-h2s-karnavati-university-gandhinagar-a1622b21</link>
