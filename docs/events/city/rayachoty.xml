@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Rayachoty</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Rayachoty</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/rayachoty.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sat, 12 Dec 2026 06:14:13 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Crack the Interview: A Roadmap to Your First Job</title>
+<link>https://techsnap.in/events/crack-the-interview-a-roadmap-to-your-first-job-71d95a75</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/crack-the-interview-a-roadmap-to-your-first-job-71d95a75</guid>
+<pubDate>Sat, 12 Dec 2026 06:11:19 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Sri Sai Institute of Technology & Science - Rayachoty, India]]></dc:creator>
+<category>Other Events</category>
+<category>Rayachoty</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_082mNV8" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Rayachoty · Join us for an interesting session on &quot;Crack the Interview: A Roadmap to Your First Job.&quot; This session will be led by a Microsoft employee, who will share useful insights on how to prepare for interviews and take your first step towards a successful career. Learn about interview preparation, commun…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_082mNV8" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Rayachoty</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Sri Sai Institute of Technology &amp; Science - Rayachoty, India</li></ul><p>Join us for an interesting session on &quot;Crack the Interview: A Roadmap to Your First Job.&quot; This session will be led by a Microsoft employee, who will share useful insights on how to prepare for interviews and take your first step towards a successful career. Learn about interview preparation, communication skills, common interview questions, and tips to build confidence during the hiring process. Whether you are preparing for your first interview or planning your career, this session will help you understand what to expect and how to get started.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/crack-the-interview-a-roadmap-to-your-first-job-71d95a75">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_082mNV8" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_082mNV8" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_082mNV8"/>
+</item>
+</channel>
+</rss>

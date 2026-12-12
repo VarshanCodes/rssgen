@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Le Royal Park</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Le Royal Park</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/le-royal-park.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sat, 12 Dec 2026 06:14:13 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>From Jira Admin to AI Orchestrator</title>
+<link>https://techsnap.in/events/from-jira-admin-to-ai-orchestrator-e4b8bb2e</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/from-jira-admin-to-ai-orchestrator-e4b8bb2e</guid>
+<pubDate>Sat, 12 Dec 2026 06:11:19 GMT</pubDate>
+<dc:creator><![CDATA[Atlassian Community Events]]></dc:creator>
+<category>Other Events</category>
+<category>Le Royal Park</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-atlassian/events/Atlassian%20Logo_MPeiwjA.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Le Royal Park · Explore how Atlassian administration is evolving with AI, Rovo, and intelligent automation. Discover how Jira Administrators can move beyond traditional configurations to become AI Orchestrators.]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-atlassian/events/Atlassian%20Logo_MPeiwjA.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Le Royal Park</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Atlassian Community Events</li></ul><p>Explore how Atlassian administration is evolving with AI, Rovo, and intelligent automation. Discover how Jira Administrators can move beyond traditional configurations to become AI Orchestrators.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/from-jira-admin-to-ai-orchestrator-e4b8bb2e">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-atlassian/events/Atlassian%20Logo_MPeiwjA.png" length="0" type="image/png"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-atlassian/events/Atlassian%20Logo_MPeiwjA.png" medium="image" type="image/png"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-atlassian/events/Atlassian%20Logo_MPeiwjA.png"/>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Devx</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Devx</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/devx.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sat, 12 Dec 2026 06:14:13 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>How Founders &amp; Operators Use AI : Surat edition</title>
+<link>https://techsnap.in/events/how-founders-operators-use-ai-surat-edition-5cdcc6b9</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/how-founders-operators-use-ai-surat-edition-5cdcc6b9</guid>
+<pubDate>Sat, 12 Dec 2026 06:11:19 GMT</pubDate>
+<dc:creator><![CDATA[eChai Ventures]]></dc:creator>
+<category>Other Events</category>
+<category>Devx</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ey/398b3b55-d2c1-47e9-a0fd-1681352159ba.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 · Devx · A gathering of builders who are actively working with the latest AI tools across coding, product, marketing, sales, and internal operations. The conversation centers on what tools people are trying, how they decide what to adopt, and how they stay current as things keep evolving. Founders share the…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ey/398b3b55-d2c1-47e9-a0fd-1681352159ba.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026</li><li><b>📍 Where:</b> Devx</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> eChai Ventures</li></ul><p>A gathering of builders who are actively working with the latest AI tools across coding, product, marketing, sales, and internal operations. The conversation centers on what tools people are trying, how they decide what to adopt, and how they stay current as things keep evolving. Founders share the stack they rely on, what they have dropped, and what has genuinely improved speed or output. Operators walk through the workflows they use day to day, how they structure prompts, where automation fits in, and what still requires human judgment.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/how-founders-operators-use-ai-surat-edition-5cdcc6b9">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ey/398b3b55-d2c1-47e9-a0fd-1681352159ba.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ey/398b3b55-d2c1-47e9-a0fd-1681352159ba.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ey/398b3b55-d2c1-47e9-a0fd-1681352159ba.png"/>
+</item>
+</channel>
+</rss>

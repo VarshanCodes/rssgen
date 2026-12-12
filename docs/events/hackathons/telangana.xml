@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Telangana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/telangana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 11 Dec 2026 11:15:07 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 06:14:13 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Hack with Hyderabad 4.0</title>
+<link>https://techsnap.in/hackathons/hack-with-hyderabad-4-0-35e80cb9</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/hack-with-hyderabad-4-0-35e80cb9</guid>
+<pubDate>Sat, 12 Dec 2026 06:11:19 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Hackathons</category>
+<category>Hyderabad</category>
+<category>Telangana</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://techsnap-beta.b-cdn.net/events/posters/4585a84752b048c5b42547e18ecb2fd1.png" alt="" style="max-width:100%;height:auto"><br>18 Dec 2026 · Hyderabad, Telangana · Hack with Hyderabad 4.0 is an in-person event in Hyderabad. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://techsnap-beta.b-cdn.net/events/posters/4585a84752b048c5b42547e18ecb2fd1.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Hackathons</li></ul><p>Hack with Hyderabad 4.0 is an in-person event in Hyderabad. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/hack-with-hyderabad-4-0-35e80cb9">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://techsnap-beta.b-cdn.net/events/posters/4585a84752b048c5b42547e18ecb2fd1.png" length="0" type="image/png"/><media:content url="https://techsnap-beta.b-cdn.net/events/posters/4585a84752b048c5b42547e18ecb2fd1.png" medium="image" type="image/png"/><media:thumbnail url="https://techsnap-beta.b-cdn.net/events/posters/4585a84752b048c5b42547e18ecb2fd1.png"/>
+</item>
 <item>
 <title>ThinkSprint 3.0</title>
 <link>https://techsnap.in/hackathons/thinksprint-3-0-9ad27450</link>

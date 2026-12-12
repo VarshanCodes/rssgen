@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 11 Dec 2026 11:15:07 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 06:14:13 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Buildathon 1.0</title>
+<link>https://techsnap.in/hackathons/buildathon-1-0-6de22f45</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/buildathon-1-0-6de22f45</guid>
+<pubDate>Sat, 12 Dec 2026 06:11:19 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Hackathons</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://techsnap.in/events/buildathon-1-0-6de22f45/og" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 – 17 Dec 2026 · Delhi, Delhi · Buildathon 1.0 is an in-person event in Delhi NCR. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://techsnap.in/events/buildathon-1-0-6de22f45/og" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026 – 17 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Hackathons</li></ul><p>Buildathon 1.0 is an in-person event in Delhi NCR. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/buildathon-1-0-6de22f45">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://techsnap.in/events/buildathon-1-0-6de22f45/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/buildathon-1-0-6de22f45/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/buildathon-1-0-6de22f45/og"/>
+</item>
 <item>
 <title>PRASTUTI IDEATHON 2027 | Sustainable Development for Viksit Bharat: Towards a Greener Nation</title>
 <link>https://unstop.com/competitions/prastuti-ideathon-2027-sustainable-development-for-viksit-bharat-towards-a-greener-nation-jagan-institute-o-1846795</link>
