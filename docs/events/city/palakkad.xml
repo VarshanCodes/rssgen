@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Palakkad</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Palakkad</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/palakkad.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Opensource Bytes: Ignite Your Curiosity</title>
+<link>https://techsnap.in/events/opensource-bytes-ignite-your-curiosity-b65cfaae</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/opensource-bytes-ignite-your-curiosity-b65cfaae</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Government Engineering College - Palakkad, India]]></dc:creator>
+<category>Other Events</category>
+<category>Palakkad</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 5 Jan 2027 · Palakkad · Join us for &#39;Opensource Bytes,&#39; an exciting month-long journey into the world of open source! Starting on December 15th, 2026, we&#39;ll share a captivating poster every Tuesday at 8 PM. Dive into intriguing open-source facts, explore popular tools, and get insights into thriving communities. This is y…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 5 Jan 2027</li><li><b>📍 Where:</b> Palakkad</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Government Engineering College - Palakkad, India</li></ul><p>Join us for &#39;Opensource Bytes,&#39; an exciting month-long journey into the world of open source! Starting on December 15th, 2026, we&#39;ll share a captivating poster every Tuesday at 8 PM. Dive into intriguing open-source facts, explore popular tools, and get insights into thriving communities. This is your chance to ignite your curiosity and discover how you can contribute. Get ready to unlock the potential of open source. See you online! Join WhatsApp Channel to get Open Source Bytes: https://whatsapp.com/channel/0029VbA1AWR2ER6qXU5jop1g</p><p>Source: TechSnap · <a href="https://techsnap.in/events/opensource-bytes-ignite-your-curiosity-b65cfaae">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b"/>
+</item>
+</channel>
+</rss>

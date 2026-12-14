@@ -6,9 +6,273 @@
 <description>Upcoming other events in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/other.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 13 Dec 2026 13:57:36 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Studio Hour 2</title>
+<link>https://techsnap.in/events/studio-hour-2-30989afe</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/studio-hour-2-30989afe</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[OpenAI Student Collective at Amrita Vishwa Vidyapeetham]]></dc:creator>
+<category>Other Events</category>
+<category>Main Canteen (sopanam)</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 · Main Canteen (sopanam) · Studio Hour 2 is an in-person event organised by OpenAI Student Collective at Amrita Vishwa Vidyapeetham. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026</li><li><b>📍 Where:</b> Main Canteen (sopanam)</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> OpenAI Student Collective at Amrita Vishwa Vidyapeetham</li></ul><p>Studio Hour 2 is an in-person event organised by OpenAI Student Collective at Amrita Vishwa Vidyapeetham. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/studio-hour-2-30989afe">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png"/>
+</item>
+<item>
+<title>AI Unplugged: Beyond the Hype</title>
+<link>https://techsnap.in/events/ai-unplugged-beyond-the-hype-84e50ad9</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-unplugged-beyond-the-hype-84e50ad9</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Other Events</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 · Not given · Cloud Native Nashik in CNCF community. Open Community Groups, where Open Source communities thrive.]]></description>
+<content:encoded><![CDATA[<p><img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>Cloud Native Nashik in CNCF community. Open Community Groups, where Open Source communities thrive.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-unplugged-beyond-the-hype-84e50ad9">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" length="0" type="image/webp"/><media:content url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" medium="image" type="image/webp"/><media:thumbnail url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp"/>
+</item>
+<item>
+<title>Beyond glue scripts: Orchestrating TF, Ansible, K8s &amp; self-service infra</title>
+<link>https://techsnap.in/events/beyond-glue-scripts-orchestrating-tf-ansible-k8s-self-service-infra-7b920e74</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/beyond-glue-scripts-orchestrating-tf-ansible-k8s-self-service-infra-7b920e74</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Platform Engineers Bangalore]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 16 Dec 2026 · Online · Every platform team already has the tools: Terraform for infrastructure, Ansible for configuration, Docker and Kubernetes for workloads, Prometheus and Grafana to watch it all. And it already has ways to run workflows around them: cron jobs, Argo Workflows on the cluster, AWX for playbooks, CI pipe…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 16 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Platform Engineers Bangalore</li></ul><p>Every platform team already has the tools: Terraform for infrastructure, Ansible for configuration, Docker and Kubernetes for workloads, Prometheus and Grafana to watch it all. And it already has ways to run workflows around them: cron jobs, Argo Workflows on the cluster, AWX for playbooks, CI pipelines bent into schedulers. Each one works. The problem is that they&#39;re spread across tools, so no single place shows what ran, what failed or what depends on what. This session shows what changes when one orchestrator sits on top of those tools instead.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/beyond-glue-scripts-orchestrating-tf-ansible-k8s-self-service-infra-7b920e74">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg"/>
+</item>
+<item>
+<title>Frontier Transformation: Reimagining Business with the New Microsoft 365 Copilot</title>
+<link>https://techsnap.in/events/frontier-transformation-reimagining-business-with-the-new-microsoft-36-4db23857</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/frontier-transformation-reimagining-business-with-the-new-microsoft-36-4db23857</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Microsoft Reactor Bengaluru]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/7/9/c/8/600_537271176.jpeg" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 · Online · Move beyond AI-assisted productivity to an AI-first enterprise, where the New Microsoft 365 Copilot with Copilot Cowork, Code, Autopilot and intelligent agents work alongside people to transform business processes, accelerate innovation, and unlock measurable business value, powered by organization…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/7/9/c/8/600_537271176.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Microsoft Reactor Bengaluru</li></ul><p>Move beyond AI-assisted productivity to an AI-first enterprise, where the New Microsoft 365 Copilot with Copilot Cowork, Code, Autopilot and intelligent agents work alongside people to transform business processes, accelerate innovation, and unlock measurable business value, powered by organizational intelligence and built on a foundation of trust.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/frontier-transformation-reimagining-business-with-the-new-microsoft-36-4db23857">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/7/9/c/8/600_537271176.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/7/9/c/8/600_537271176.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/7/9/c/8/600_537271176.jpeg"/>
+</item>
+<item>
+<title>Women in Data 2026</title>
+<link>https://techsnap.in/events/women-in-data-2026-f6cdf543</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/women-in-data-2026-f6cdf543</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://techsnap.in/events/women-in-data-2026-f6cdf543/og" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 19 Dec 2026 · Online · Women in Data 2026 is an online event. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://techsnap.in/events/women-in-data-2026-f6cdf543/og" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 19 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>Women in Data 2026 is an online event. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/women-in-data-2026-f6cdf543">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://techsnap.in/events/women-in-data-2026-f6cdf543/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/women-in-data-2026-f6cdf543/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/women-in-data-2026-f6cdf543/og"/>
+</item>
+<item>
+<title>TechFiesta&#39;27</title>
+<link>https://techsnap.in/events/techfiesta-27-948fcd5a</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/techfiesta-27-948fcd5a</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Pune Institute Of Computer Technology (PICT) Pune]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796395205.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 21 Feb 2027 · Online · TechFiesta&#39;27 is an online event organised by Pune Institute Of Computer Technology (PICT) Pune. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796395205.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 21 Feb 2027</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Pune Institute Of Computer Technology (PICT) Pune</li></ul><p>TechFiesta&#39;27 is an online event organised by Pune Institute Of Computer Technology (PICT) Pune. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/techfiesta-27-948fcd5a">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796395205.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796395205.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796395205.png"/>
+</item>
+<item>
+<title>Unscripted &#39;26</title>
+<link>https://techsnap.in/events/unscripted-26-350fada7</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/unscripted-26-350fada7</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Vellore Institute of Technology (VIT), Chennai]]></dc:creator>
+<category>Other Events</category>
+<category>Chennai</category>
+<category>Tamil Nadu</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b13682fcbe50_unscripted-26.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 · Chennai, Tamil Nadu · Unscripted &#39;26 is an in-person event organised by Vellore Institute of Technology (VIT), Chennai in Chennai. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b13682fcbe50_unscripted-26.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026</li><li><b>📍 Where:</b> Chennai, Tamil Nadu</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Vellore Institute of Technology (VIT), Chennai</li></ul><p>Unscripted &#39;26 is an in-person event organised by Vellore Institute of Technology (VIT), Chennai in Chennai. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/unscripted-26-350fada7">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b13682fcbe50_unscripted-26.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b13682fcbe50_unscripted-26.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b13682fcbe50_unscripted-26.png"/>
+</item>
+<item>
+<title>Opensource Bytes: Ignite Your Curiosity</title>
+<link>https://techsnap.in/events/opensource-bytes-ignite-your-curiosity-b65cfaae</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/opensource-bytes-ignite-your-curiosity-b65cfaae</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Government Engineering College - Palakkad, India]]></dc:creator>
+<category>Other Events</category>
+<category>Palakkad</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 5 Jan 2027 · Palakkad · Join us for &#39;Opensource Bytes,&#39; an exciting month-long journey into the world of open source! Starting on December 15th, 2026, we&#39;ll share a captivating poster every Tuesday at 8 PM. Dive into intriguing open-source facts, explore popular tools, and get insights into thriving communities. This is y…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 5 Jan 2027</li><li><b>📍 Where:</b> Palakkad</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Government Engineering College - Palakkad, India</li></ul><p>Join us for &#39;Opensource Bytes,&#39; an exciting month-long journey into the world of open source! Starting on December 15th, 2026, we&#39;ll share a captivating poster every Tuesday at 8 PM. Dive into intriguing open-source facts, explore popular tools, and get insights into thriving communities. This is your chance to ignite your curiosity and discover how you can contribute. Get ready to unlock the potential of open source. See you online! Join WhatsApp Channel to get Open Source Bytes: https://whatsapp.com/channel/0029VbA1AWR2ER6qXU5jop1g</p><p>Source: TechSnap · <a href="https://techsnap.in/events/opensource-bytes-ignite-your-curiosity-b65cfaae">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_0c3oM6b"/>
+</item>
+<item>
+<title>Ucanly AI Innovation Festival 2026</title>
+<link>https://techsnap.in/events/ucanly-ai-innovation-festival-2026-79c1c571</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ucanly-ai-innovation-festival-2026-79c1c571</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Abhilash Achar]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/December/02/1796220230886-b30196f4-7888-457a-9c4c-0f8ddca967e9.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 · Online · Ucanly AI Innovation Festival 2026 Explore Artificial Intelligence. Build Real-World Projects. Shape the Future. Welcome to Ucanly AI Innovation Festival 2026, an initiative by Ucanly Infotech LLP, designed to bring students closer to the future of Artificial Intelligence, Generative AI, and emergi…]]></description>
+<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/December/02/1796220230886-b30196f4-7888-457a-9c4c-0f8ddca967e9.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Abhilash Achar</li></ul><p>Ucanly AI Innovation Festival 2026 Explore Artificial Intelligence. Build Real-World Projects. Shape the Future. Welcome to Ucanly AI Innovation Festival 2026, an initiative by Ucanly Infotech LLP, designed to bring students closer to the future of Artificial Intelligence, Generative AI, and emerging technologies. As technology continues to transform industries, developing practical AI skills has become essential for the next generation of professionals.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ucanly-ai-innovation-festival-2026-79c1c571">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://media.konfhub.com/event_poster/2026/December/02/1796220230886-b30196f4-7888-457a-9c4c-0f8ddca967e9.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/December/02/1796220230886-b30196f4-7888-457a-9c4c-0f8ddca967e9.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/December/02/1796220230886-b30196f4-7888-457a-9c4c-0f8ddca967e9.png"/>
+</item>
+<item>
+<title>GitHub Copilot Day</title>
+<link>https://techsnap.in/events/github-copilot-day-9b2ca49c</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/github-copilot-day-9b2ca49c</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Microsoft Reactor Bengaluru]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/b/e/d/2/600_537528850.jpeg" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 16 Dec 2026 · Online · Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so you can focus on what ships. Then try the workflows yourself. What you’ll explore at Copilot Day: - Focus…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/b/e/d/2/600_537528850.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 16 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Microsoft Reactor Bengaluru</li></ul><p>Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so you can focus on what ships. Then try the workflows yourself. What you’ll explore at Copilot Day: - Focus on the outcome, not the model. Copilot Fusion determines whether to use one model or combine multiple models, balancing quality, speed, and cost for the task. - Design workflows that fit how you build.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/github-copilot-day-9b2ca49c">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/b/e/d/2/600_537528850.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/b/e/d/2/600_537528850.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/b/e/d/2/600_537528850.jpeg"/>
+</item>
+<item>
+<title>Beyond Data: Decisions That Drive Growth</title>
+<link>https://techsnap.in/events/beyond-data-decisions-that-drive-growth-1a06c08a</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/beyond-data-decisions-that-drive-growth-1a06c08a</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Other Events</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9l/c0d80d8d-c61e-4571-977b-6f57702da31c.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 · Delhi, Delhi · Hosted by Amit Sharma (Canny Alley) and Ritesh Shah (SwiftSeed Ventures), together with Sisense. Beyond Data: Decisions That Drive Growth A curated CTO roundtable with engineering leaders, exploring how organizations can turn enterprise data into intelligence that drives better decisions and measur…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9l/c0d80d8d-c61e-4571-977b-6f57702da31c.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>Hosted by Amit Sharma (Canny Alley) and Ritesh Shah (SwiftSeed Ventures), together with Sisense. Beyond Data: Decisions That Drive Growth A curated CTO roundtable with engineering leaders, exploring how organizations can turn enterprise data into intelligence that drives better decisions and measurable business outcomes. What the session will cover: - Transforming fragmented enterprise data into actionable business intelligence - Building a stronger data and analytics foundation for growth and AI adoption - Empowering teams and customers with timely, contextual insights - Moving beyond</p><p>Source: TechSnap · <a href="https://techsnap.in/events/beyond-data-decisions-that-drive-growth-1a06c08a">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9l/c0d80d8d-c61e-4571-977b-6f57702da31c.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9l/c0d80d8d-c61e-4571-977b-6f57702da31c.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9l/c0d80d8d-c61e-4571-977b-6f57702da31c.png"/>
+</item>
+<item>
+<title>TinyFish Power User Dinner | Delhi NCR</title>
+<link>https://techsnap.in/events/tinyfish-power-user-dinner-delhi-ncr-af055bec</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/tinyfish-power-user-dinner-delhi-ncr-af055bec</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[TinyFish Events]]></dc:creator>
+<category>Other Events</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/r4/7b5279fa-2015-4581-8c8c-5c4c6e0db9ff.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Delhi, Delhi · TinyFish Power User Dinner | Delhi NCRAn invite-only dinner for the people building most with TinyFish in Delhi NCR. The Power User Dinner is a small, curated evening for about developers, founders and working professionals who are already building with TinyFish. They&#39;re running agents on the live…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/r4/7b5279fa-2015-4581-8c8c-5c4c6e0db9ff.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> TinyFish Events</li></ul><p>TinyFish Power User Dinner | Delhi NCRAn invite-only dinner for the people building most with TinyFish in Delhi NCR. The Power User Dinner is a small, curated evening for about developers, founders and working professionals who are already building with TinyFish. They&#39;re running agents on the live web, automating real workflows and pushing the product to its limits. It&#39;s a chance to meet the other serious builders in the city and see what they&#39;ve shipped. You&#39;ll also talk directly with the TinyFish team about what&#39;s working, what&#39;s broken and what you want next.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tinyfish-power-user-dinner-delhi-ncr-af055bec">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/r4/7b5279fa-2015-4581-8c8c-5c4c6e0db9ff.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/r4/7b5279fa-2015-4581-8c8c-5c4c6e0db9ff.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/r4/7b5279fa-2015-4581-8c8c-5c4c6e0db9ff.png"/>
+</item>
+<item>
+<title>The Future Fair -by OpenAI Student Collective</title>
+<link>https://techsnap.in/events/the-future-fair-by-openai-student-collective-4ca84df7</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/the-future-fair-by-openai-student-collective-4ca84df7</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[OpenAI Student Collective at VIT, Vellore]]></dc:creator>
+<category>Other Events</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z0/262d6ef6-3885-41f6-8f19-5cfe6a9b9418.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Not given · 🔮 THE FUTURE FAIR by OpenAI Student Collective Got an idea for the future? Let’s build it. Spend the next few days experimenting with ChatGPT and Codex to create a game, an app, a physical invention, or something entirely unexpected. Bring your team, pick a track, and turn your idea into a working…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z0/262d6ef6-3885-41f6-8f19-5cfe6a9b9418.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> OpenAI Student Collective at VIT, Vellore</li></ul><p>🔮 THE FUTURE FAIR by OpenAI Student Collective Got an idea for the future? Let’s build it. Spend the next few days experimenting with ChatGPT and Codex to create a game, an app, a physical invention, or something entirely unexpected. Bring your team, pick a track, and turn your idea into a working project. Choose your track: Future of Computing Future of Education Future of Everyday Life Future of Creativity &amp; Entertainment Open Innovation 🏆 The top five teams win exclusive goodies from OpenAI! Register your team and submit your project by December 14, 11:59 PM IST.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-future-fair-by-openai-student-collective-4ca84df7">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z0/262d6ef6-3885-41f6-8f19-5cfe6a9b9418.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z0/262d6ef6-3885-41f6-8f19-5cfe6a9b9418.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z0/262d6ef6-3885-41f6-8f19-5cfe6a9b9418.png"/>
+</item>
+<item>
+<title>The Mid-Call Switch: Synthetic Voice Detection and Routing for Voice AI</title>
+<link>https://techsnap.in/events/the-mid-call-switch-synthetic-voice-detection-and-routing-for-voice-ai-4771847f</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/the-mid-call-switch-synthetic-voice-detection-and-routing-for-voice-ai-4771847f</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[ODSC AI Bengaluru]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/e/5/d/3/600_537298835.jpeg" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 – 17 Dec 2026 · Online · ​JOINING LINK: https://streamyard.com/watch/PStkgu9KY5h9 (https://streamyard.com/watch/PStkgu9KY5h9?utm_source=luma) What happens when a caller starts with a real voice, and switches to a synthetic one halfway through the conversation? ​Synthetic voices are already part of production audio, from fr…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/e/5/d/3/600_537298835.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026 – 17 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> ODSC AI Bengaluru</li></ul><p>​JOINING LINK: https://streamyard.com/watch/PStkgu9KY5h9 (https://streamyard.com/watch/PStkgu9KY5h9?utm_source=luma) What happens when a caller starts with a real voice, and switches to a synthetic one halfway through the conversation? ​Synthetic voices are already part of production audio, from fraudsters using cloned voices to legitimate AI agents calling on someone’s behalf. Blocking them all isn’t practical. Your voice pipeline needs to detect synthetic speech and decide what should happen next, while the call is still happening.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-mid-call-switch-synthetic-voice-detection-and-routing-for-voice-ai-4771847f">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/e/5/d/3/600_537298835.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/e/5/d/3/600_537298835.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/e/5/d/3/600_537298835.jpeg"/>
+</item>
+<item>
+<title>ResearchersConnect: Global Virtual Job &amp; Networking Event for Researchers</title>
+<link>https://techsnap.in/events/researchersconnect-global-virtual-job-networking-event-for-researchers-0b527950</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/researchersconnect-global-virtual-job-networking-event-for-researchers-0b527950</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Delhi NCR AI & Data Science Community — AI.Bharath.CLUB]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/6/5/e/6/600_525026086.jpeg" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Online · Are you a PhD student, postdoc, faculty member, or research professional looking to grow your academic network, find job opportunities, or explore potential collaborations? ResearchersConnect is your new go-to virtual research networking event, designed to bring together minds from across disciplin…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/6/5/e/6/600_525026086.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Delhi NCR AI &amp; Data Science Community — AI.Bharath.CLUB</li></ul><p>Are you a PhD student, postdoc, faculty member, or research professional looking to grow your academic network, find job opportunities, or explore potential collaborations? ResearchersConnect is your new go-to virtual research networking event, designed to bring together minds from across disciplines, institutions, and geographies. Hosted on a Slack-like platform, this online community for researchers offers a space for idea exchange, knowledge sharing, and career development.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/researchersconnect-global-virtual-job-networking-event-for-researchers-0b527950">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/6/5/e/6/600_525026086.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/6/5/e/6/600_525026086.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/6/5/e/6/600_525026086.jpeg"/>
+</item>
+<item>
+<title>Anveshak: Open-World Object Detection for Remote Sensing</title>
+<link>https://techsnap.in/events/anveshak-open-world-object-detection-for-remote-sensing-ec9bd90d</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/anveshak-open-world-object-detection-for-remote-sensing-ec9bd90d</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology (IIT), Bombay]]></dc:creator>
+<category>Other Events</category>
+<category>Mumbai</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795078061.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 – 17 Dec 2026 · Mumbai, Maharashtra · Anveshak: Open-World Object Detection for Remote Sensing is an in-person event organised by Indian Institute of Technology (IIT), Bombay in Mumbai. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795078061.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026 – 17 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Indian Institute of Technology (IIT), Bombay</li></ul><p>Anveshak: Open-World Object Detection for Remote Sensing is an in-person event organised by Indian Institute of Technology (IIT), Bombay in Mumbai. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/anveshak-open-world-object-detection-for-remote-sensing-ec9bd90d">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795078061.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795078061.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795078061.png"/>
+</item>
+<item>
+<title>Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet</title>
+<link>https://techsnap.in/events/agentic-ai-multimodal-monthlymixer-where-agents-minds-meet-4ff48ebe</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/agentic-ai-multimodal-monthlymixer-where-agents-minds-meet-4ff48ebe</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Bengaluru AI & Data Science Community — AI.Bharath.CLUB]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/9/b/0/1/600_528219681.jpeg" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Online · Join the global gathering of AI builders, researchers, and enthusiasts pushing the boundaries of agentic systems and multimodal intelligence. Connect every month for organic networking, 1-on-1 video chats, and powerful peer-to-peer exchanges across a flexible, open chat-based platform. Watch how it…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/9/b/0/1/600_528219681.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Bengaluru AI &amp; Data Science Community — AI.Bharath.CLUB</li></ul><p>Join the global gathering of AI builders, researchers, and enthusiasts pushing the boundaries of agentic systems and multimodal intelligence. Connect every month for organic networking, 1-on-1 video chats, and powerful peer-to-peer exchanges across a flexible, open chat-based platform. Watch how it works: https://youtu.be/trmf6Gqs6FM (https://www.youtube.com/watch?v=trmf6Gqs6FM) What Is the Agentic AI Multimodal #MonthlyMixer? The Agentic AI Multimodal MonthlyMixer is a self-led, virtual networking event built for the ever-evolving AI community.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/agentic-ai-multimodal-monthlymixer-where-agents-minds-meet-4ff48ebe">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/9/b/0/1/600_528219681.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/9/b/0/1/600_528219681.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/9/b/0/1/600_528219681.jpeg"/>
+</item>
+<item>
+<title>Platform engineering in 2026: What changed, AI agents, and what comes next</title>
+<link>https://techsnap.in/events/platform-engineering-in-2026-what-changed-ai-agents-and-what-comes-nex-8d91f622</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/platform-engineering-in-2026-what-changed-ai-agents-and-what-comes-nex-8d91f622</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Platform Engineers Bangalore]]></dc:creator>
+<category>Other Events</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 – 17 Dec 2026 · Online · In 2025, nearly every platform engineer used AI, but few saw a return. In 2026 that changed. With the State of AI in Platform Engineering Volume 2, the four levels of agentic development, and the State of Platform Engineering Volume 4, the data is in. Agents now open pull requests in nearly a third…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026 – 17 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Platform Engineers Bangalore</li></ul><p>In 2025, nearly every platform engineer used AI, but few saw a return. In 2026 that changed. With the State of AI in Platform Engineering Volume 2, the four levels of agentic development, and the State of Platform Engineering Volume 4, the data is in. Agents now open pull requests in nearly a third of organizations, yet only 8% report a major return. We explore what happened and what to expect in 2027.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/platform-engineering-in-2026-what-changed-ai-agents-and-what-comes-nex-8d91f622">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/d/f/c/e/600_507717294.jpeg"/>
+</item>
+<item>
+<title>TinyFish Power User Dinner | Bengaluru</title>
+<link>https://techsnap.in/events/tinyfish-power-user-dinner-bengaluru-6c861ce6</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/tinyfish-power-user-dinner-bengaluru-6c861ce6</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[TinyFish Events]]></dc:creator>
+<category>Other Events</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Bengaluru, Karnataka · An invite-only dinner for 35 of Bengaluru’s most active TinyFish builders. Some of the most interesting things being built with TinyFish are happening right here in Bengaluru. We&#39;re bringing the people behind them together for dinner. Join a curated group of developers, founders and working profess…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> TinyFish Events</li></ul><p>An invite-only dinner for 35 of Bengaluru’s most active TinyFish builders. Some of the most interesting things being built with TinyFish are happening right here in Bengaluru. We&#39;re bringing the people behind them together for dinner. Join a curated group of developers, founders and working professionals who are running agents on the live web, automating complex workflows and pushing TinyFish to its limits. Spend the evening discovering what others are building, sharing your own experiments and exchanging ideas with fellow power users.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tinyfish-power-user-dinner-bengaluru-6c861ce6">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png"/>
+</item>
+<item>
+<title>GCC Circle Presents Perspectives By Table Space</title>
+<link>https://techsnap.in/events/gcc-circle-presents-perspectives-by-table-space-164314ee</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/gcc-circle-presents-perspectives-by-table-space-164314ee</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[Valentina Burgess]]></dc:creator>
+<category>Other Events</category>
+<category>Hyderabad</category>
+<category>Telangana</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/4q/5d566d03-7082-4ee3-ae4a-f4be33f09bd0.jpg" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Hyderabad, Telangana · PERSPECTIVES Hyderabad Chapter | A GCC Circle &amp; Table Space Leadership Roundtable Private conversations. Fresh thinking. Perspectives shaping the future of GCCs. Artificial Intelligence is reshaping the global enterprise, fundamentally changing how organisations operate, make decisions, allocate re…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/4q/5d566d03-7082-4ee3-ae4a-f4be33f09bd0.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Valentina Burgess</li></ul><p>PERSPECTIVES Hyderabad Chapter | A GCC Circle &amp; Table Space Leadership Roundtable Private conversations. Fresh thinking. Perspectives shaping the future of GCCs. Artificial Intelligence is reshaping the global enterprise, fundamentally changing how organisations operate, make decisions, allocate resources and create business value. For Global Capability Centres (GCCs), this shift presents an opportunity to move beyond traditional delivery mandates and take on a more strategic role in driving enterprise-wide transformation.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/gcc-circle-presents-perspectives-by-table-space-164314ee">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/4q/5d566d03-7082-4ee3-ae4a-f4be33f09bd0.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/uploads/4q/5d566d03-7082-4ee3-ae4a-f4be33f09bd0.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/uploads/4q/5d566d03-7082-4ee3-ae4a-f4be33f09bd0.jpg"/>
+</item>
 <item>
 <title>AI-Powered Wellness &amp; Quantum Technology Experience</title>
 <link>https://techsnap.in/events/ai-powered-wellness-quantum-technology-experience-5d470e7a</link>
@@ -35,48 +299,6 @@
 <description><![CDATA[<img src="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 – 16 Dec 2026 · Online · CODE WITH JSPM is an online event organised by prathamesh. Find details and register through Techsnap.]]></description>
 <content:encoded><![CDATA[<p><img src="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026 – 16 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> prathamesh</li></ul><p>CODE WITH JSPM is an online event organised by prathamesh. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/code-with-jspm-2a682468">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" length="0" type="image/jpeg"/><media:content url="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg"/>
-</item>
-<item>
-<title>Build with Codex – Mumbai</title>
-<link>https://techsnap.in/events/build-with-codex-mumbai-479596c8</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-with-codex-mumbai-479596c8</guid>
-<pubDate>Sun, 13 Dec 2026 13:55:47 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Other Events</category>
-<category>Mumbai</category>
-<category>Maharashtra</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://techsnap.in/events/build-with-codex-mumbai-479596c8/og" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Mumbai, Maharashtra · Build with Codex – Mumbai is an in-person event in Mumbai. Find details and register through Techsnap.]]></description>
-<content:encoded><![CDATA[<p><img src="https://techsnap.in/events/build-with-codex-mumbai-479596c8/og" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>Build with Codex – Mumbai is an in-person event in Mumbai. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-with-codex-mumbai-479596c8">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://techsnap.in/events/build-with-codex-mumbai-479596c8/og" length="0" type="image/jpeg"/><media:content url="https://techsnap.in/events/build-with-codex-mumbai-479596c8/og" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap.in/events/build-with-codex-mumbai-479596c8/og"/>
-</item>
-<item>
-<title>The Future of Data &amp; AI</title>
-<link>https://techsnap.in/events/the-future-of-data-ai-3bd7688b</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/the-future-of-data-ai-3bd7688b</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[IDC Offline Community Connect]]></dc:creator>
-<category>Other Events</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/lh/f430d844-c1c6-47a9-b58e-0694dceaa011.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Delhi, Delhi · Offline Community Connect – The Future of Data &amp; AI From Unified Data Platforms to Intelligent Systems This Offline Community Connect is designed for AI engineers, data professionals, developers, and working professionals who want to explore the future of Data and AI. The event will feature an insi…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/lh/f430d844-c1c6-47a9-b58e-0694dceaa011.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> IDC Offline Community Connect</li></ul><p>Offline Community Connect – The Future of Data &amp; AI From Unified Data Platforms to Intelligent Systems This Offline Community Connect is designed for AI engineers, data professionals, developers, and working professionals who want to explore the future of Data and AI. The event will feature an insightful panel discussion on the evolving AI landscape, along with a dedicated session on Microsoft Fabric, covering its capabilities and real-world applications in modern data and AI solutions.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-future-of-data-ai-3bd7688b">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/lh/f430d844-c1c6-47a9-b58e-0694dceaa011.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/lh/f430d844-c1c6-47a9-b58e-0694dceaa011.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/lh/f430d844-c1c6-47a9-b58e-0694dceaa011.png"/>
-</item>
-<item>
-<title>eChai&#39;s Startup Open House in Hyderabad</title>
-<link>https://techsnap.in/events/echai-s-startup-open-house-in-hyderabad-5fc65f6c</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/echai-s-startup-open-house-in-hyderabad-5fc65f6c</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[eChai Ventures]]></dc:creator>
-<category>Other Events</category>
-<category>Hyderabad</category>
-<category>Telangana</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Hyderabad, Telangana · Join us for eChai&#39;s Startup Open House in Hyderabad. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the ecosystem, you will…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> eChai Ventures</li></ul><p>Join us for eChai&#39;s Startup Open House in Hyderabad. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in. Come say hello and share what you are working on. More details: https://echai.ventures/events/echai-s-startup-open-house-in-hyderabad-dec-13-2026</p><p>Source: TechSnap · <a href="https://techsnap.in/events/echai-s-startup-open-house-in-hyderabad-5fc65f6c">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85"/>
 </item>
 <item>
 <title>Beyond the Campus – GDG on Campus VTU Belagavi Orientation 2026</title>
@@ -120,20 +342,6 @@
 <enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Np2GD0a" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Np2GD0a" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Np2GD0a"/>
 </item>
 <item>
-<title>Let&#39;s discuss Voice AI by 60db.ai</title>
-<link>https://techsnap.in/events/let-s-discuss-voice-ai-by-60db-ai-58d3c50c</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/let-s-discuss-voice-ai-by-60db-ai-58d3c50c</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[60db.ai]]></dc:creator>
-<category>Other Events</category>
-<category>Mumbai</category>
-<category>Maharashtra</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/do/f972a765-597f-4aee-a713-2c282b3c1b08.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Mumbai, Maharashtra · Let&#39;s Discuss Voice AI From Engineering to Enterprise Adoption Voice AI is evolving rapidly. But building a voice agent that works in a demo is very different from building one that sounds human, responds instantly, operates reliably at scale and solves real business problems. Join us for an intera…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/do/f972a765-597f-4aee-a713-2c282b3c1b08.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> 60db.ai</li></ul><p>Let&#39;s Discuss Voice AI From Engineering to Enterprise Adoption Voice AI is evolving rapidly. But building a voice agent that works in a demo is very different from building one that sounds human, responds instantly, operates reliably at scale and solves real business problems. Join us for an interactive session hosted by 60db.ai, bringing together developers, AI engineers, founders, product managers and business leaders to explore the technology and business of Voice AI. What We&#39;ll Discuss 1.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/let-s-discuss-voice-ai-by-60db-ai-58d3c50c">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/do/f972a765-597f-4aee-a713-2c282b3c1b08.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/do/f972a765-597f-4aee-a713-2c282b3c1b08.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/do/f972a765-597f-4aee-a713-2c282b3c1b08.png"/>
-</item>
-<item>
 <title>Codehive 1v1 DSA tournament</title>
 <link>https://techsnap.in/events/codehive-1v1-dsa-tournament-76dea8c6</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/codehive-1v1-dsa-tournament-76dea8c6</guid>
@@ -159,48 +367,6 @@
 <description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5r/ab562a31-e06f-4d31-97ae-9adec48dee74.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Bengaluru, Karnataka · This isn&#39;t another &quot;more GPUs solve everything&quot; talk. It&#39;s a look at the real bottleneck. When an AI cluster stalls, it rarely fails because of a shortage of compute. It fails when the network becomes a traffic jam. Everyone talks about massive model sizes and FLOPs. You throw thousands of accelera…]]></description>
 <content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5r/ab562a31-e06f-4d31-97ae-9adec48dee74.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> OJone</li></ul><p>This isn&#39;t another &quot;more GPUs solve everything&quot; talk. It&#39;s a look at the real bottleneck. When an AI cluster stalls, it rarely fails because of a shortage of compute. It fails when the network becomes a traffic jam. Everyone talks about massive model sizes and FLOPs. You throw thousands of accelerators at a training run or an inference workload, expecting linear speedups. But here&#39;s what most teams hit in production: behind every distributed AI workload is a high-stakes pipeline of collective communications, memory-semantic fabrics, and packet transfers waiting on each other.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-ai-traffic-jam-building-open-scale-up-and-scale-out-networks-af765ea7">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5r/ab562a31-e06f-4d31-97ae-9adec48dee74.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5r/ab562a31-e06f-4d31-97ae-9adec48dee74.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5r/ab562a31-e06f-4d31-97ae-9adec48dee74.png"/>
-</item>
-<item>
-<title>Idea Exchange</title>
-<link>https://techsnap.in/events/idea-exchange-0b3c6f6e</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/idea-exchange-0b3c6f6e</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[USES Foundation]]></dc:creator>
-<category>Other Events</category>
-<category>Mumbai</category>
-<category>Maharashtra</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196925663%2F3019711865740%2F1%2Foriginal.png?w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C0%2C940%2C470&amp;s=0cc3be510215aefad069facb04be4dd6" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Mumbai, Maharashtra · Idea Exchange is an in-person event—come share ideas and connect with others!]]></description>
-<content:encoded><![CDATA[<p><img src="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196925663%2F3019711865740%2F1%2Foriginal.png?w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C0%2C940%2C470&amp;s=0cc3be510215aefad069facb04be4dd6" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> USES Foundation</li></ul><p>Idea Exchange is an in-person event—come share ideas and connect with others!</p><p>Source: TechSnap · <a href="https://techsnap.in/events/idea-exchange-0b3c6f6e">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196925663%2F3019711865740%2F1%2Foriginal.png?w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C0%2C940%2C470&amp;s=0cc3be510215aefad069facb04be4dd6" length="0" type="image/png"/><media:content url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196925663%2F3019711865740%2F1%2Foriginal.png?w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C0%2C940%2C470&amp;s=0cc3be510215aefad069facb04be4dd6" medium="image" type="image/png"/><media:thumbnail url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196925663%2F3019711865740%2F1%2Foriginal.png?w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;rect=0%2C0%2C940%2C470&amp;s=0cc3be510215aefad069facb04be4dd6"/>
-</item>
-<item>
-<title>Clay in Ahmedabad: Clay Club Wrapped 2026</title>
-<link>https://techsnap.in/events/clay-in-ahmedabad-clay-club-wrapped-2026-dd295107</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/clay-in-ahmedabad-clay-club-wrapped-2026-dd295107</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[Clay Clubs]]></dc:creator>
-<category>Other Events</category>
-<category>Ahmedabad</category>
-<category>Gujarat</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2h/dfa90807-ce52-48ff-9110-51a938113311.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Ahmedabad, Gujarat · As we wrap up 2026, we’re bringing together entrepreneurs, working professionals, young talent and Clay enthusiasts for a Sunday brunch to reflect on the year, exchange experiences and collectively shape what Clay Club Ahmedabad should look like in 2027.We’ll revisit the events we hosted, the speak…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2h/dfa90807-ce52-48ff-9110-51a938113311.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Clay Clubs</li></ul><p>As we wrap up 2026, we’re bringing together entrepreneurs, working professionals, young talent and Clay enthusiasts for a Sunday brunch to reflect on the year, exchange experiences and collectively shape what Clay Club Ahmedabad should look like in 2027.We’ll revisit the events we hosted, the speakers we brought together, the conversations we had and how Clay has changed the way businesses and professionals approach GTM, sales and marketing over the past year.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/clay-in-ahmedabad-clay-club-wrapped-2026-dd295107">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2h/dfa90807-ce52-48ff-9110-51a938113311.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2h/dfa90807-ce52-48ff-9110-51a938113311.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2h/dfa90807-ce52-48ff-9110-51a938113311.png"/>
-</item>
-<item>
-<title>Build &amp; Hired Sprint</title>
-<link>https://techsnap.in/events/build-hired-sprint-89c966d9</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-hired-sprint-89c966d9</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[Workelate]]></dc:creator>
-<category>Other Events</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796453696.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Bengaluru, Karnataka · Build &amp; Hired Sprint is an in-person event organised by Workelate in Bangalore. Find details and register through Techsnap.]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796453696.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Workelate</li></ul><p>Build &amp; Hired Sprint is an in-person event organised by Workelate in Bangalore. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-hired-sprint-89c966d9">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796453696.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796453696.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796453696.png"/>
 </item>
 <item>
 <title>Offline Career Guidance: Roadmap to High-Paying Tech Careers in College | ft. Mayank Jha, Master on Codeforces</title>
@@ -333,18 +499,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795520895.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 – 3 Jan 2027 · Online · Bharat Academix Global Innovatex 2027 is an online event organised by Bharat Academix. Find details and register through Techsnap.]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795520895.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026 – 3 Jan 2027</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Bharat Academix</li></ul><p>Bharat Academix Global Innovatex 2027 is an online event organised by Bharat Academix. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/bharat-academix-global-innovatex-2027-99a82531">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795520895.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795520895.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795520895.png"/>
-</item>
-<item>
-<title>indiajoy 2026</title>
-<link>https://techsnap.in/events/indiajoy-2026-f625d61f</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/indiajoy-2026-f625d61f</guid>
-<pubDate>Sun, 06 Dec 2026 16:04:33 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Other Events</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://techsnap-beta.b-cdn.net/events/posters/e912c6fdb1ed419581c57414575fc3d9.jpg" alt="" style="max-width:100%;height:auto"><br>7 Dec 2026 – 13 Dec 2026 · Not given · IndiaJoy 2026: India&#39;s global creative-tech and digital entertainment platform. 07—13 December 2026, Bharat Future City, Hyderabad.]]></description>
-<content:encoded><![CDATA[<p><img src="https://techsnap-beta.b-cdn.net/events/posters/e912c6fdb1ed419581c57414575fc3d9.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 7 Dec 2026 – 13 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>IndiaJoy 2026: India&#39;s global creative-tech and digital entertainment platform. 07—13 December 2026, Bharat Future City, Hyderabad.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/indiajoy-2026-f625d61f">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://techsnap-beta.b-cdn.net/events/posters/e912c6fdb1ed419581c57414575fc3d9.jpg" length="0" type="image/jpeg"/><media:content url="https://techsnap-beta.b-cdn.net/events/posters/e912c6fdb1ed419581c57414575fc3d9.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://techsnap-beta.b-cdn.net/events/posters/e912c6fdb1ed419581c57414575fc3d9.jpg"/>
 </item>
 </channel>
 </rss>

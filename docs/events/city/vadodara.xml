@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Hackathons &amp; Events in Vadodara</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming events in Vadodara</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/vadodara.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 13 Dec 2026 13:57:36 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>🌟 SOLSTICE &#39;26: Full-Day Workshop &amp; Quiz Codathon 🌟</title>
+<link>https://techsnap.in/events/solstice-26-full-day-workshop-quiz-codathon-3603a738</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/solstice-26-full-day-workshop-quiz-codathon-3603a738</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus ITM SLS Baroda University - Vadodara, India]]></dc:creator>
+<category>Hackathons</category>
+<category>Workshops</category>
+<category>Vadodara</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Um9xSvE" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Vadodara · Join us for the exciting SOLSTICE &#39;26 event! 🌟 Turn &quot;The Turning Point of Your Coding Year&quot; into an opportunity for personal growth by honing your programming capabilities. 📅 When: Wednesday, December 16, 2026 | 10:00 AM – 6:00 PM IST (8 Hours Live) 💻 Where: Virtual platform, accommodating 350 I…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Um9xSvE" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Vadodara</li><li><b>🏷️ Category:</b> Hackathons, Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus ITM SLS Baroda University - Vadodara, India</li></ul><p>Join us for the exciting SOLSTICE &#39;26 event! 🌟 Turn &quot;The Turning Point of Your Coding Year&quot; into an opportunity for personal growth by honing your programming capabilities. 📅 When: Wednesday, December 16, 2026 | 10:00 AM – 6:00 PM IST (8 Hours Live) 💻 Where: Virtual platform, accommodating 350 ITMBU students. 💬 Note: Google Meet Link Provide to each participant Via mail, those who Have registered.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/solstice-26-full-day-workshop-quiz-codathon-3603a738">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Um9xSvE" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Um9xSvE" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Um9xSvE"/>
+</item>
 </channel>
 </rss>

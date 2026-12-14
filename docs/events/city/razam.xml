@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Razam</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Razam</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/razam.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>AI INSIDE OUT - BUILD WITH AI</title>
+<link>https://techsnap.in/events/ai-inside-out-build-with-ai-d74e43ea</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-inside-out-build-with-ai-d74e43ea</guid>
+<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus GMR Institute of Technology - Razam, India]]></dc:creator>
+<category>Workshops</category>
+<category>Razam</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_AH7D47y" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 – 18 Dec 2026 · Razam · GDG GMRIT in collaboration with GDG Vizag is Organizing a 5-day workshop. Everyone uses AI. But can you tell when AI gets it wrong? 🤖 🚀 Join us for a 5-day hands-on learning experience and explore the world of AI! ⚡ What you&#39;ll learn: See how AI generates answers, even without Wi-Fi. Identify inc…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_AH7D47y" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026 – 18 Dec 2026</li><li><b>📍 Where:</b> Razam</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus GMR Institute of Technology - Razam, India</li></ul><p>GDG GMRIT in collaboration with GDG Vizag is Organizing a 5-day workshop. Everyone uses AI. But can you tell when AI gets it wrong? 🤖 🚀 Join us for a 5-day hands-on learning experience and explore the world of AI! ⚡ What you&#39;ll learn: See how AI generates answers, even without Wi-Fi. Identify incorrect AI answers. Make AI answer questions from your own notes. Build your own AI assistant with your team! 💡 No coding needed! Open to students from every branch.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-inside-out-build-with-ai-d74e43ea">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_AH7D47y" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_AH7D47y" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_AH7D47y"/>
+</item>
+</channel>
+</rss>
