@@ -6,36 +6,22 @@
 <description>Upcoming events in Ahmedabad</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/ahmedabad.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 02:51:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
-<title>Healthcare Innovators</title>
-<link>https://techsnap.in/events/healthcare-innovators-e99fde7e</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/healthcare-innovators-e99fde7e</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[Mantik Design]]></dc:creator>
-<category>Workshops</category>
+<title>Startup Mixer (Ahmedabad)</title>
+<link>https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4</guid>
+<pubDate>Tue, 15 Dec 2026 02:49:54 GMT</pubDate>
+<dc:creator><![CDATA[Entrepreneurs Network]]></dc:creator>
+<category>Meetups</category>
 <category>Ahmedabad</category>
 <category>Gujarat</category>
 <category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/x8/1c5ada22-3378-435f-a656-3ab621aa2013.jpg" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Ahmedabad, Gujarat · From Clinical Problems to Innovative Ideas &amp; Startups An Innovation &amp; Entrepreneurship Workshop by Mantik Design Have you ever encountered a problem in healthcare and thought, &quot;There must be a better way to do this&quot;? Healthcare is full of opportunities for innovation — from medical devices and diag…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/x8/1c5ada22-3378-435f-a656-3ab621aa2013.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Mantik Design</li></ul><p>From Clinical Problems to Innovative Ideas &amp; Startups An Innovation &amp; Entrepreneurship Workshop by Mantik Design Have you ever encountered a problem in healthcare and thought, &quot;There must be a better way to do this&quot;? Healthcare is full of opportunities for innovation — from medical devices and diagnostic technologies to patient experiences, rehabilitation solutions, assistive products, digital health platforms and smarter healthcare systems. You might have an idea for a product, a solution to an everyday clinical challenge or even a dream of building your own healthcare venture.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/healthcare-innovators-e99fde7e">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/x8/1c5ada22-3378-435f-a656-3ab621aa2013.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/x8/1c5ada22-3378-435f-a656-3ab621aa2013.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/x8/1c5ada22-3378-435f-a656-3ab621aa2013.jpg"/>
-</item>
-<item>
-<title>Build with Gemini 4</title>
-<link>https://techsnap.in/events/build-with-gemini-4-7d8751d8</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-with-gemini-4-7d8751d8</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[Nilay]]></dc:creator>
-<category>Workshops</category>
-<category>Ahmedabad</category>
-<category>Gujarat</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/ai/693f4978-ab58-4c08-a6dc-f80abc01c4c2.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Ahmedabad, Gujarat · This meetup brings together developers in Ahmedabad and Gandhinagar for a focused, practical evening with the Gemini 4 model family moving straight from what’s new under the hood into building real agentic and multimodal workflows with the Gemini API, Google AI Studio, and Google Antigravity. The e…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/ai/693f4978-ab58-4c08-a6dc-f80abc01c4c2.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Nilay</li></ul><p>This meetup brings together developers in Ahmedabad and Gandhinagar for a focused, practical evening with the Gemini 4 model family moving straight from what’s new under the hood into building real agentic and multimodal workflows with the Gemini API, Google AI Studio, and Google Antigravity. The evening features a technical deep dive from Google DeepMind followed by a guided hands-on workshop led by a Google Developer Expert (GDE). Space is highly limited we are curating a room of active developers, startups, and community builders.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-with-gemini-4-7d8751d8">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/ai/693f4978-ab58-4c08-a6dc-f80abc01c4c2.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/ai/693f4978-ab58-4c08-a6dc-f80abc01c4c2.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/ai/693f4978-ab58-4c08-a6dc-f80abc01c4c2.png"/>
+<description><![CDATA[<img src="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Ahmedabad, Gujarat · What is Startup Mixer (Ahmedabad)? Startup Mixer is a curated meetup designed for founders, operators, investors, and business leaders who enjoy meaningful conversations beyond formal networking. This is not a stage-led event or a typical networking mixer where people exchange cards and disappear.…]]></description>
+<content:encoded><![CDATA[<p><img src="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Entrepreneurs Network</li></ul><p>What is Startup Mixer (Ahmedabad)? Startup Mixer is a curated meetup designed for founders, operators, investors, and business leaders who enjoy meaningful conversations beyond formal networking. This is not a stage-led event or a typical networking mixer where people exchange cards and disappear. The idea is simple — bring together thoughtful people from different industries and backgrounds in a relaxed setting where conversations can flow naturally.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" length="0" type="image/jpeg"/><media:content url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" medium="image" type="image/jpeg"/><media:thumbnail url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395"/>
 </item>
 <item>
 <title>Brand Equation</title>

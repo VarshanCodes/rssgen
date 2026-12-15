@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Desi Drool - Gold</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Desi Drool - Gold</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/desi-drool-gold.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 02:51:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Sudio Session : &quot;lowkey co-op&quot;</title>
-<link>https://techsnap.in/events/sudio-session-lowkey-co-op-7579123d</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/sudio-session-lowkey-co-op-7579123d</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[OpenAI Student Collective At Aditya University]]></dc:creator>
-<category>Workshops</category>
-<category>Desi Drool - Gold</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/x6/f8a7af2c-762d-40ab-9d41-9ad1fd94fb84.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Desi Drool - Gold · Good ideas. Good food. Better company. Welcome to lowkey co-op, a Studio Session hosted by the OpenAI Student Collective at Aditya University. We&#39;re taking conversations beyond the classroom and bringing together curious minds, builders, creators, and AI enthusiasts for a relaxed afternoon of colla…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/x6/f8a7af2c-762d-40ab-9d41-9ad1fd94fb84.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Desi Drool - Gold</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> OpenAI Student Collective At Aditya University</li></ul><p>Good ideas. Good food. Better company. Welcome to lowkey co-op, a Studio Session hosted by the OpenAI Student Collective at Aditya University. We&#39;re taking conversations beyond the classroom and bringing together curious minds, builders, creators, and AI enthusiasts for a relaxed afternoon of collaboration, creativity, and meaningful connections. No formal lectures. No competitive pressure. Just people exploring ideas, experimenting with AI, and building together. What to expect: Casual conversations around AI, technology, and creativity. Hands-on experimentation with ChatGPT and AI tools.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/sudio-session-lowkey-co-op-7579123d">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/x6/f8a7af2c-762d-40ab-9d41-9ad1fd94fb84.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/x6/f8a7af2c-762d-40ab-9d41-9ad1fd94fb84.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/x6/f8a7af2c-762d-40ab-9d41-9ad1fd94fb84.png"/>
-</item>
+
 </channel>
 </rss>

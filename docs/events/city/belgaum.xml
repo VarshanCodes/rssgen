@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Belgaum</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Belgaum</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/belgaum.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 02:51:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Beyond the Campus – GDG on Campus VTU Belagavi Orientation 2026</title>
-<link>https://techsnap.in/events/beyond-the-campus-gdg-on-campus-vtu-belagavi-orientation-2026-1c67c272</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/beyond-the-campus-gdg-on-campus-vtu-belagavi-orientation-2026-1c67c272</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus Visvesvaraya Technological University - Belgaum, India]]></dc:creator>
-<category>Other Events</category>
-<category>Belgaum</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Belgaum · Welcome to the GDG on Campus VTU Belagavi Orientation 2026. Join us for an online event that blends technology with creativity. Our community fosters collaboration to realize tech aspirations. Highlights include: Engaging Icebreakers: Activities to build connections and networks. Insightful Introdu…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Belgaum</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Visvesvaraya Technological University - Belgaum, India</li></ul><p>Welcome to the GDG on Campus VTU Belagavi Orientation 2026. Join us for an online event that blends technology with creativity. Our community fosters collaboration to realize tech aspirations. Highlights include: Engaging Icebreakers: Activities to build connections and networks. Insightful Introduction: Understand our mission and values. Interaction Opportunities: Connect with our team and hear success stories. Achieve and Aspire: Celebrate achievements and future opportunities. Upcoming Initiatives: Learn about new ways to engage.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/beyond-the-campus-gdg-on-campus-vtu-belagavi-orientation-2026-1c67c272">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" length="0" type="image/png"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" medium="image" type="image/png"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png"/>
-</item>
+
 </channel>
 </rss>

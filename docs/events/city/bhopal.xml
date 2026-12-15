@@ -6,24 +6,9 @@
 <description>Upcoming events in Bhopal</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/bhopal.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 14 Dec 2026 05:57:46 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 02:51:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Bhopal | Claude for Founders Meetup and Workshop</title>
-<link>https://techsnap.in/events/bhopal-claude-for-founders-meetup-and-workshop-ba1a3501</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/bhopal-claude-for-founders-meetup-and-workshop-ba1a3501</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[Claude Community Events]]></dc:creator>
-<category>Workshops</category>
-<category>Meetups</category>
-<category>Bhopal</category>
-<category>Madhya Pradesh</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fw/39e77773-772f-4aff-bf15-3370ba6776f9.png" alt="" style="max-width:100%;height:auto"><br>13 Dec 2026 · Bhopal, Madhya Pradesh · Calling all founders and builders in Bhopal! Startups are changing fast and Claude is a big part of that shift. Founders are shipping faster, small teams are doing the work of big ones and new ideas are turning into products in days, not months. So we are bringing Bhopal&#39;s startup community togethe…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fw/39e77773-772f-4aff-bf15-3370ba6776f9.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 13 Dec 2026</li><li><b>📍 Where:</b> Bhopal, Madhya Pradesh</li><li><b>🏷️ Category:</b> Workshops, Meetups</li><li><b>🏢 Organizer:</b> Claude Community Events</li></ul><p>Calling all founders and builders in Bhopal! Startups are changing fast and Claude is a big part of that shift. Founders are shipping faster, small teams are doing the work of big ones and new ideas are turning into products in days, not months. So we are bringing Bhopal&#39;s startup community together for an evening of real talk. Claude Community Bhopal - Founders&#39; Mixer This is not a pitch event and there won&#39;t be any long presentations. It&#39;s founders and builders in one room, sharing what&#39;s working, what isn&#39;t and how they are using Claude to build their startups.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/bhopal-claude-for-founders-meetup-and-workshop-ba1a3501">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fw/39e77773-772f-4aff-bf15-3370ba6776f9.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fw/39e77773-772f-4aff-bf15-3370ba6776f9.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fw/39e77773-772f-4aff-bf15-3370ba6776f9.png"/>
-</item>
 <item>
 <title>VYUH CTF 2026</title>
 <link>https://techsnap.in/hackathons/vyuh-ctf-2026-01cd0718</link>
