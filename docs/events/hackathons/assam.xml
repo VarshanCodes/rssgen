@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons in Assam</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming hackathons in Assam</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/assam.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Tue, 15 Dec 2026 23:53:19 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>EnCode 2027: Code To Innovate</title>
+<link>https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368</link>
+<guid isPermaLink="false">unstop:1858368</guid>
+<pubDate>Sat, 12 Dec 2026 10:31:37 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology (IIT), Guwahati]]></dc:creator>
+<category>Hackathons</category>
+<category>Guwahati</category>
+<category>Assam</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png" alt="" style="max-width:100%;height:auto"><br>12 Dec 2026 – 23 Jan 2027 · Guwahati, Assam (online + in person) · Think. Innovate. Build with AI. Are you ready to turn your ideas into AI-powered solutions for real-world challenges? EnCode 2026, the fifth edition of UDGAM’s flagship AI Hackathon at IIT Guwahati, brings together aspiring developers, innovators, and problem-solvers to explore the possibilities of…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 12 Dec 2026 – 23 Jan 2027</li><li><b>📍 Where:</b> Guwahati, Assam (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Indian Institute of Technology (IIT), Guwahati</li><li><b>⏳ Register by:</b> 31 Dec 2026</li><li><b>🏆 Prizes:</b> ₹1,00,000</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>Think. Innovate. Build with AI. Are you ready to turn your ideas into AI-powered solutions for real-world challenges? EnCode 2026, the fifth edition of UDGAM’s flagship AI Hackathon at IIT Guwahati, brings together aspiring developers, innovators, and problem-solvers to explore the possibilities of Artificial Intelligence and build solutions that make a difference. Participants will receive an industry-level problem statement and work in teams to develop a feasible solution and build a working prototype. Whether you are passionate about AI, technology, or solving real-world problems, EnCode offers an opportunity to put your skills into action. Competition Structure The competition will consist of two rounds: Round 1 – Online Development Round The problem statement will be released in the third week of December. Participants will work on the challenge remotely. Teams must submit their source code along with a presentation explaining their approach and proposed solution. The top 10 teams will qualify for the final round. Round 2 – Offline Hackathon at IIT Guwahati Shortlisted teams will compete in an offline hackathon at IIT Guwahati. Participants will further develop their solution…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png"/>
+</item>
+</channel>
+</rss>

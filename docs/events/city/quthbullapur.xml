@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Quthbullapur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Quthbullapur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/quthbullapur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Tue, 15 Dec 2026 23:53:19 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>ORIGINATE 2.0</title>
+<link>https://unstop.com/hackathons/originate-20-st-peters-engineering-college-spec-hyderabad-telangana-1835583</link>
+<guid isPermaLink="false">unstop:1835583</guid>
+<pubDate>Tue, 15 Dec 2026 14:48:16 GMT</pubDate>
+<dc:creator><![CDATA[St. Peter's Engineering College (SPEC), Hyderabad, Telangana]]></dc:creator>
+<category>Competitions</category>
+<category>Quthbullapur</category>
+<category>Telangana</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1286d3d5226_hrgolwghl-100kb.jpeg" alt="" style="max-width:100%;height:auto"><br>5 Dec 2026 – 1 Jan 2027 · Quthbullapur, Telangana · ORIGIN – CSE &amp; IT Department Association, Department of Computer Science and Engineering, St. Peter&#39;s Engineering College, Hyderabad, proudly presents Hack-A-Thon 2.0, a 36-hour international-level hackathon organised in association with Microsoft AI Innovators Hub. Following the successful complet…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1286d3d5226_hrgolwghl-100kb.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 5 Dec 2026 – 1 Jan 2027</li><li><b>📍 Where:</b> Quthbullapur, Telangana</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> St. Peter&#39;s Engineering College (SPEC), Hyderabad, Telangana</li><li><b>⏳ Register by:</b> 1 Jan 2027</li><li><b>👥 Team:</b> 3–5 members</li></ul><p>ORIGIN – CSE &amp; IT Department Association, Department of Computer Science and Engineering, St. Peter&#39;s Engineering College, Hyderabad, proudly presents Hack-A-Thon 2.0, a 36-hour international-level hackathon organised in association with Microsoft AI Innovators Hub. Following the successful completion of Hack-A-Thon 1.0, the second edition brings a bigger platform for aspiring developers, innovators, and problem-solvers to showcase their technical skills, creativity, and innovation. Participants will work on real-world problem statements across 9 different domains, developing innovative solutions and functional prototypes within 36 hours. The event features four evaluation checkpoints, including a final judging round, with mentorship and progress reviews throughout the hackathon. Event Details: Event: Hack-A-Thon 2.0 Organised by: Department of CSE – ORIGIN, St. Peter&#39;s Engineering College In Association with: Microsoft AI Innovators Hub Date: 7th January 2027 onwards Commencement: 9:00 AM IST, 7th January 2027 Duration: 36 Hours Venue: St. Peter&#39;s Engineering College, Hyderabad, Telangana Domains: 9 Team Size: 3–5 Members Registration Fee: ₹599 per member (payable only after abst…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/originate-20-st-peters-engineering-college-spec-hyderabad-telangana-1835583">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1286d3d5226_hrgolwghl-100kb.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1286d3d5226_hrgolwghl-100kb.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1286d3d5226_hrgolwghl-100kb.jpeg"/>
+</item>
+</channel>
+</rss>

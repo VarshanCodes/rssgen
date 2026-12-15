@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Main Canteen (sopanam)</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Main Canteen (sopanam)</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/main-canteen-sopanam.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 15 Dec 2026 02:51:05 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:53:19 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Studio Hour 2</title>
-<link>https://techsnap.in/events/studio-hour-2-30989afe</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/studio-hour-2-30989afe</guid>
-<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
-<dc:creator><![CDATA[OpenAI Student Collective at Amrita Vishwa Vidyapeetham]]></dc:creator>
-<category>Other Events</category>
-<category>Main Canteen (sopanam)</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 · Main Canteen (sopanam) · Studio Hour 2 is an in-person event organised by OpenAI Student Collective at Amrita Vishwa Vidyapeetham. Find details and register through Techsnap.]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026</li><li><b>📍 Where:</b> Main Canteen (sopanam)</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> OpenAI Student Collective at Amrita Vishwa Vidyapeetham</li></ul><p>Studio Hour 2 is an in-person event organised by OpenAI Student Collective at Amrita Vishwa Vidyapeetham. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/studio-hour-2-30989afe">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hc/36a55ac8-db9e-4292-b004-d57983ea9d11.png"/>
-</item>
+
 </channel>
 </rss>
