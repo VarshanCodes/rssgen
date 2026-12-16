@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Madhya Pradesh</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/madhya-pradesh.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 15 Dec 2026 23:53:19 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:57:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Bhopal | Claude Code Build Day</title>
+<link>https://techsnap.in/hackathons/bhopal-claude-code-build-day-1e2a6316</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/bhopal-claude-code-build-day-1e2a6316</guid>
+<pubDate>Wed, 16 Dec 2026 11:56:40 GMT</pubDate>
+<dc:creator><![CDATA[Claude Community Events]]></dc:creator>
+<category>Hackathons</category>
+<category>Bhopal</category>
+<category>Madhya Pradesh</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2j/41900887-8caa-4438-b3d1-ce2f5a2dacd5.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Bhopal, Madhya Pradesh · Fable 5.2 and Mythos 5.2 is here. Let’s see what it can do. Join us for the Claude Build Day, a hands-on evening by Claude Community Bhopal for developers, builders, students and AI enthusiasts. Build Days happen in cities around the world right after Anthropic ships a new Claude model, so builders…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2j/41900887-8caa-4438-b3d1-ce2f5a2dacd5.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Bhopal, Madhya Pradesh</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Claude Community Events</li></ul><p>Fable 5.2 and Mythos 5.2 is here. Let’s see what it can do. Join us for the Claude Build Day, a hands-on evening by Claude Community Bhopal for developers, builders, students and AI enthusiasts. Build Days happen in cities around the world right after Anthropic ships a new Claude model, so builders everywhere get to test it, push it and build with it the same week it launches. We will start with a look at what’s new, then it’s your turn to build.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/bhopal-claude-code-build-day-1e2a6316">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2j/41900887-8caa-4438-b3d1-ce2f5a2dacd5.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2j/41900887-8caa-4438-b3d1-ce2f5a2dacd5.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2j/41900887-8caa-4438-b3d1-ce2f5a2dacd5.png"/>
+</item>
 <item>
 <title>ACM CodeNite 2027</title>
 <link>https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645</link>

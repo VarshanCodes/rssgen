@@ -1,27 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Muzaffarpur, India</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Muzaffarpur, India</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/muzaffarpur-india.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 15 Dec 2026 23:53:19 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:57:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>LOGIC LEAGUE 2026: Competitive Coding Challenge</title>
-<link>https://techsnap.in/events/logic-league-2026-competitive-coding-challenge-f6754ce5</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/logic-league-2026-competitive-coding-challenge-f6754ce5</guid>
-<pubDate>Tue, 15 Dec 2026 02:49:54 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus Muzaffarpur Institute of Technology - Muzaffarpur, India]]></dc:creator>
-<category>Coding Contests</category>
-<category>Competitions</category>
-<category>Muzaffarpur, India</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_vMP7GPE" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 · Muzaffarpur, India · GDG MIT Muzaffarpur invites you to participate in Logic League 2026, an exciting competitive coding challenge organised by GDG Patna. Showcase your programming knowledge, logical thinking and problem-solving skills! 💻 Competition Structure: 🔹 Round 1 (30%): Programming &amp; Computer-Based Questions…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_vMP7GPE" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026</li><li><b>📍 Where:</b> Muzaffarpur, India</li><li><b>🏷️ Category:</b> Coding Contests, Competitions</li><li><b>🏢 Organizer:</b> GDG on Campus Muzaffarpur Institute of Technology - Muzaffarpur, India</li></ul><p>GDG MIT Muzaffarpur invites you to participate in Logic League 2026, an exciting competitive coding challenge organised by GDG Patna. Showcase your programming knowledge, logical thinking and problem-solving skills! 💻 Competition Structure: 🔹 Round 1 (30%): Programming &amp; Computer-Based Questions 🔹 Round 2 (70%): Data Structures &amp; Algorithms (DSA) 📅 Date: 15 December 2026 ⏰ Round 1: 1:00 PM – 1:25 PM ⏰ Round 2: 1:30 PM – 3:00 PM 🏆 Prizes: 🥇 First Place: DevFest 2026 Pass 🎟️ Runners-up: Discount coupons for DevFest tickets Don&#39;t miss the chance to compete with peers and win exciting</p><p>Source: TechSnap · <a href="https://techsnap.in/events/logic-league-2026-competitive-coding-challenge-f6754ce5">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_vMP7GPE" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_vMP7GPE" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_vMP7GPE"/>
-</item>
+
 </channel>
 </rss>

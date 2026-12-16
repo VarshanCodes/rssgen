@@ -6,9 +6,23 @@
 <description>Upcoming events in Coimbatore</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/coimbatore.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 15 Dec 2026 23:53:19 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:57:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Cloudathon </title>
+<link>https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130</link>
+<guid isPermaLink="false">unstop:1858130</guid>
+<pubDate>Wed, 16 Dec 2026 08:48:00 GMT</pubDate>
+<dc:creator><![CDATA[Sri Eshwar College of Engineering (SECE)]]></dc:creator>
+<category>Competitions</category>
+<category>Coimbatore</category>
+<category>Tamil Nadu</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22501e41daa_images__10_.png" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 – 28 Jan 2027 · Coimbatore, Tamil Nadu · Cloudathon is a technology-driven hackathon focused on building innovative, scalable, and sustainable cloud-based solutions to solve real-world challenges. The event encourages students to explore emerging technologies such as Artificial Intelligence, Machine Learning, IoT, Cybersecurity, Big Data…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22501e41daa_images__10_.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026 – 28 Jan 2027</li><li><b>📍 Where:</b> Coimbatore, Tamil Nadu</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Sri Eshwar College of Engineering (SECE)</li><li><b>⏳ Register by:</b> 8 Jan 2027</li><li><b>🏆 Prizes:</b> ₹35,000</li><li><b>👥 Team:</b> 5–6 members</li></ul><p>Cloudathon is a technology-driven hackathon focused on building innovative, scalable, and sustainable cloud-based solutions to solve real-world challenges. The event encourages students to explore emerging technologies such as Artificial Intelligence, Machine Learning, IoT, Cybersecurity, Big Data Analytics, and Cloud Computing. Hosted at Sri Eshwar College of Engineering, Coimbatore, Cloudathon offers students an opportunity to showcase their technical skills, creativity, and problem-solving abilities through solutions aligned with the United Nations Sustainable Development Goals (SDGs). The Hackathon Will Be Conducted in Three Rounds: Round 1 – Online registration &amp; idea submission: Register through the official portal and submit your project idea as a PPT. Round 2 – Problem validation &amp; technical review: Shortlisted teams present their problem statements and proposed solutions. Round 3 – Final on-campus hackathon: An 8-hour offline hackathon to develop and demonstrate a functional prototype. Eligibility: Open to engineering students across India pursuing B.E., B.Tech, M.E., M.Tech, and integrated / dual degree engineering programmes. Students from all departments and years are…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22501e41daa_images__10_.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22501e41daa_images__10_.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22501e41daa_images__10_.png"/>
+</item>
 <item>
 <title>SWARM Hackathon</title>
 <link>https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824</link>
