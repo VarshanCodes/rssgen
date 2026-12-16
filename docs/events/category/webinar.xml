@@ -6,9 +6,22 @@
 <description>Upcoming webinars in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/webinar.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 16 Dec 2026 11:57:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:26:33 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>[Virtual] NVIDIA FLARE Webinar - Federated Learning in Drug discovery</title>
+<link>https://techsnap.in/events/virtual-nvidia-flare-webinar-federated-learning-in-drug-discovery-1be6c457</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/virtual-nvidia-flare-webinar-federated-learning-in-drug-discovery-1be6c457</guid>
+<pubDate>Wed, 16 Dec 2026 21:25:14 GMT</pubDate>
+<dc:creator><![CDATA[Mumbai AI Developers Group]]></dc:creator>
+<category>Webinars</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/9/1/f/0/600_537577360.jpeg" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Online · Important: Register on the event website (https://www.aicamp.ai/event/eventdetails/W2026121709) to receive the joining link. Join us for a webinar exploring how federated learning is transforming drug discovery by enabling models to train on sensitive data across organizations – without the data ev…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/9/1/f/0/600_537577360.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Webinars</li><li><b>🏢 Organizer:</b> Mumbai AI Developers Group</li></ul><p>Important: Register on the event website (https://www.aicamp.ai/event/eventdetails/W2026121709) to receive the joining link. Join us for a webinar exploring how federated learning is transforming drug discovery by enabling models to train on sensitive data across organizations – without the data ever leaving each party&#39;s secure environment. Tech Talk 1: Federated Confidential Computing with NVIDIA FLARE Speaker: Chester Chen, Senior Product Manager &amp; Engineering Manager, NVIDIA Abstract: In this lightning talk, I will introduce the on-prem Federated Confidential Computing.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/virtual-nvidia-flare-webinar-federated-learning-in-drug-discovery-1be6c457">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/9/1/f/0/600_537577360.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/9/1/f/0/600_537577360.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/9/1/f/0/600_537577360.jpeg"/>
+</item>
 <item>
 <title>Generative AI Webinar: Explore AI Tools, LLMs &amp; Real-World Applications | Quality Thought</title>
 <link>https://unstop.com/workshops-webinars/generative-ai-webinar-explore-ai-tools-llms-real-world-applications-quality-thought-quality-thought-i-1868061</link>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Tiruvannamalai</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Tiruvannamalai</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/tiruvannamalai.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Wed, 16 Dec 2026 21:26:34 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>CODEFEST&#39;27</title>
+<link>https://www.knowafest.com/event/codefest26</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/codefest26</guid>
+<pubDate>Wed, 16 Dec 2026 16:33:56 GMT</pubDate>
+<dc:creator><![CDATA[Arunai Engineering College]]></dc:creator>
+<category>Hackathons</category>
+<category>Tiruvannamalai</category>
+<category>Tamil Nadu</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/399/1000918503.jpg" alt="" style="max-width:100%;height:auto"><br>11 Feb 2027 – 12 Feb 2027 · Tiruvannamalai, Tamil Nadu · 🚀 CODE FEST ’27 – INTERNATIONAL HACKATHON 4.0Arunai Engineering College – Department of Artificial Intelligence &amp; Data Science, in association with international universities and industry partners, proudly presents CODE FEST ’27 – An International Talent Hunt Hackathon (24 Hours)!📅 Date: 11th &amp; 1…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/399/1000918503.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Feb 2027 – 12 Feb 2027</li><li><b>📍 Where:</b> Tiruvannamalai, Tamil Nadu</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Arunai Engineering College</li><li><b>💳 Fee:</b> ₹375</li></ul><p>🚀 CODE FEST ’27 – INTERNATIONAL HACKATHON 4.0Arunai Engineering College – Department of Artificial Intelligence &amp; Data Science, in association with international universities and industry partners, proudly presents CODE FEST ’27 – An International Talent Hunt Hackathon (24 Hours)!📅 Date: 11th &amp; 12th February 2027⏰ Time: 10:00 AM📍 Venue: Arunai Auditorium🌍 Mode: Hybrid for International Participants👥 Team Size: 3–4 students (same college)📌 Last Date: 31.01.2027🏆 Exciting Cash Prizes up to ₹50,000!Register now! Scan the QR code in the poster.https://arunai.org/campus/codefest2027/</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/codefest26">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/399/1000918503.jpg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/399/1000918503.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/399/1000918503.jpg"/>
+</item>
+</channel>
+</rss>

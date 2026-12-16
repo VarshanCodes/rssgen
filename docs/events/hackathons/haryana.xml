@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Haryana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/haryana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 16 Dec 2026 11:57:36 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:26:34 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>XGEN AI</title>
+<link>https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683</link>
+<guid isPermaLink="false">unstop:1865683</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:06 GMT</pubDate>
+<dc:creator><![CDATA[XIARCH SOLUTIONS]]></dc:creator>
+<category>Hackathons</category>
+<category>Gurugram</category>
+<category>Haryana</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b21354f1f0e7_xiarch_logo.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 31 Dec 2026 · Gurugram, Haryana (online + in person) · Welcome to XGEN AI, an AI engineering hackathon organized by XIARCH BHARAT, designed to discover, challenge, and recognize the next generation of AI talent. As Artificial Intelligence continues to transform industries, we are looking for individuals who can go beyond theoretical knowledge and build…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b21354f1f0e7_xiarch_logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 31 Dec 2026</li><li><b>📍 Where:</b> Gurugram, Haryana (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> XIARCH SOLUTIONS</li><li><b>⏳ Register by:</b> 21 Dec 2026</li><li><b>🏆 Prizes:</b> ₹70,000</li><li><b>👥 Team:</b> 1–2 members</li></ul><p>Welcome to XGEN AI, an AI engineering hackathon organized by XIARCH BHARAT, designed to discover, challenge, and recognize the next generation of AI talent. As Artificial Intelligence continues to transform industries, we are looking for individuals who can go beyond theoretical knowledge and build intelligent, practical, and impactful solutions. XGEN AI brings together aspiring AI engineers, developers, problem-solvers, and technology enthusiasts to compete in a challenging, multi-round hackathon. Participants will have the opportunity to demonstrate their programming expertise, AI/ML capabilities, engineering mindset, and ability to solve real-world problems. With a total prize pool of ₹75,000 and exclusive Pre-Placement Interview (PPI) opportunities for finalists, XGEN AI is more than just a hackathon – it is a platform to showcase your potential and take the next step in your technology career. Hackathon Structure: XGEN AI will consist of two competitive rounds, designed to evaluate participants across problem-solving, programming, AI engineering, and practical implementation. Round 1 – Online Coding Challenge: The first round will be an online coding competition open to all r…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b21354f1f0e7_xiarch_logo.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b21354f1f0e7_xiarch_logo.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b21354f1f0e7_xiarch_logo.png"/>
+</item>
 <item>
 <title>Interloop AI Hackathon </title>
 <link>https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005</link>

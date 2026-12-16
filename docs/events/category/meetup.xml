@@ -6,9 +6,22 @@
 <description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 16 Dec 2026 11:57:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:26:33 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>December Virtual Meetup - Who Burned the Tokens? Per-User LLM Usage in the OpenTelemetry Collector Without a Cardinality</title>
+<link>https://techsnap.in/events/december-virtual-meetup-who-burned-the-tokens-per-user-llm-usage-in-th-cd62b953</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/december-virtual-meetup-who-burned-the-tokens-per-user-llm-usage-in-th-cd62b953</guid>
+<pubDate>Wed, 16 Dec 2026 21:25:14 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Meetups</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Online · Cloud Native Hyderabad in CNCF community. Open Community Groups, where Open Source communities thrive.]]></description>
+<content:encoded><![CDATA[<p><img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>Cloud Native Hyderabad in CNCF community. Open Community Groups, where Open Source communities thrive.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/december-virtual-meetup-who-burned-the-tokens-per-user-llm-usage-in-th-cd62b953">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" length="0" type="image/webp"/><media:content url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" medium="image" type="image/webp"/><media:thumbnail url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp"/>
+</item>
 <item>
 <title>Rainmatter Health Year-End Meetup</title>
 <link>https://techsnap.in/events/rainmatter-health-year-end-meetup-ba6ac3bf</link>
