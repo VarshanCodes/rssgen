@@ -6,9 +6,24 @@
 <description>Upcoming events in Roorkee</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/roorkee.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:05:31 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>BUILD&amp;BREAK || E-Summit &#39;27</title>
+<link>https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770</link>
+<guid isPermaLink="false">unstop:1866770</guid>
+<pubDate>Thu, 17 Dec 2026 11:58:21 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology Roorkee]]></dc:creator>
+<category>Competitions</category>
+<category>Conferences &amp; Summits</category>
+<category>Roorkee</category>
+<category>Uttarakhand</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 – 31 Jan 2027 · Roorkee, Uttarakhand (online + in person) · BUILD &amp; BREAK AI HACKATHON is IIT Roorkee&#39;s premier offensive-and-defensive AI engineering challenge under E-Summit&#39;27, hosted in partnership with KageX. Every modern startup is shipping a chatbot, agent, or RAG assistant—and most break within minutes of adversarial prompting. Build &amp; Break puts bu…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026 – 31 Jan 2027</li><li><b>📍 Where:</b> Roorkee, Uttarakhand (online + in person)</li><li><b>🏷️ Category:</b> Competitions, Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Indian Institute of Technology Roorkee</li><li><b>⏳ Register by:</b> 6 Jan 2027</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>BUILD &amp; BREAK AI HACKATHON is IIT Roorkee&#39;s premier offensive-and-defensive AI engineering challenge under E-Summit&#39;27, hosted in partnership with KageX. Every modern startup is shipping a chatbot, agent, or RAG assistant—and most break within minutes of adversarial prompting. Build &amp; Break puts builders and founders in the arena to experience both sides of production AI security: shipping a genuinely useful AI product and defending it under live fire while trying to breach every other team&#39;s assistant. Powered by KageX&#39;s dedicated stack—FreakLabs (warm-up labs and live scoreboard) and Sensei (AI red-teaming mentor)—participants don&#39;t waste time building boilerplate plumbing or paying for API credits. Every team starts on a level playing field with the same reference architecture and open-weight model gateway, focusing purely on product execution, prompt/system hardening, and adversarial red-teaming. Eligibility Criteria Open to college students and builders across India (Undergraduate &amp; Postgraduate across all disciplines). Team Size: 2 to 4 members (one designated team leader). Cross-specialization and cross-institute teams are permitted. No prior cybersecurity or red-teaming ba…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp" length="0" type="image/webp"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp" medium="image" type="image/webp"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp"/>
+</item>
 <item>
 <title>Zenigma-A UI/UX Design Challenge</title>
 <link>https://unstop.com/competitions/zenigma-a-uiux-design-challenge-iit-roorkee-1855073</link>

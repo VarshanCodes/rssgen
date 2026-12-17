@@ -6,9 +6,23 @@
 <description>Upcoming events in Thrissur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/thrissur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:05:31 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>BATON IGNITE</title>
+<link>https://unstop.com/competitions/baton-ignite-baton-systems-1869350</link>
+<guid isPermaLink="false">unstop:1869350</guid>
+<pubDate>Thu, 17 Dec 2026 10:24:06 GMT</pubDate>
+<dc:creator><![CDATA[Baton systems]]></dc:creator>
+<category>Competitions</category>
+<category>Thrissur</category>
+<category>Kerala</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b235dcf159aa_baton_ignite_logo_navy_1000.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 – 3 Jan 2027 · Thrissur, Kerala · Organised by: Ideator Club, Government Engineering College Thrissur Official Sponsor: Baton Systems About the Hackathon BATON IGNITE 2027 is an Artificial Intelligence and Machine Learning (AI/ML) hackathon organised by Ideator Club, Government Engineering College Thrissur, and officially sponsored…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b235dcf159aa_baton_ignite_logo_navy_1000.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026 – 3 Jan 2027</li><li><b>📍 Where:</b> Thrissur, Kerala</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Baton systems</li><li><b>⏳ Register by:</b> 26 Dec 2026</li><li><b>🏆 Prizes:</b> ₹55,000</li><li><b>👥 Team:</b> 2–5 members</li></ul><p>Organised by: Ideator Club, Government Engineering College Thrissur Official Sponsor: Baton Systems About the Hackathon BATON IGNITE 2027 is an Artificial Intelligence and Machine Learning (AI/ML) hackathon organised by Ideator Club, Government Engineering College Thrissur, and officially sponsored by Baton Systems. The hackathon invites passionate students from colleges across Kerala and Tamil Nadu to develop innovative solutions to real-world challenges using Artificial Intelligence and Machine Learning in the Finance domain. The competition begins with an initial project proposal submission round. All registered teams are required to submit their project proposals for evaluation. Based on the quality, innovation, feasibility and technical potential of their proposals, the top 20 teams will be shortlisted to participate in the two-day offline Grand Finale. Eligibility Criteria Open to final-year students from BCA, B.E., B.Tech, MCA, and M.Tech programmes. Students from any academic background or engineering branch are eligible to participate. Students from colleges across Kerala and Tamil Nadu are the primary target participants. Each team must consist of a minimum of 2 and a ma…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/baton-ignite-baton-systems-1869350">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b235dcf159aa_baton_ignite_logo_navy_1000.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b235dcf159aa_baton_ignite_logo_navy_1000.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b235dcf159aa_baton_ignite_logo_navy_1000.png"/>
+</item>
 <item>
 <title>HACKnSKY 2027</title>
 <link>https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineering-irinjalakuda-1863289</link>

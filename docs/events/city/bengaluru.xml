@@ -6,9 +6,37 @@
 <description>Upcoming events in Bengaluru</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/bengaluru.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:05:31 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Voice Agent Hackathon</title>
+<link>https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba</guid>
+<pubDate>Thu, 17 Dec 2026 18:05:02 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Bengaluru, Karnataka · Build a working voice agent from scratch in one evening, then put it on the phone with simulated callers who interrupt, ramble and get cross, and see if it holds up. Food and prizes provided. You don&#39;t need to write code. Who it&#39;s for You design your own conversational experiences: you&#39;re a convers…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li></ul><p>Build a working voice agent from scratch in one evening, then put it on the phone with simulated callers who interrupt, ramble and get cross, and see if it holds up. Food and prizes provided. You don&#39;t need to write code. Who it&#39;s for You design your own conversational experiences: you&#39;re a conversation designer, CX product lead, or the person who knows how your agent should behave. No coding needed. What you&#39;ll do build a voice agent you can talk to by the end of the night. Watch your agent get tested against simulated callers, including the awkward ones, as you build. Demo what you made.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png"/>
+</item>
+<item>
+<title>AI Founders Demo Night @ Sherlock.sh (Bangalore)</title>
+<link>https://techsnap.in/events/ai-founders-demo-night-sherlock-sh-bangalore-c1a70443</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-founders-demo-night-sherlock-sh-bangalore-c1a70443</guid>
+<pubDate>Thu, 17 Dec 2026 18:05:02 GMT</pubDate>
+<dc:creator><![CDATA[Sherlock]]></dc:creator>
+<category>Competitions</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/42/e78199aa-08d6-4230-b03e-e2acc7624ad4.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Bengaluru, Karnataka · Whether it&#39;s a side project, an internal tool, an open source project, or a startup, this is your chance to show what you&#39;ve been working on and see what others have created. The only rules: Live demos only No slides No company pitches Come share your work, get feedback, and meet fellow builders /…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/42/e78199aa-08d6-4230-b03e-e2acc7624ad4.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Sherlock</li></ul><p>Whether it&#39;s a side project, an internal tool, an open source project, or a startup, this is your chance to show what you&#39;ve been working on and see what others have created. The only rules: Live demos only No slides No company pitches Come share your work, get feedback, and meet fellow builders / founder investors in the community. ​Demos by: @AbhishekKaushik - 2x founder, AI Researcher, Investor @IshanSukul - building kreo (100cr+ revenue) @RudranshTripathi - data for physical AI @AthulSuresh - 3x founder, building Waymo for India To sign up for a demo, Fill this form!</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-founders-demo-night-sherlock-sh-bangalore-c1a70443">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/42/e78199aa-08d6-4230-b03e-e2acc7624ad4.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/42/e78199aa-08d6-4230-b03e-e2acc7624ad4.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/42/e78199aa-08d6-4230-b03e-e2acc7624ad4.png"/>
+</item>
 <item>
 <title>Brand Builders + Founders Mixer, Bangalore · by SuperStuff</title>
 <link>https://techsnap.in/events/brand-builders-plus-founders-mixer-bangalore-by-superstuff-d8516925</link>
@@ -64,62 +92,6 @@
 <description><![CDATA[<img src="https://images.lumacdn.com/uploads/9i/bb3d75a4-4007-4398-bb34-b0272adf9c02.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Bengaluru, Karnataka · Pitch Days — Edition 3 Two successful editions. 500+ applications. 20 founders on stage. And we’re back for one final round before 2026 wraps up! For Pitch Day: Edition 3, Dodo Payments is partnering with All In Capital, an early stage venture capital firm backing ambitious founders building for th…]]></description>
 <content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/9i/bb3d75a4-4007-4398-bb34-b0272adf9c02.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Dodo Payments</li></ul><p>Pitch Days — Edition 3 Two successful editions. 500+ applications. 20 founders on stage. And we’re back for one final round before 2026 wraps up! For Pitch Day: Edition 3, Dodo Payments is partnering with All In Capital, an early stage venture capital firm backing ambitious founders building for the future. We&#39;re looking for early-stage startups, technical teams building AI native companies, for the world. Who should apply? Technical Teams with early design partners, paid pilots. Founders with proven wedge and a strong GTM Founders with deep understanding of their customers and market.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/pitch-days-edition-sharp-3-9955e2b8">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://images.lumacdn.com/uploads/9i/bb3d75a4-4007-4398-bb34-b0272adf9c02.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/9i/bb3d75a4-4007-4398-bb34-b0272adf9c02.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/9i/bb3d75a4-4007-4398-bb34-b0272adf9c02.png"/>
-</item>
-<item>
-<title>Rainmatter Health Year-End Meetup</title>
-<link>https://techsnap.in/events/rainmatter-health-year-end-meetup-ba6ac3bf</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/rainmatter-health-year-end-meetup-ba6ac3bf</guid>
-<pubDate>Tue, 15 Dec 2026 02:49:54 GMT</pubDate>
-<dc:creator><![CDATA[Rainmatter by Zerodha]]></dc:creator>
-<category>Meetups</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/l4/8f404a3e-5929-4812-a4e5-aa99ff8c45f3.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Bengaluru, Karnataka · Rainmatter is a venture fund by the team at Zerodha. We actively invest and support entrepreneurs building solutions in health, fitness and sports. More here. Over the last few years, we&#39;ve invested over ₹500 crore in Indian health startups that are building across diagnostics, care delivery, drug…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/l4/8f404a3e-5929-4812-a4e5-aa99ff8c45f3.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Rainmatter by Zerodha</li></ul><p>Rainmatter is a venture fund by the team at Zerodha. We actively invest and support entrepreneurs building solutions in health, fitness and sports. More here. Over the last few years, we&#39;ve invested over ₹500 crore in Indian health startups that are building across diagnostics, care delivery, drug discovery, medical devices, biotech, wearables, fitness, sports, nutrition, healthy food and wellness.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/rainmatter-health-year-end-meetup-ba6ac3bf">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/l4/8f404a3e-5929-4812-a4e5-aa99ff8c45f3.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/l4/8f404a3e-5929-4812-a4e5-aa99ff8c45f3.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/l4/8f404a3e-5929-4812-a4e5-aa99ff8c45f3.png"/>
-</item>
-<item>
-<title>BHIVE CHRO &amp; HR Mixer</title>
-<link>https://techsnap.in/events/bhive-chro-hr-mixer-c19dda35</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/bhive-chro-hr-mixer-c19dda35</guid>
-<pubDate>Tue, 15 Dec 2026 02:49:54 GMT</pubDate>
-<dc:creator><![CDATA[BHIVE Startup Labs]]></dc:creator>
-<category>Other Events</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dg/0f857b0a-d5da-4335-a3d4-3d1b204a7c3b.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Bengaluru, Karnataka · Connect. Collaborate. Grow. Join us for an evening of networking and meaningful conversations with CHROs, HR Leaders and People-Professionals. Exchange insights, discuss evolving workplace trends, and build valuable industry connections. Who should attend?CHROs, HR Heads, HR Business Partners, Tale…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dg/0f857b0a-d5da-4335-a3d4-3d1b204a7c3b.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> BHIVE Startup Labs</li></ul><p>Connect. Collaborate. Grow. Join us for an evening of networking and meaningful conversations with CHROs, HR Leaders and People-Professionals. Exchange insights, discuss evolving workplace trends, and build valuable industry connections. Who should attend?CHROs, HR Heads, HR Business Partners, Talent Acquisition Leaders and senior HR professionals. Event Details - 📅 Wednesday, 16th December 2026 📍 BHIVE Premium Bellandur Campus Come connect with the people shaping the future of workplaces! Limited seats. Register now! PS - Parking is available</p><p>Source: TechSnap · <a href="https://techsnap.in/events/bhive-chro-hr-mixer-c19dda35">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dg/0f857b0a-d5da-4335-a3d4-3d1b204a7c3b.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dg/0f857b0a-d5da-4335-a3d4-3d1b204a7c3b.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dg/0f857b0a-d5da-4335-a3d4-3d1b204a7c3b.png"/>
-</item>
-<item>
-<title>AI, Code &amp; Community | Year End Meet-up with Nasscom &amp; Google Cloud &amp; Venture Catalysts</title>
-<link>https://techsnap.in/events/ai-code-community-year-end-meet-up-with-nasscom-google-cloud-venture-c-58b37945</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-code-community-year-end-meet-up-with-nasscom-google-cloud-venture-c-58b37945</guid>
-<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Meetups</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6j/dc075743-8157-4a2d-b396-bd50d6da0c13.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Bengaluru, Karnataka · AI, Code &amp; Community | Year End Meet-up with Nasscom &amp; Google Cloud &amp; Venture Catalysts 📅 16 December 2026 | 📍Central Business District - CBD, Bengaluru | 🕕 5:30 PM onwards Join Nasscom, in partnership with Google Cloud and Venture Catalysts with for an evening built for people who build. Whethe…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6j/dc075743-8157-4a2d-b396-bd50d6da0c13.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>AI, Code &amp; Community | Year End Meet-up with Nasscom &amp; Google Cloud &amp; Venture Catalysts 📅 16 December 2026 | 📍Central Business District - CBD, Bengaluru | 🕕 5:30 PM onwards Join Nasscom, in partnership with Google Cloud and Venture Catalysts with for an evening built for people who build. Whether you&#39;re a founder, developer or tech leader, come to learn something new, test your tech knowledge and meet people worth knowing in Bengaluru&#39;s AI and cloud community. What to expect 📡 The Frontier Launch &amp; Briefing: Get the inside track from a Google AI expert on the newest, cutting-edge models.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-code-community-year-end-meet-up-with-nasscom-google-cloud-venture-c-58b37945">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6j/dc075743-8157-4a2d-b396-bd50d6da0c13.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6j/dc075743-8157-4a2d-b396-bd50d6da0c13.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6j/dc075743-8157-4a2d-b396-bd50d6da0c13.png"/>
-</item>
-<item>
-<title>TinyFish Power User Dinner | Bengaluru</title>
-<link>https://techsnap.in/events/tinyfish-power-user-dinner-bengaluru-6c861ce6</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/tinyfish-power-user-dinner-bengaluru-6c861ce6</guid>
-<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
-<dc:creator><![CDATA[TinyFish Events]]></dc:creator>
-<category>Other Events</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Bengaluru, Karnataka · An invite-only dinner for 35 of Bengaluru’s most active TinyFish builders. Some of the most interesting things being built with TinyFish are happening right here in Bengaluru. We&#39;re bringing the people behind them together for dinner. Join a curated group of developers, founders and working profess…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> TinyFish Events</li></ul><p>An invite-only dinner for 35 of Bengaluru’s most active TinyFish builders. Some of the most interesting things being built with TinyFish are happening right here in Bengaluru. We&#39;re bringing the people behind them together for dinner. Join a curated group of developers, founders and working professionals who are running agents on the live web, automating complex workflows and pushing TinyFish to its limits. Spend the evening discovering what others are building, sharing your own experiments and exchanging ideas with fellow power users.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tinyfish-power-user-dinner-bengaluru-6c861ce6">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/a2e5f463-3469-4942-8368-59d890ee7e2a.png"/>
 </item>
 <item>
 <title>cHRackdown - Challenge the Norm. Crack the Code</title>

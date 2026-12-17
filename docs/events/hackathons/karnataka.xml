@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:05:31 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Voice Agent Hackathon</title>
+<link>https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba</guid>
+<pubDate>Thu, 17 Dec 2026 18:05:02 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Bengaluru, Karnataka · Build a working voice agent from scratch in one evening, then put it on the phone with simulated callers who interrupt, ramble and get cross, and see if it holds up. Food and prizes provided. You don&#39;t need to write code. Who it&#39;s for You design your own conversational experiences: you&#39;re a convers…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li></ul><p>Build a working voice agent from scratch in one evening, then put it on the phone with simulated callers who interrupt, ramble and get cross, and see if it holds up. Food and prizes provided. You don&#39;t need to write code. Who it&#39;s for You design your own conversational experiences: you&#39;re a conversation designer, CX product lead, or the person who knows how your agent should behave. No coding needed. What you&#39;ll do build a voice agent you can talk to by the end of the night. Watch your agent get tested against simulated callers, including the awkward ones, as you build. Demo what you made.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gc/43b2bf66-6062-45c0-9693-a52b88583818.png"/>
+</item>
 <item>
 <title>Comminent presents Hacker Town</title>
 <link>https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747</link>
