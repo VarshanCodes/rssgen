@@ -6,7 +6,7 @@
 <description>Upcoming events in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 01:56:58 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -92,20 +92,6 @@
 <description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uw/b9a8ee06-a19d-4768-ac45-cd06fcf505ec.png" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Delhi, Delhi · The Entrepreneurial Foundation: Cultivating the Founder&#39;s Mindset is an in-person event organised by Cohort 15 Indian Startup School in Delhi NCR. Find details and register through Techsnap.]]></description>
 <content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uw/b9a8ee06-a19d-4768-ac45-cd06fcf505ec.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Cohort 15 Indian Startup School</li></ul><p>The Entrepreneurial Foundation: Cultivating the Founder&#39;s Mindset is an in-person event organised by Cohort 15 Indian Startup School in Delhi NCR. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-entrepreneurial-foundation-cultivating-the-founder-s-mindset-03616da3">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uw/b9a8ee06-a19d-4768-ac45-cd06fcf505ec.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uw/b9a8ee06-a19d-4768-ac45-cd06fcf505ec.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uw/b9a8ee06-a19d-4768-ac45-cd06fcf505ec.png"/>
-</item>
-<item>
-<title>Studio Hours.</title>
-<link>https://techsnap.in/events/studio-hours-2a032bca</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/studio-hours-2a032bca</guid>
-<pubDate>Wed, 16 Dec 2026 11:56:40 GMT</pubDate>
-<dc:creator><![CDATA[OpenAI Student Collective at IIITD]]></dc:creator>
-<category>Other Events</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2c/ba06c68e-b29d-4f7b-99ca-0a813cdddde8.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Delhi, Delhi · Come with an idea. Leave with something you&#39;ve built. Hosted by the OpenAI Student Collective, IIIT Delhi.]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2c/ba06c68e-b29d-4f7b-99ca-0a813cdddde8.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> OpenAI Student Collective at IIITD</li></ul><p>Come with an idea. Leave with something you&#39;ve built. Hosted by the OpenAI Student Collective, IIIT Delhi.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/studio-hours-2a032bca">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2c/ba06c68e-b29d-4f7b-99ca-0a813cdddde8.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2c/ba06c68e-b29d-4f7b-99ca-0a813cdddde8.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2c/ba06c68e-b29d-4f7b-99ca-0a813cdddde8.png"/>
 </item>
 <item>
 <title>Open Terminal Season 1</title>

@@ -6,23 +6,9 @@
 <description>Upcoming events in Kolkata</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/kolkata.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 01:56:58 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>IGNITEX GENESIS EP 02: app.exe</title>
-<link>https://techsnap.in/events/ignitex-genesis-ep-02-app-exe-eef7b7f2</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/ignitex-genesis-ep-02-app-exe-eef7b7f2</guid>
-<pubDate>Tue, 15 Dec 2026 23:52:46 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Workshops</category>
-<category>Kolkata</category>
-<category>West Bengal</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b9/4d08f054-2dd6-49f3-8a88-f2e70b5d84e1.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Kolkata, West Bengal · IGNITEX GENESIS — EP 02: app.exe Create the Experience. Ever wondered how your favourite mobile apps are built? Or wanted to create an app of your own? app.exe is your opportunity to explore the world of mobile application development! Join us for a hands-on session where you&#39;ll learn how ideas and…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b9/4d08f054-2dd6-49f3-8a88-f2e70b5d84e1.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Kolkata, West Bengal</li><li><b>🏷️ Category:</b> Workshops</li></ul><p>IGNITEX GENESIS — EP 02: app.exe Create the Experience. Ever wondered how your favourite mobile apps are built? Or wanted to create an app of your own? app.exe is your opportunity to explore the world of mobile application development! Join us for a hands-on session where you&#39;ll learn how ideas and designs transform into functional applications. What You&#39;ll Explore Mobile App Development: Understand how Android and iOS applications work. App Development Frameworks: Get introduced to Flutter and React Native. UI &amp; Navigation: Learn how application interfaces and navigation are built.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ignitex-genesis-ep-02-app-exe-eef7b7f2">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b9/4d08f054-2dd6-49f3-8a88-f2e70b5d84e1.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b9/4d08f054-2dd6-49f3-8a88-f2e70b5d84e1.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b9/4d08f054-2dd6-49f3-8a88-f2e70b5d84e1.png"/>
-</item>
 <item>
 <title>BizQuiz </title>
 <link>https://unstop.com/quiz/bizquiz-5th-iim-calcutta-finance-summit-iim-calcutta-1866694</link>

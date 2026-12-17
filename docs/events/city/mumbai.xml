@@ -6,7 +6,7 @@
 <description>Upcoming events in Mumbai</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/mumbai.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 01:56:58 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:37:04 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -64,20 +64,6 @@
 <description><![CDATA[<img src="https://scitalks.tifr.res.in/images/indico_square.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 18 Dec 2026 · Mumbai, Maharashtra · Four-day research conference on catalyst design for clean energy and the environment, including AI-assisted and data-driven catalyst discovery, operando spectroscopy and reactor engineering. Checked on the organiser&#39;s page on 1 Dec 2026.]]></description>
 <content:encoded><![CDATA[<p><img src="https://scitalks.tifr.res.in/images/indico_square.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 18 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Department of Chemical Sciences, TIFR</li></ul><p>Four-day research conference on catalyst design for clean energy and the environment, including AI-assisted and data-driven catalyst discovery, operando spectroscopy and reactor engineering. Checked on the organiser&#39;s page on 1 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cacee-2026-conference-on-advances-in-catalysis-for-energy-and-environm-a657e76c">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://scitalks.tifr.res.in/images/indico_square.png" length="0" type="image/png"/><media:content url="https://scitalks.tifr.res.in/images/indico_square.png" medium="image" type="image/png"/><media:thumbnail url="https://scitalks.tifr.res.in/images/indico_square.png"/>
-</item>
-<item>
-<title>Architecting Systems at Scale: Lessons from the Real World</title>
-<link>https://techsnap.in/events/architecting-systems-at-scale-lessons-from-the-real-world-792db3c3</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/architecting-systems-at-scale-lessons-from-the-real-world-792db3c3</guid>
-<pubDate>Mon, 14 Dec 2026 05:55:38 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Competitions</category>
-<category>Mumbai</category>
-<category>Maharashtra</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xr/0859e05d-7505-47cf-a77f-6d08c126be45.png" alt="" style="max-width:100%;height:auto"><br>16 Dec 2026 · Mumbai, Maharashtra · What does it take to build systems that reliably handle millions of users and massive volumes of data? Join us for an experience-driven discussion on designing, scaling, and operating reliable systems. We&#39;ll explore architectural patterns, distributed systems, performance bottlenecks, database scal…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xr/0859e05d-7505-47cf-a77f-6d08c126be45.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 16 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Competitions</li></ul><p>What does it take to build systems that reliably handle millions of users and massive volumes of data? Join us for an experience-driven discussion on designing, scaling, and operating reliable systems. We&#39;ll explore architectural patterns, distributed systems, performance bottlenecks, database scaling, fault tolerance, and the real-world trade-offs involved in building systems at scale. Bring your experiences, challenges, and war stories. Let&#39;s learn from each other!</p><p>Source: TechSnap · <a href="https://techsnap.in/events/architecting-systems-at-scale-lessons-from-the-real-world-792db3c3">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xr/0859e05d-7505-47cf-a77f-6d08c126be45.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xr/0859e05d-7505-47cf-a77f-6d08c126be45.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xr/0859e05d-7505-47cf-a77f-6d08c126be45.png"/>
 </item>
 <item>
 <title>CNCF Mumbai Meetup + Observability Hackathon</title>
