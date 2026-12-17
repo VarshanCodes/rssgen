@@ -6,9 +6,23 @@
 <description>Upcoming events in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 18:05:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:32:21 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Gemini 4 Sprint: Idea Sprints – Road to MVP</title>
+<link>https://techsnap.in/events/gemini-4-sprint-idea-sprints-road-to-mvp-5d965f1d</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/gemini-4-sprint-idea-sprints-road-to-mvp-5d965f1d</guid>
+<pubDate>Thu, 17 Dec 2026 22:31:14 GMT</pubDate>
+<dc:creator><![CDATA[GDG Cloud New Delhi]]></dc:creator>
+<category>Workshops</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_uLyQ0Ed" alt="" style="max-width:100%;height:auto"><br>18 Dec 2026 · Delhi, Delhi · Got an idea you&#39;ve been meaning to build? This is your sprint. Gemini 4 Sprint: Idea Sprints – Road to MVP is a hands-on, in-person event at the Google Office in Gurgaon. You&#39;ll explore Google&#39;s Gemini ecosystem by learning, building and experimenting with AI-powered solutions. Instead of just watc…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_uLyQ0Ed" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG Cloud New Delhi</li></ul><p>Got an idea you&#39;ve been meaning to build? This is your sprint. Gemini 4 Sprint: Idea Sprints – Road to MVP is a hands-on, in-person event at the Google Office in Gurgaon. You&#39;ll explore Google&#39;s Gemini ecosystem by learning, building and experimenting with AI-powered solutions. Instead of just watching talks, you&#39;ll get your hands on the tools and work through the journey from idea to MVP, alongside developers, builders and AI enthusiasts from the Delhi NCR community.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/gemini-4-sprint-idea-sprints-road-to-mvp-5d965f1d">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_uLyQ0Ed" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_uLyQ0Ed" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_uLyQ0Ed"/>
+</item>
 <item>
 <title>Trailblazers 9.0</title>
 <link>https://unstop.com/competitions/trailblazers-90-lal-bahadur-shastri-institute-of-management-1870808</link>

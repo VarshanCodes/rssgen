@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 17 Dec 2026 18:05:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:32:21 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>The hirist techground</title>
+<link>https://techsnap.in/hackathons/the-hirist-techground-fdc95177</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/the-hirist-techground-fdc95177</guid>
+<pubDate>Thu, 17 Dec 2026 22:31:14 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 · Bengaluru, Karnataka · Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back. For this edition of hirist techground, we&#39;re opening up the hirist MCP and giving the people who&#39;ve lived through that process one day to build what shoul…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li></ul><p>Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back. For this edition of hirist techground, we&#39;re opening up the hirist MCP and giving the people who&#39;ve lived through that process one day to build what should replace it What you get Access to hirist&#39;s MCP Access to one month of ElevenLabs Creator $50 in Divyam.ai credits What you could walk out with ₹50,000 cash for the project the room votes best Three months of ElevenLabs Pro for every member of the winning team Three months of ElevenLabs Scale for</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/the-hirist-techground-fdc95177">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png"/>
+</item>
 <item>
 <title>Voice Agent Hackathon</title>
 <link>https://techsnap.in/hackathons/voice-agent-hackathon-d4f932ba</link>
