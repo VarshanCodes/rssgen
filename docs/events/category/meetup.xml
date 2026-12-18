@@ -6,7 +6,7 @@
 <description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 18 Dec 2026 05:57:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:27:15 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -108,20 +108,6 @@
 <enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/io/5a46efbd-b8ff-4c9b-a062-4888826c2d37.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/io/5a46efbd-b8ff-4c9b-a062-4888826c2d37.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/io/5a46efbd-b8ff-4c9b-a062-4888826c2d37.png"/>
 </item>
 <item>
-<title>Voice AI Meetup Gurgaon: Voice AI in Customer-Facing Operations</title>
-<link>https://techsnap.in/events/voice-ai-meetup-gurgaon-voice-ai-in-customer-facing-operations-9c1e1e1f</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/voice-ai-meetup-gurgaon-voice-ai-in-customer-facing-operations-9c1e1e1f</guid>
-<pubDate>Thu, 17 Dec 2026 01:56:24 GMT</pubDate>
-<dc:creator><![CDATA[Sunil Maurya]]></dc:creator>
-<category>Meetups</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/fp/4672d882-f674-4e16-b2ac-d692b5bf19fc.jpg" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Delhi, Delhi · Voice AI is already handling real calls in fintech, ecommerce and logistics. Come hear what&#39;s working, what&#39;s breaking, and what it costs. Unio is hosting its first Voice AI community meetup in Gurgaon. Hear from people running Voice AI in production, then meet the builders and buyers in the room.…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/fp/4672d882-f674-4e16-b2ac-d692b5bf19fc.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Sunil Maurya</li></ul><p>Voice AI is already handling real calls in fintech, ecommerce and logistics. Come hear what&#39;s working, what&#39;s breaking, and what it costs. Unio is hosting its first Voice AI community meetup in Gurgaon. Hear from people running Voice AI in production, then meet the builders and buyers in the room. 📅 Thursday, 17 December 2026🕕 6:00 PM – 9:00 PM📍 Gurgaon (venue shared on approval) Agenda 6:00–6:30 PM: Registration and networking 6:30–6:40 PM: Welcome and intro to Unio 6:40–7:30 PM: Panel on Voice AI in production across fintech, ecommerce and logistics (use cases, latency, telephony, costs</p><p>Source: TechSnap · <a href="https://techsnap.in/events/voice-ai-meetup-gurgaon-voice-ai-in-customer-facing-operations-9c1e1e1f">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/fp/4672d882-f674-4e16-b2ac-d692b5bf19fc.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/uploads/fp/4672d882-f674-4e16-b2ac-d692b5bf19fc.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/uploads/fp/4672d882-f674-4e16-b2ac-d692b5bf19fc.jpg"/>
-</item>
-<item>
 <title>December Virtual Meetup - Who Burned the Tokens? Per-User LLM Usage in the OpenTelemetry Collector Without a Cardinality</title>
 <link>https://techsnap.in/events/december-virtual-meetup-who-burned-the-tokens-per-user-llm-usage-in-th-cd62b953</link>
 <guid isPermaLink="false">techsnap:https://techsnap.in/events/december-virtual-meetup-who-burned-the-tokens-per-user-llm-usage-in-th-cd62b953</guid>
@@ -133,20 +119,6 @@
 <description><![CDATA[<img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Online · Cloud Native Hyderabad in CNCF community. Open Community Groups, where Open Source communities thrive.]]></description>
 <content:encoded><![CDATA[<p><img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>Cloud Native Hyderabad in CNCF community. Open Community Groups, where Open Source communities thrive.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/december-virtual-meetup-who-burned-the-tokens-per-user-llm-usage-in-th-cd62b953">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" length="0" type="image/webp"/><media:content url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" medium="image" type="image/webp"/><media:thumbnail url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp"/>
-</item>
-<item>
-<title>Startup Mixer (Ahmedabad)</title>
-<link>https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4</guid>
-<pubDate>Tue, 15 Dec 2026 02:49:54 GMT</pubDate>
-<dc:creator><![CDATA[Entrepreneurs Network]]></dc:creator>
-<category>Meetups</category>
-<category>Ahmedabad</category>
-<category>Gujarat</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" alt="" style="max-width:100%;height:auto"><br>17 Dec 2026 · Ahmedabad, Gujarat · What is Startup Mixer (Ahmedabad)? Startup Mixer is a curated meetup designed for founders, operators, investors, and business leaders who enjoy meaningful conversations beyond formal networking. This is not a stage-led event or a typical networking mixer where people exchange cards and disappear.…]]></description>
-<content:encoded><![CDATA[<p><img src="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 17 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Entrepreneurs Network</li></ul><p>What is Startup Mixer (Ahmedabad)? Startup Mixer is a curated meetup designed for founders, operators, investors, and business leaders who enjoy meaningful conversations beyond formal networking. This is not a stage-led event or a typical networking mixer where people exchange cards and disappear. The idea is simple — bring together thoughtful people from different industries and backgrounds in a relaxed setting where conversations can flow naturally.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" length="0" type="image/jpeg"/><media:content url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395" medium="image" type="image/jpeg"/><media:thumbnail url="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063894%2F2179516460293%2F1%2Foriginal.20261202-150531?crop=focalpoint&amp;fit=crop&amp;w=940&amp;auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;fp-x=0.504&amp;fp-y=0.556&amp;s=c45c8f0624b5cfd249f288780f581395"/>
 </item>
 <item>
 <title>AI Inside Out | A 5-Day Hands-on Pre-DevFest Workshop by GDG Vizag</title>

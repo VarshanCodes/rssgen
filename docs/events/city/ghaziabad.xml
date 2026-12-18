@@ -1,27 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Ghaziabad</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Ghaziabad</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/ghaziabad.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 18 Dec 2026 05:57:01 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:27:15 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Vistra 2.0 : Beyond The Code, Ahead Of The Threat</title>
-<link>https://unstop.com/workshops-webinars/vistra-20-beyond-the-code-ahead-of-the-threat-codechef-abesec-chapter-1865340</link>
-<guid isPermaLink="false">unstop:1865340</guid>
-<pubDate>Tue, 15 Dec 2026 11:13:14 GMT</pubDate>
-<dc:creator><![CDATA[codechef ABESEC chapter]]></dc:creator>
-<category>Workshops</category>
-<category>Ghaziabad</category>
-<category>Uttar Pradesh</category>
-<category>Unstop</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2176c4a9b6e_organisation_image-llCbnO7EZP2265531372YZ8RX89FF.png" alt="" style="max-width:100%;height:auto"><br>15 Dec 2026 – 18 Dec 2026 · Ghaziabad, Uttar Pradesh · About the Event Vistra 2.0 – CodeChef ABESEC Chapter is an industry-focused cybersecurity session designed to take students beyond classroom learning. The event will feature an interactive session by an industry professional, giving students insights into cybersecurity careers, real-world practices…]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2176c4a9b6e_organisation_image-llCbnO7EZP2265531372YZ8RX89FF.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 15 Dec 2026 – 18 Dec 2026</li><li><b>📍 Where:</b> Ghaziabad, Uttar Pradesh</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> codechef ABESEC chapter</li><li><b>⏳ Register by:</b> 18 Dec 2026</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>About the Event Vistra 2.0 – CodeChef ABESEC Chapter is an industry-focused cybersecurity session designed to take students beyond classroom learning. The event will feature an interactive session by an industry professional, giving students insights into cybersecurity careers, real-world practices, and the skills required to enter the field. Guidelines &amp; Eligibility Open to B.Tech students from 1st, 2nd, and 3rd years. Students from all specializations are welcome. No prior knowledge of cybersecurity is required. The event will be conducted offline. Participation is free of cost. Participants are encouraged to attend the complete session and actively participate in the Q&amp;A and quiz. Event Format The event will follow an interactive format consisting of: Expert Session: An industry professional will introduce students to cybersecurity roles, career opportunities, and real-world industry practices. Interactive Activities: Students will get practical exposure to CyberChef and Wireshark through demonstrations and walkthroughs. Open Q&amp;A: An opportunity to interact directly with the speaker and ask questions. Quiz: An engaging quiz based on the session to test participants&#39; understandi…</p><p>Source: Unstop · <a href="https://unstop.com/workshops-webinars/vistra-20-beyond-the-code-ahead-of-the-threat-codechef-abesec-chapter-1865340">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2176c4a9b6e_organisation_image-llCbnO7EZP2265531372YZ8RX89FF.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2176c4a9b6e_organisation_image-llCbnO7EZP2265531372YZ8RX89FF.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2176c4a9b6e_organisation_image-llCbnO7EZP2265531372YZ8RX89FF.png"/>
-</item>
+
 </channel>
 </rss>
