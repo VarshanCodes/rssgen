@@ -1,7 +1,153 @@
 {
- "updated": "2026-12-17T22:31:14.835Z",
- "count": 832,
+ "updated": "2026-12-18T05:56:35.160Z",
+ "count": 836,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/ai-hackathon-582cced2",
+   "source": "TechSnap",
+   "title": "AI HACKATHON",
+   "link": "https://techsnap.in/hackathons/ai-hackathon-582cced2",
+   "image": "https://techsnap-beta.b-cdn.net/events/submission_banners/9d16a4adc9ea40a9a32569423e67fa9d.jpeg",
+   "posted": "2026-12-18T05:56:35.160Z",
+   "start": "2026-12-19T04:00:00.000Z",
+   "end": "2026-12-19T13:30:00.000Z",
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "AI HACKATHON is an in-person event. Free to attend. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/lossfunk-residency-batch-9-graduation-c9b63a87",
+   "source": "TechSnap",
+   "title": "Lossfunk Residency Batch 9 Graduation",
+   "link": "https://techsnap.in/events/lossfunk-residency-batch-9-graduation-c9b63a87",
+   "image": "https://images.lumacdn.com/event-covers/pl/e6e0cb34-f64b-4da0-8a2f-6d1bf33726a6.jpg",
+   "posted": "2026-12-18T05:56:35.160Z",
+   "start": "2026-12-18T08:30:00.000Z",
+   "end": null,
+   "organizer": "Team Lossfunk",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "Batch 9 is ready to graduate 🥳. Join us on Friday, 18th December, from 02:00 pm to 06:00 pm for a day that's part talks/demos and part celebration. A glimpse of our presentations and demos 👀 Lossfunk demos preview AI Sitcom 📺 Distributed inference Mental well-being product for ADHD Agent orgs 🤖 Analog chip design Vision Language Action (VLA) models AI chief of staff 🥷 We’ll kick off the event with a quick “How much do you actually know about AI?” quiz, and the first 5 winners will get limited-edition Lossfunk merch. The earlier you arrive, the better your chances of winning."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/crossroads-bengaluru-962284c7",
+   "source": "TechSnap",
+   "title": "Crossroads - BengalURU",
+   "link": "https://techsnap.in/events/crossroads-bengaluru-962284c7",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/3g/15cf86db-56d6-4a3f-afe2-6ff0866145dd.png",
+   "posted": "2026-12-18T05:56:35.160Z",
+   "start": "2026-12-18T11:30:00.000Z",
+   "end": null,
+   "organizer": "Crossroads",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "TOPIC - OPTIMISING CYBER RESILIENCE IN OUR AI ENABLED FUTURE A evening with Crossbow in Whitefield. We have had a wonderful year of cybersecurity so far and we know what we are all focussing on. Cybersecurity communities bring the world together and there are plenty of stages, announcements, panels and predictions. Crossroads is for what happens when we get a little more specific. An invite only evening with the cybersecurity community, bringing together practitioners, technology leaders and people who spend their days actually dealing with security."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/startups-meetup-entrepreneurs-founders-investors-senior-management-770a1b05",
+   "source": "TechSnap",
+   "title": "Startups Meetup - Entrepreneurs Founders Investors Senior Management",
+   "link": "https://techsnap.in/events/startups-meetup-entrepreneurs-founders-investors-senior-management-770a1b05",
+   "image": "https://secure-content.meetupstatic.com/images/classic-events/537210685/676x676.jpg",
+   "posted": "2026-12-18T05:56:35.160Z",
+   "start": "2026-12-18T14:30:00.000Z",
+   "end": null,
+   "organizer": "Entrepreneurs Meetup",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "Welcome to Entrepreneurs Meetup ! Our group brings together innovators, startups, and business enthusiasts. Whether you're launching a new venture, seeking collaboration, or eager to learn from experienced Entrepreneurs founders, Investors, senior management, join us for networking, idea exchange, and growth opportunities.Let’s build a dynamic community that fosters creativity, mentorship, and success. Together, we’ll turn ambitions into reality! This is in-person event so even if it says full on the site you are welcome"
+  },
+  {
+   "id": "unstop:1871110",
+   "source": "Unstop",
+   "title": "Anime Quiz",
+   "link": "https://unstop.com/quiz/anime-quiz-elan-nvision-2027-iit-hyderabad-1871110",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b24414a9c0cc_vertical_black.png",
+   "posted": "2026-12-18T05:55:49.000Z",
+   "start": "2026-12-16T20:03:33.000Z",
+   "end": "2026-12-24T20:03:33.000Z",
+   "deadline": "2026-12-24T20:03:33.000Z",
+   "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+   "city": "Sangareddi",
+   "state": "Telangana",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹10,000",
+   "team": "1–5 members",
+   "description": "Anime Quiz is a fast-paced competition for true otakus, covering everything from iconic characters and epic battles to storylines, studios, and soundtracks across the anime universe. Rewards and Benefits: Prizes worth ₹10,000 Certificates from Elan & nVision, IIT Hyderabad Complimentary access to all concerts and events, with additional discount on accommodation. Eligibility: Open to all individuals across India Team size: 1 - 3 Participants may join only one team Rules: Use of mobile phones or another electronic gadgets during the event will lead to disqualification. Judges and Organizer's decisions are final and binding. The final event will take place on 10th January from 11:00am to 1:00pm at IIT Hyderabad."
+  },
+  {
+   "id": "unstop:1871384",
+   "source": "Unstop",
+   "title": "Lights , Camera , Action: Quiz 2: Stand Out or Sit Down",
+   "link": "https://unstop.com/quiz/lights-camera-action-quiz-2-stand-out-or-sit-down-iim-rohtak-1871384",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6981e594c0497_logo.png",
+   "posted": "2026-12-18T05:23:07.000Z",
+   "start": "2026-12-18T03:30:26.000Z",
+   "end": "2026-12-20T18:40:00.000Z",
+   "deadline": "2026-12-20T14:25:50.000Z",
+   "organizer": "Indian Institute of Management (IIM), Rohtak",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "We close the series where every good discussion should end: over coffee. Starbucks sold the world a \"third place\" before it sold a cup of coffee; Café Coffee Day brought the café-chain concept to a generation of Indian college students; Nescafé made \"instant\" a category of its own. In this final chapter, test your knowledge of the brands that turned a coffee break into a business model - and see if you've got what it takes to be crowned the ultimate Category King quizzer. Format: Time Duration: 7 minutes Number of Questions: 20 Event Type: Individual participation Scoring: 1 point for each correct answer No negative marking Tie-breakers will be decided by the organizers"
+  },
+  {
+   "id": "unstop:1871146",
+   "source": "Unstop",
+   "title": "ENERGY IDEATHON 2027 | TotalEnergies",
+   "link": "https://unstop.com/competitions/energy-ideathon-2027-totalenergies-iit-gandhinagar-1871146",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b244e9a1149c_screenshot_2026-12-18_023519.png",
+   "posted": "2026-12-18T04:56:44.000Z",
+   "start": "2026-12-17T18:30:00.000Z",
+   "end": "2026-12-30T18:29:00.000Z",
+   "deadline": "2026-12-30T18:29:00.000Z",
+   "organizer": "Indian Institute of Technology (IIT), Gandhinagar",
+   "city": "Gandhinagar",
+   "state": "Gujarat",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon"
+   ],
+   "prize": "",
+   "team": "1–4 members",
+   "description": "What if the everyday energy challenges around us could inspire solutions for a smarter and more sustainable future? ENERGY IDEATHON 2027, presented by TotalEnergies, invites school and university students to think beyond conventional solutions and develop innovative approaches to intelligent energy consumption. Building on insights from the TotalEnergies Energy Outlook 2026, this competition aims to inspire and empower India's next generation of energy leaders by bridging global energy insights with young minds, fostering informed dialogue, critical thinking and innovation. The objective is to shape a sustainable, affordable and secure energy future through practical ideas and meaningful solutions. Theme: Intelligent energy consumption – turn everyday challenges into a practical solution The Competition Focuses On: Renewable energy Battery storage Intelligent energy consumption Objective: Empower student teams to design practical and scalable solutions for campuses on intelligent energy consumption, using insights and data from the TotalEnergies Energy Outlook 2026. Participants are encouraged to identify everyday campus energy challenges and develop solutions that can be practica…"
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/codathon-5ce4483b",
    "source": "TechSnap",
@@ -1966,26 +2112,6 @@
    "description": "The Frontier is an online event organised by Frontend Arena. Find details and register through Techsnap."
   },
   {
-   "id": "techsnap:https://techsnap.in/hackathons/tatva-2026-heist-in-the-lost-city-code-heist-code-dual-f96e1d8b",
-   "source": "TechSnap",
-   "title": "TATVA 2026 - Heist In The Lost City Code Heist – Code Dual",
-   "link": "https://techsnap.in/hackathons/tatva-2026-heist-in-the-lost-city-code-heist-code-dual-f96e1d8b",
-   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/tk/231c4e19-5594-45d3-a97c-839be6a5d8c9.png",
-   "posted": "2026-12-16T21:25:14.047Z",
-   "start": "2026-12-17T02:00:00.000Z",
-   "end": null,
-   "organizer": "",
-   "city": "Mumbai",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "Code Heist – Code Dual An individual 1-vs-1 coding competition. Participants solve programming challenges of different difficulty levels. Evaluation is based on accuracy, efficiency and completion time. AI tools and external assistance are prohibited. Code Heist – Code Dual ₹50/person"
-  },
-  {
    "id": "techsnap:https://techsnap.in/hackathons/gsoc-and-open-source-sprint-0ee2bbd4",
    "source": "TechSnap",
    "title": "GSoC and Open Source Sprint",
@@ -3914,28 +4040,6 @@
    "description": "Showdownn 2027 is NIT Durgapur’s premier hackathon, bringing together innovative minds to solve real-world challenges across two exciting domains: FinTech and Logistics & Supply Chain. With six problem statements, participants will have the opportunity to build impactful solutions, showcase their technical skills, and compete with talented innovators. Join us to code, innovate, and conquer! Eligibility Open to all college students, irrespective of year or specialization. Teams of 1–4 members are allowed. Inter-college and inter-specialization teams are welcome. Registration is free for all eligible participants. Problem Statements Track 1: FinTech Flash-Sale Lending & Responsible BNPL UnderwritingDevelop a real-time credit assessment system that handles flash-sale lending surges while preventing excessive borrowing and helping consumers manage multiple BNPL payments responsibly. Recurring-Mandate & Subscription-Trap FirewallBuild a solution that detects hidden subscription renewals, unexpected price hikes, and suspicious recurring payments while protecting essential transactions. Seasonal Financial Advisory for Rural Micro-EntrepreneursCreate an AI-driven financial advisory platfo…"
   },
   {
-   "id": "unstop:1866404",
-   "source": "Unstop",
-   "title": "Code Craft",
-   "link": "https://unstop.com/hackathons/code-craft-anurag-university-1866404",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b21656641eff_download__1_.jpeg",
-   "posted": "2026-12-15T16:06:25.000Z",
-   "start": "2026-12-14T18:30:00.000Z",
-   "end": "2026-12-17T02:30:00.000Z",
-   "deadline": "2026-12-17T02:30:00.000Z",
-   "organizer": "Anurag University",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon"
-   ],
-   "prize": "",
-   "team": "1–2 members",
-   "description": "Welcome to Code Craft - by Anurag University! Code Craft: a team-based hackathon built around an online coding challenge. About the Opportunity: Code Craft is an online hackathon by Anurag University, centered on a coding challenge. It’s designed for team participation, bringing participants together to take on the challenge through code. Use Code Craft to put your coding skills into action and experience the challenge as part of a team. Take the next step and join Code Craft online."
-  },
-  {
    "id": "unstop:1866367",
    "source": "Unstop",
    "title": "INVENTRA 2026 – National Innovation Hackathon",
@@ -5274,26 +5378,6 @@
    ],
    "fee": "",
    "description": "Money Alpha 360° is India’s premier finance, fintech, and investment expo bringing together industry leaders, startups, investors, and innovators under one platform. Visit Official Website: https://moneyalpha360.com/"
-  },
-  {
-   "id": "techsnap:https://techsnap.in/events/tatva-2026-heist-in-the-lost-blueprint-heist-figmacraft-81860248",
-   "source": "TechSnap",
-   "title": "TATVA 2026 - Heist In The Lost (Blueprint Heist – FigmaCraft)",
-   "link": "https://techsnap.in/events/tatva-2026-heist-in-the-lost-blueprint-heist-figmacraft-81860248",
-   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/li/097e4682-c5b1-4467-8759-c508654ba4e9.png",
-   "posted": "2026-12-15T02:49:54.580Z",
-   "start": "2026-12-17T02:00:00.000Z",
-   "end": null,
-   "organizer": "",
-   "city": "Mumbai",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "fee": "",
-   "description": "Blueprint Heist – FigmaCraft An individual UI/UX design competition using Figma. Participants receive a theme on the spot and create a digital interface. Judging focuses on user experience and interactivity. Blueprint Heist – FigmaCraft ₹50/person"
   },
   {
    "id": "techsnap:https://techsnap.in/events/startup-mixer-ahmedabad-676cd1b4",
@@ -10738,28 +10822,6 @@
    "description": "Organised by VBT | Avantika University – MIT India, Ujjain Innovation begins with a problem and comes alive through execution. RAGNATHON is a hybrid hackathon that brings together developers, designers, and problem-solvers to create innovative, technology-driven solutions to real-world challenges. Participants will work in teams, select from the released problem statements, and turn their ideas into working prototypes. With access to mentors, AI tools, APIs, open-source technologies, and hardware, teams will get an opportunity to showcase their creativity, technical skills, and problem-solving abilities. Participants will explore broad tracks like AI/ML, HealthTech, AgriTech, Smart Cities, and Open Innovation. The exact problem statement will be revealed live during the event. Event Details Date: 8 January 2027 Venue: Avantika University Time: 11:00 AM Onwards Duration: 8 Hours Format: Hybrid Team Size: 1-4 participants Registration Fee: ₹1,000 per team (Assured exclusive swags, participant kits, and AI credits from ChatGPT, Anthropic, and Gyani AI for all participants) Total Prize Pool: ₹1,35,000 Hackathon Format The hackathon will include an offline development round at Avantika…"
   },
   {
-   "id": "unstop:1851982",
-   "source": "Unstop",
-   "title": "Bug2Gold",
-   "link": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1921482c0ed_whatsapp_image_2026-12-03_at_3_32_36_pm.jpeg",
-   "posted": "2026-12-09T11:44:09.000Z",
-   "start": "2026-12-08T18:30:00.000Z",
-   "end": "2026-12-17T03:38:16.000Z",
-   "deadline": "2026-12-17T03:38:16.000Z",
-   "organizer": "Pragati university",
-   "city": "Peddapuram",
-   "state": "Andhra Pradesh",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–4 members",
-   "description": "Think you can turn coding errors into golden solutions? BUG2GOLD is an exciting three-round coding challenge designed to test your debugging skills, logical thinking, and programming creativity. ERRATIX: Identify and rectify the errors hidden in code snippets. CODE CLASH: Fill in the missing parts of code to complete the program. REVERSE CODING: Analyze the given output and recreate the code behind it."
-  },
-  {
    "id": "unstop:1852039",
    "source": "Unstop",
    "title": "Wire Wizard",
@@ -11279,6 +11341,28 @@
    "prize": "",
    "team": "1–4 members",
    "description": "Battle of Traders is an engaging and competitive paper-trading event where participants test their trading skills using virtual capital on the top 200 stocks of the Indian equity market. The competition is designed to assess analytical thinking, risk management, decision-making, and strategy formulation in a realistic, market-like environment. Eligibility: Open to students from any recognized college/institute. No prior trading experience required; basic stock market understanding is recommended. Team size: 1–4 members. Inter-college teams allowed — members may be from different colleges. Event Structure: Round 1 – Online (Paper Trading) Dates: Tentative 15 Feb 2027-19 Feb 2027(EOD) Participants will paper-trade for one week using the stocks of the Indian stock market. A commission fee of 0.03% will be applied to every successful order. Goal: Maximize virtual profits by making strategic and well-timed trades. Only top-performing traders with the highest profits move to Round 2. Round 2 – Offline (Strategy Presentation) Date: Tentative 26 Feb 2027 Shortlisted teams present their trading strategies, analysis, and trade logic used in Round 1. Participants must justify their decisions…"
+  },
+  {
+   "id": "unstop:1850229",
+   "source": "Unstop",
+   "title": "BUG2GOLD",
+   "link": "https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec-surampalem-1850229",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b182822dce79_images__1_.jpeg",
+   "posted": "2026-12-08T15:54:40.000Z",
+   "start": "2026-12-07T18:30:00.000Z",
+   "end": "2026-12-21T18:30:00.000Z",
+   "deadline": "2026-12-21T18:30:00.000Z",
+   "organizer": "Pragati Engineering College (PEC), Surampalem",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "prize": "",
+   "team": "1–4 members",
+   "description": "BUG 2 GOLD – STRIDES 2K27 | Debug Your Way to Glory! BUG 2 GOLD is a three-round technical competition organized by the Department of CSE (Artificial Intelligence), in association with PAT Hub and the Metaverse Club, at Pragati Engineering College. The event challenges students to showcase their programming, logical reasoning, debugging, and problem-solving skills. Eligibility & Team Formation: Open to undergraduate students from all specializations. Team participation only, with exactly 2 members. Inter-college teams are allowed. Inter-specialization teams are allowed. Event Rounds: Brain Teaser: Test your logical and analytical thinking. Bug Hunt: Identify and fix errors in given code snippets. Code to Gold: Take on the final coding and debugging challenge. Rules: Each team must have exactly two members. Complete all challenges within the allotted time. Malpractice and plagiarism are strictly prohibited. Organizers' and judges' decisions are final. Get ready to challenge your coding skills, collaborate with your teammate, eliminate bugs, and win glory! Think Smart. Debug Fast. Win Big!"
   },
   {
    "id": "unstop:1850070",
