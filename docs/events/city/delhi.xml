@@ -6,22 +6,78 @@
 <description>Upcoming events in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 19 Dec 2026 15:13:10 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:21:45 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
-<title>Paytm Build for India AI Hackathon – Gurugram</title>
-<link>https://techsnap.in/hackathons/paytm-build-for-india-ai-hackathon-gurugram-094bc745</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/paytm-build-for-india-ai-hackathon-gurugram-094bc745</guid>
-<pubDate>Sat, 19 Dec 2026 00:54:43 GMT</pubDate>
-<dc:creator><![CDATA[Paytm Community]]></dc:creator>
-<category>Hackathons</category>
+<title>Beyond the Model</title>
+<link>https://techsnap.in/events/beyond-the-model-8e3c7751</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/beyond-the-model-8e3c7751</guid>
+<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
+<dc:creator><![CDATA[GDG New Delhi]]></dc:creator>
+<category>Workshops</category>
 <category>Delhi</category>
 <category>Delhi</category>
 <category>TechSnap</category>
-<description><![CDATA[<img src="https://devsemble.com/api/uploads/hackathons/hackathonBanners/1796324482195-1584x627 - 19 Dec.png" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 · Delhi, Delhi · The Paytm Build for India Ai Hackathon – Gurugram Edition brings together product managers, product associates, developers, &amp; AI builders to propose innovative product ideas that strengthen Paytm&#39;s presence across banking, financial services, and insurance, including credit, payments, insurance,…]]></description>
-<content:encoded><![CDATA[<p><img src="https://devsemble.com/api/uploads/hackathons/hackathonBanners/1796324482195-1584x627 - 19 Dec.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Paytm Community</li></ul><p>The Paytm Build for India Ai Hackathon – Gurugram Edition brings together product managers, product associates, developers, &amp; AI builders to propose innovative product ideas that strengthen Paytm&#39;s presence across banking, financial services, and insurance, including credit, payments, insurance,…</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/paytm-build-for-india-ai-hackathon-gurugram-094bc745">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://devsemble.com/api/uploads/hackathons/hackathonBanners/1796324482195-1584x627 - 19 Dec.png" length="0" type="image/png"/><media:content url="https://devsemble.com/api/uploads/hackathons/hackathonBanners/1796324482195-1584x627 - 19 Dec.png" medium="image" type="image/png"/><media:thumbnail url="https://devsemble.com/api/uploads/hackathons/hackathonBanners/1796324482195-1584x627 - 19 Dec.png"/>
+<description><![CDATA[<img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGUvQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b122f78d88dc03c71c31b92ce9aaf53f99c1f9a7/com_1cd69d0ace2b45e7_20261215110027.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Delhi, Delhi · AI models are everywhere now. The real work is what you build around them. Beyond the Model brings together developers, engineers and builders for a full day of hands-on learning and technical talks about building real, production-ready AI products, from the model to the media, pipelines and experi…]]></description>
+<content:encoded><![CDATA[<p><img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGUvQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b122f78d88dc03c71c31b92ce9aaf53f99c1f9a7/com_1cd69d0ace2b45e7_20261215110027.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG New Delhi</li></ul><p>AI models are everywhere now. The real work is what you build around them. Beyond the Model brings together developers, engineers and builders for a full day of hands-on learning and technical talks about building real, production-ready AI products, from the model to the media, pipelines and experiences people actually use. 📅 Sunday, 20 December 2026 | 9:00 AM – 2:00 PM 📍 Paytm Office, Noida What to expect 💻 Hands-on session with ImageKit: build, optimise and deliver images and media live, using real-time transformations and AI-powered features. Bring your laptop.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/beyond-the-model-8e3c7751">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGUvQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b122f78d88dc03c71c31b92ce9aaf53f99c1f9a7/com_1cd69d0ace2b45e7_20261215110027.png" length="0" type="image/png"/><media:content url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGUvQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b122f78d88dc03c71c31b92ce9aaf53f99c1f9a7/com_1cd69d0ace2b45e7_20261215110027.png" medium="image" type="image/png"/><media:thumbnail url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGUvQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b122f78d88dc03c71c31b92ce9aaf53f99c1f9a7/com_1cd69d0ace2b45e7_20261215110027.png"/>
+</item>
+<item>
+<title>Tekken 8 Beginners to Champions: A Free Community Fighting-Game Meetup in Gurugram</title>
+<link>https://techsnap.in/events/tekken-8-beginners-to-champions-a-free-community-fighting-game-meetup-1e04dca1</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/tekken-8-beginners-to-champions-a-free-community-fighting-game-meetup-1e04dca1</guid>
+<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
+<dc:creator><![CDATA[Anooj Gupta (community gaming host)]]></dc:creator>
+<category>Meetups</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Delhi, Delhi · Free Tekken 8 community meetup for beginners and regulars: practice, combos and friendly matches, Gurugram, Sun 20 Dec 2026, 12–5:30 pm IST. Approval required.]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Anooj Gupta (community gaming host)</li></ul><p>Free Tekken 8 community meetup for beginners and regulars: practice, combos and friendly matches, Gurugram, Sun 20 Dec 2026, 12–5:30 pm IST. Approval required.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tekken-8-beginners-to-champions-a-free-community-fighting-game-meetup-1e04dca1">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png"/>
+</item>
+<item>
+<title>The 9-to-5 Fitness Reset: A Free Mobility and Movement Session for Desk Workers in Faridabad</title>
+<link>https://techsnap.in/events/the-9-to-5-fitness-reset-a-free-mobility-and-movement-session-for-desk-e6e7471a</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/the-9-to-5-fitness-reset-a-free-mobility-and-movement-session-for-desk-e6e7471a</guid>
+<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
+<dc:creator><![CDATA[Ayovira with CommunityMeetups]]></dc:creator>
+<category>Other Events</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/00/ffe9fda3-a4e0-49f9-b324-54de4a15a5a1.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Delhi, Delhi · Free wellness session for desk workers on mobility, stretches and building movement into office hours, Town Park, Faridabad, Sun 20 Dec 2026, 7–9 am IST.]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/00/ffe9fda3-a4e0-49f9-b324-54de4a15a5a1.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Ayovira with CommunityMeetups</li></ul><p>Free wellness session for desk workers on mobility, stretches and building movement into office hours, Town Park, Faridabad, Sun 20 Dec 2026, 7–9 am IST.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-9-to-5-fitness-reset-a-free-mobility-and-movement-session-for-desk-e6e7471a">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/00/ffe9fda3-a4e0-49f9-b324-54de4a15a5a1.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/00/ffe9fda3-a4e0-49f9-b324-54de4a15a5a1.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/00/ffe9fda3-a4e0-49f9-b324-54de4a15a5a1.png"/>
+</item>
+<item>
+<title>AI &amp; Tech Career Orientation: Build Your AI-First Roadmap for High-Paying Tech Careers, Internships &amp; Placements</title>
+<link>https://techsnap.in/events/ai-tech-career-orientation-build-your-ai-first-roadmap-for-high-paying-ab0a3410</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-tech-career-orientation-build-your-ai-first-roadmap-for-high-paying-ab0a3410</guid>
+<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
+<dc:creator><![CDATA[Vidyamandir Classes]]></dc:creator>
+<category>Other Events</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y2/c4c686ff-7a6d-47f3-8e17-318b04400d63.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Delhi, Delhi · AI &amp; Tech Career Orientation: Get the Right Direction for Your Tech Career The world of technology is changing rapidly, and with the rise of Artificial Intelligence, students are facing new questions about what skills to learn, what career path to choose, and how to prepare for future opportunities…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y2/c4c686ff-7a6d-47f3-8e17-318b04400d63.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Vidyamandir Classes</li></ul><p>AI &amp; Tech Career Orientation: Get the Right Direction for Your Tech Career The world of technology is changing rapidly, and with the rise of Artificial Intelligence, students are facing new questions about what skills to learn, what career path to choose, and how to prepare for future opportunities. To help VMC alumni get clarity, Vidyamandir Classes and Coding Blocks, part of the same family, are bringing a special in-person AI &amp; Tech Career Orientation at the Coding Blocks Noida Center.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-tech-career-orientation-build-your-ai-first-roadmap-for-high-paying-ab0a3410">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y2/c4c686ff-7a6d-47f3-8e17-318b04400d63.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y2/c4c686ff-7a6d-47f3-8e17-318b04400d63.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y2/c4c686ff-7a6d-47f3-8e17-318b04400d63.png"/>
+</item>
+<item>
+<title>Hack&amp;Chill 4.0</title>
+<link>https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966</link>
+<guid isPermaLink="false">unstop:1874966</guid>
+<pubDate>Sat, 19 Dec 2026 19:10:18 GMT</pubDate>
+<dc:creator><![CDATA[GDGC ADGIPS]]></dc:creator>
+<category>Competitions</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 – 25 Jan 2027 · Delhi, Delhi (online + in person) · Hack&amp;Chill 4.0 is a free, 12-hour student hackathon organised by GDG On Campus ADGIPS, Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi. Form a team, choose a track, and pitch an idea you can build in a day. Shortlisted teams will meet in Delhi NCR in the first or second week of…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026 – 25 Jan 2027</li><li><b>📍 Where:</b> Delhi, Delhi (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> GDGC ADGIPS</li><li><b>⏳ Register by:</b> 25 Jan 2027</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>Hack&amp;Chill 4.0 is a free, 12-hour student hackathon organised by GDG On Campus ADGIPS, Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi. Form a team, choose a track, and pitch an idea you can build in a day. Shortlisted teams will meet in Delhi NCR in the first or second week of February 2027 to build a working prototype and demo it live. Who can participate? Students currently enrolled in any college or university in India can apply. Each team must have 2–4 members. Each participant may join one team only. Registration is free. Tracks: Choose one track for your project: AI/ML, Web &amp; App Development, Cybersecurity, Blockchain &amp; Web3, or Open Innovation. Round 1 — Online PPT screening: Register your team on Unstop. After registration, the team leader must upload one PowerPoint presentation (.pptx) on behalf of the team through the Round 1 submission page. Registration and PPT submission both close on 25 January 2027 at 11:59 PM IST. Complete both steps by the deadline for your team to be considered for the finale. Your presentation should answer these questions: Who is on your team, and which track have you chosen? What problem are you solving? Describe who faces…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png"/>
 </item>
 <item>
 <title>Apache Flink Meetup Gurugram: Building Real-Time Data Pipelines at Thoughtworks, Sector 59</title>

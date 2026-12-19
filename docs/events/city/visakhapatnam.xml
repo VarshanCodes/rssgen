@@ -1,28 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Visakhapatnam</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Visakhapatnam</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/visakhapatnam.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 19 Dec 2026 15:13:10 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:21:45 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>AI Inside Out | A 5-Day Hands-on Pre-DevFest Workshop by GDG Vizag</title>
-<link>https://techsnap.in/events/ai-inside-out-a-5-day-hands-on-pre-devfest-workshop-by-gdg-vizag-2cf30491</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-inside-out-a-5-day-hands-on-pre-devfest-workshop-by-gdg-vizag-2cf30491</guid>
-<pubDate>Sun, 13 Dec 2026 13:55:47 GMT</pubDate>
-<dc:creator><![CDATA[GDG Vizag]]></dc:creator>
-<category>Hackathons</category>
-<category>Workshops</category>
-<category>Meetups</category>
-<category>Visakhapatnam</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_wgOWG4w" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 – 18 Dec 2026 · Visakhapatnam · You’ve been using AI. But do you really know how it works? And can you build something of your own with it? This December, GDG Vizag brings you an exclusive Pre-DevFest learning experience that takes you beyond everyday prompting and into the fascinating world of understanding and building with AI.…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_wgOWG4w" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026 – 18 Dec 2026</li><li><b>📍 Where:</b> Visakhapatnam</li><li><b>🏷️ Category:</b> Hackathons, Workshops, Meetups</li><li><b>🏢 Organizer:</b> GDG Vizag</li></ul><p>You’ve been using AI. But do you really know how it works? And can you build something of your own with it? This December, GDG Vizag brings you an exclusive Pre-DevFest learning experience that takes you beyond everyday prompting and into the fascinating world of understanding and building with AI. Introducing AI INSIDE OUT — a 5-day hands-on learning journey designed to help you explore AI from both sides. 🔍 INSIDE — Understand how AI works Discover what happens behind the scenes when you ask AI a question. Explore how AI models generate responses.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-inside-out-a-5-day-hands-on-pre-devfest-workshop-by-gdg-vizag-2cf30491">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_wgOWG4w" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_wgOWG4w" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_wgOWG4w"/>
-</item>
+
 </channel>
 </rss>

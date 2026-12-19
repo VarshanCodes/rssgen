@@ -6,9 +6,23 @@
 <description>Upcoming events in Telangana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/telangana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 19 Dec 2026 15:13:10 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:21:45 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Build Your First iPhone or Mac App with an AI Agent</title>
+<link>https://techsnap.in/events/build-your-first-iphone-or-mac-app-with-an-ai-agent-25c03645</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-your-first-iphone-or-mac-app-with-an-ai-agent-25c03645</guid>
+<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
+<dc:creator><![CDATA[Shahir]]></dc:creator>
+<category>Other Events</category>
+<category>Hyderabad</category>
+<category>Telangana</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/1n/9112150e-60a4-42e5-9298-194df6fdbcc4.jpg" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Hyderabad, Telangana · Have you wanted to make your own iPhone or Mac app but never written Swift? In two hours you build one and run it on your own Mac, with an AI agent writing most of the code alongside you. What will I build? A small working app of your own idea, running in the iPhone simulator or on your Mac. You de…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/1n/9112150e-60a4-42e5-9298-194df6fdbcc4.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Shahir</li></ul><p>Have you wanted to make your own iPhone or Mac app but never written Swift? In two hours you build one and run it on your own Mac, with an AI agent writing most of the code alongside you. What will I build? A small working app of your own idea, running in the iPhone simulator or on your Mac. You describe what you want, the agent writes the code in Xcode, and you test, fix and change it together. Do I need to know Swift or app development? No. If you can describe what you want in plain words, you can do this. Some programming experience helps but is not needed.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-your-first-iphone-or-mac-app-with-an-ai-agent-25c03645">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/1n/9112150e-60a4-42e5-9298-194df6fdbcc4.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/uploads/1n/9112150e-60a4-42e5-9298-194df6fdbcc4.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/uploads/1n/9112150e-60a4-42e5-9298-194df6fdbcc4.jpg"/>
+</item>
 <item>
 <title>Build Your Own AI Agent &amp; Automate Your Work | Master Demo for All IT Professionals</title>
 <link>https://unstop.com/workshops-webinars/build-your-own-ai-agent-automate-your-work-master-demo-for-all-it-professionals-quality-thought-1874327</link>
