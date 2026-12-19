@@ -6,9 +6,23 @@
 <description>Upcoming events in Ahmedabad</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/ahmedabad.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 18 Dec 2026 13:27:15 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:55:44 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Cloud Ops Meetup | CNCF Gandhinagar x Open Source Weekend</title>
+<link>https://techsnap.in/events/cloud-ops-meetup-cncf-gandhinagar-x-open-source-weekend-d9abeb90</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/cloud-ops-meetup-cncf-gandhinagar-x-open-source-weekend-d9abeb90</guid>
+<pubDate>Sat, 19 Dec 2026 00:54:43 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Meetups</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 · Ahmedabad, Gujarat · Cloud Native Gandhinagar in CNCF community. Open Community Groups, where Open Source communities thrive.]]></description>
+<content:encoded><![CDATA[<p><img src="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>Cloud Native Gandhinagar in CNCF community. Open Community Groups, where Open Source communities thrive.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cloud-ops-meetup-cncf-gandhinagar-x-open-source-weekend-d9abeb90">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" length="0" type="image/webp"/><media:content url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp" medium="image" type="image/webp"/><media:thumbnail url="https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp"/>
+</item>
 <item>
 <title>AI Cafe : Ahmedabad edition</title>
 <link>https://techsnap.in/events/ai-cafe-ahmedabad-edition-9374598b</link>

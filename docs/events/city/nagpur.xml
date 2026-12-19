@@ -6,9 +6,23 @@
 <description>Upcoming events in Nagpur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/nagpur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 18 Dec 2026 13:27:15 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:55:44 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Cloud Native &amp; Beyond</title>
+<link>https://techsnap.in/events/cloud-native-beyond-fc73ed6c</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/cloud-native-beyond-fc73ed6c</guid>
+<pubDate>Sat, 19 Dec 2026 00:54:43 GMT</pubDate>
+<dc:creator><![CDATA[AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur]]></dc:creator>
+<category>Meetups</category>
+<category>Nagpur</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 · Nagpur, Maharashtra · Join us for Cloud Native &amp; Beyond, an open-source community meetup bringing together developers, students, cloud enthusiasts, and technology builders to explore the world of cloud-native technologies and open-source innovation. Discover how open-source projects are powering modern infrastructure, s…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026</li><li><b>📍 Where:</b> Nagpur, Maharashtra</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur</li></ul><p>Join us for Cloud Native &amp; Beyond, an open-source community meetup bringing together developers, students, cloud enthusiasts, and technology builders to explore the world of cloud-native technologies and open-source innovation. Discover how open-source projects are powering modern infrastructure, search, analytics, observability, and cloud computing. ━━━━━━━━━━━━━━━━━━━━ 🚀 WHAT YOU&#39;LL EXPLORE 🔹 AWS Open Source \| Discover open\-source projects\, tools\, and innovations from the AWS ecosystem &amp; Builder Center\.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cloud-native-beyond-fc73ed6c">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg"/>
+</item>
 <item>
 <title>NixOS Nagpur Inaugural Meetup</title>
 <link>https://techsnap.in/events/nixos-nagpur-inaugural-meetup-c8746d31</link>
