@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Taco Bell</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Taco Bell</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/taco-bell.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 19 Dec 2026 00:55:44 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:40:12 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Glance Build with Gemini, Amritsar</title>
-<link>https://techsnap.in/events/glance-build-with-gemini-amritsar-dd6fc765</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/glance-build-with-gemini-amritsar-dd6fc765</guid>
-<pubDate>Fri, 18 Dec 2026 13:26:30 GMT</pubDate>
-<dc:creator><![CDATA[Kogniix]]></dc:creator>
-<category>Workshops</category>
-<category>Taco Bell</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTY1Q1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3062b6117a27903a71fc444820e530ab86ddd1c3/com_4f0a37a29591fdc4_20261212080201.png" alt="" style="max-width:100%;height:auto"><br>18 Dec 2026 · Taco Bell · About the Event Glance Build with Gemini is a hands-on AI development workshop designed to bring together developers, students, innovators, and technology enthusiasts to explore the possibilities of Google&#39;s Gemini AI ecosystem. The event aims to help participants understand how generative AI can t…]]></description>
-<content:encoded><![CDATA[<p><img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTY1Q1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3062b6117a27903a71fc444820e530ab86ddd1c3/com_4f0a37a29591fdc4_20261212080201.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Dec 2026</li><li><b>📍 Where:</b> Taco Bell</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Kogniix</li></ul><p>About the Event Glance Build with Gemini is a hands-on AI development workshop designed to bring together developers, students, innovators, and technology enthusiasts to explore the possibilities of Google&#39;s Gemini AI ecosystem. The event aims to help participants understand how generative AI can transform the way we build applications, solve real-world problems, and bring innovative ideas to life.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/glance-build-with-gemini-amritsar-dd6fc765">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTY1Q1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3062b6117a27903a71fc444820e530ab86ddd1c3/com_4f0a37a29591fdc4_20261212080201.png" length="0" type="image/png"/><media:content url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTY1Q1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3062b6117a27903a71fc444820e530ab86ddd1c3/com_4f0a37a29591fdc4_20261212080201.png" medium="image" type="image/png"/><media:thumbnail url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTY1Q1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3062b6117a27903a71fc444820e530ab86ddd1c3/com_4f0a37a29591fdc4_20261212080201.png"/>
-</item>
+
 </channel>
 </rss>
