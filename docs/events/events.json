@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-19T19:20:24.597Z",
+ "updated": "2026-12-20T00:03:33.905Z",
  "count": 859,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/events/ml-research-agent-gtm-for-builders-founders-716d8e05",
+   "source": "TechSnap",
+   "title": "{ML Research, Agent, GTM} for builders/founders",
+   "link": "https://techsnap.in/events/ml-research-agent-gtm-for-builders-founders-716d8e05",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/k6/2bd29e19-e61d-4d0c-b4df-d9c894ab66ba.png",
+   "posted": "2026-12-20T00:03:33.905Z",
+   "start": "2026-12-20T07:00:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "You should join this event if you're in AI/ML Building Agents/Harness/Specialized RL environment ML Research/Published papers in SSRN/Arxiv Come from industry experience for more than 10+ yrs and have no clue now where this is all going :) :) The goal is to bring Delhi/NCR's enthusiastic builders/experts/risk-takers/thought-provokers/thinkers under one roof.Team,Knoww.ai"
+  },
+  {
+   "id": "unstop:1874819",
+   "source": "Unstop",
+   "title": "HackTheThrone Hackathon",
+   "link": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b26d9b7662c6_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
+   "posted": "2026-12-19T19:24:31.000Z",
+   "start": "2026-12-18T18:30:52.000Z",
+   "end": "2027-01-22T10:44:07.000Z",
+   "deadline": "2027-01-20T07:30:48.000Z",
+   "organizer": "HackWithPune",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "prize": "",
+   "team": "1–6 members",
+   "description": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams: 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stack Development Rules: Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information, or multiple submissions may result in disqualification. Eligibility: Open to students, developers, designers, and technology enthusiasts across India. Participants may join individually or form a team according to the event’s permitted team size. Process: Register for the event, join the official communication group, and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage."
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/paytm-build-for-india-ai-hackathon-mumbai-1ba7c5fe",
    "source": "TechSnap",
@@ -504,12 +546,12 @@
    ],
    "prize": "",
    "team": "2–4 members",
-   "description": "Hack&Chill 4.0 is a free, 12-hour student hackathon organised by GDG On Campus ADGIPS, Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi. Form a team, choose a track, and pitch an idea you can build in a day. Shortlisted teams will meet in Delhi NCR in the first or second week of February 2027 to build a working prototype and demo it live. Who can participate? Students currently enrolled in any college or university in India can apply. Each team must have 2–4 members. Each participant may join one team only. Registration is free. Tracks: Choose one track for your project: AI/ML, Web & App Development, Cybersecurity, Blockchain & Web3, or Open Innovation. Round 1 — Online PPT screening: Register your team on Unstop. After registration, the team leader must upload one PowerPoint presentation (.pptx) on behalf of the team through the Round 1 submission page. Registration and PPT submission both close on 25 January 2027 at 11:59 PM IST. Complete both steps by the deadline for your team to be considered for the finale. Your presentation should answer these questions: Who is on your team, and which track have you chosen? What problem are you solving? Describe who faces…"
+   "description": "Hack&Chill 4.0 Hack&Chill 4.0 is a free, 12-hour student hackathon organised by GDG On Campus ADGIPS, Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi. Form a team, choose a track, and pitch an idea you can build in a day. Shortlisted teams will meet in Delhi NCR in the first half of February 2027 to build a working prototype and demo it live. Who can participate? Students currently enrolled in any college or university in India can apply. Each team must have 2–4 members. Each participant may join one team only. Registration is free. Tracks Choose one track for your project: AI/ML Web & App Development Cybersecurity Blockchain & Web3 Open Innovation Round 1 — Online PPT screening Register your team on Unstop. After registration, the team leader must upload one PowerPoint presentation (.pptx) on behalf of the team through the Round 1 submission page. Registration and PPT submission both close on 25 January 2027 at 11:59 PM IST. Complete both steps by the deadline for your team to be considered for the finale. Your presentation should answer these questions: Who is on your team, and which track have you chosen? What problem are you solving? Describe who faces it a…"
   },
   {
    "id": "unstop:1874479",
    "source": "Unstop",
-   "title": "Quizarc's 2026 Wrapped",
+   "title": "Quizarc's 2026 Wrapped Quiz",
    "link": "https://unstop.com/quiz/quizarcs-2026-wrapped-quizarc-1874479",
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b268a860a1ca_quizarc_2026_wrapped_poster.jpg",
    "posted": "2026-12-19T19:01:41.000Z",
@@ -1196,7 +1238,7 @@
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a14424944e9e_logo.png",
    "posted": "2026-12-19T05:31:53.000Z",
    "start": "2026-12-19T01:15:31.000Z",
-   "end": "2027-02-19T20:14:25.000Z",
+   "end": "2027-03-10T19:57:04.000Z",
    "deadline": "2027-02-19T20:14:25.000Z",
    "organizer": "InteractUp",
    "city": "",
@@ -2683,6 +2725,28 @@
    "description": "About the Competition Code-A-Nova proudly presents its First Competitive Aptitude Quiz Competition 2026. This competition aims to encourage logical thinking, analytical reasoning, mathematical aptitude, and problem-solving abilities among students and aspiring learners. Key Details Registration Fee: Free Registration Deadline: 21 December 2026 Mode: Online Participation: Individual Eligibility College Students Freshers Anyone interested in testing their aptitude skills Skills Assessed Logical Reasoning Quantitative Aptitude Analytical Thinking Problem Solving Mathematical Ability Rules & Guidelines Participants must provide accurate registration details. Each participant must register individually. Only one registration per participant is permitted. Participants must follow the competition instructions. Any unfair means or malpractice may result in disqualification. The examination date and further instructions will be communicated through official channels."
   },
   {
+   "id": "unstop:1870564",
+   "source": "Unstop",
+   "title": "Ecosphere",
+   "link": "https://unstop.com/competitions/ecosphere-iim-raipur-1870564",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23e51db1982_images.jpg",
+   "posted": "2026-12-17T16:36:01.000Z",
+   "start": "2026-12-19T18:30:00.000Z",
+   "end": "2027-01-06T12:30:00.000Z",
+   "deadline": "2026-12-27T18:29:00.000Z",
+   "organizer": "IIM Raipur",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹10,000",
+   "team": "1–3 members",
+   "description": "Round 1 – Preliminary Quiz (Elimination Round) Duration: 10 minutes Format: 20 multiple-choice questions The quiz will assess participants' knowledge of environmental sustainability, Business Strategy and Strategic Thinkingecological concepts and environmental management. Only the Team Leader can attempt the assessment on behalf of the team.. There will be no negative marking. Round 2 – The Business Challenge (Case Submission Round) Shortlisted teams will receive a real-world business case/problem statement once the round goes live. Teams must analyse the problem, develop practical and strategic recommendations, and submit their proposed solutions through Unstop. Submission Format: A 3-4 slide PDF (excluding Introduction and Thank you slide) presenting the team's analysis, proposed strategy, and recommendations. Teams must submit their solutions within the specified deadline to qualify for the final round. Round 3 – Final Presentation Round Shortlisted teams will present their proposed solutions before a panel of judges in online mode. Teams will be evaluated on the clarity of thought, strategic approach, feasibility of recommendations, and their ability to effectively communicate…"
+  },
+  {
    "id": "unstop:1868699",
    "source": "Unstop",
    "title": "The Next Mile Challenge",
@@ -3911,26 +3975,6 @@
    ],
    "fee": "",
    "description": "The Frontier is an online event organised by Frontend Arena. Find details and register through Techsnap."
-  },
-  {
-   "id": "techsnap:https://techsnap.in/hackathons/gsoc-and-open-source-sprint-0ee2bbd4",
-   "source": "TechSnap",
-   "title": "GSoC and Open Source Sprint",
-   "link": "https://techsnap.in/hackathons/gsoc-and-open-source-sprint-0ee2bbd4",
-   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_uvd6N2m",
-   "posted": "2026-12-16T21:25:14.047Z",
-   "start": "2026-12-16T18:49:29.000Z",
-   "end": "2026-12-18T19:49:29.000Z",
-   "organizer": "GDG on Campus Visvesvaraya Technological University - Belgaum, India",
-   "city": "",
-   "state": "",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "Join us for the \"GSoC and Open Source Sprint\" by GDGoC VTU Belagavi! It's a dynamic 3-day hybrid event where you can dive into Google Summer of Code (GSoC) and open source projects. Whether you're a beginner or experienced, everyone is welcome! Schedule: - Thu 17 Dec, 4-8 PM IST, Online: Kickoff with a keynote and project showcase. Learn to craft compelling proposals. - Fri 18 Dec, 10 AM-10 PM IST, Online: Contribution Day! Work on real projects and get your pull requests merged. - Sat 19 Dec, 10 AM-3 PM IST, Offline: Project demos, awards, and a special GSoC roadmap session."
   },
   {
    "id": "techsnap:https://techsnap.in/events/launchpreneur-4-0-three-days-startup-bootcamp-472263f9",
@@ -7573,26 +7617,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "The Trading Trap 2026 The Ultimate Stock Market & Finance Quiz Organised by Mr.Semester LLP Test Your Market IQ. Decode the Trading World. About the Competition Are you familiar with the world of stocks, trading, investments and financial markets? Do you understand how market movements work, what drives investor decisions, and how financial markets shape the economy? The Trading Trap 2026 is an engaging online quiz competition designed to test participants' knowledge of the stock market, trading fundamentals, investment concepts and financial literacy. This competition provides students with an opportunity to challenge their financial awareness, test their understanding of market concepts and compete with participants from different academic backgrounds. Whether you are a commerce student, management aspirant, finance enthusiast or simply curious about the stock market, this quiz is an opportunity to put your knowledge to the test. Topics Covered The quiz may include questions from the following areas: Stock Market Fundamentals Indian Stock Exchanges: NSE and BSE SEBI and the Regulatory Framework IPOs and Share Trading Bull and Bear Markets Mutual Funds and SIPs Fundamental and Te…"
-  },
-  {
-   "id": "techsnap:https://techsnap.in/events/women-in-data-2026-f6cdf543",
-   "source": "TechSnap",
-   "title": "Women in Data 2026",
-   "link": "https://techsnap.in/events/women-in-data-2026-f6cdf543",
-   "image": "https://techsnap.in/events/women-in-data-2026-f6cdf543/og",
-   "posted": "2026-12-14T05:55:38.302Z",
-   "start": "2026-12-15T00:00:00.000Z",
-   "end": "2026-12-18T23:59:59.000Z",
-   "organizer": "",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "other"
-   ],
-   "fee": "",
-   "description": "Women in Data 2026 is an online event. Find details and register through Techsnap."
   },
   {
    "id": "techsnap:https://techsnap.in/events/techfiesta-27-948fcd5a",
@@ -14076,26 +14100,6 @@
    ],
    "fee": "",
    "description": "Syntax Hacks 2026 is an online hackathon, listed on Hack Club's hackathon directory (hackathons for high-school and early college students)."
-  },
-  {
-   "id": "techsnap:https://techsnap.in/hackathons/hackfinity27-623867bd",
-   "source": "TechSnap",
-   "title": "Hackfinity27",
-   "link": "https://techsnap.in/hackathons/hackfinity27-623867bd",
-   "image": "https://assets.devfolio.co/hackathons/819bd7bcedf34639aa2f1ac9444265f8/assets/cover/180.jpeg",
-   "posted": "2026-12-07T00:42:02.649Z",
-   "start": "2026-12-15T19:15:00.000Z",
-   "end": "2026-12-18T19:30:00.000Z",
-   "organizer": "",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "To be done"
   },
   {
    "id": "techsnap:https://techsnap.in/hackathons/hackrush-2026-c4fe0488",
