@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Kollam</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Kollam</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/kollam.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 20 Dec 2026 19:37:56 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Winter School 2026</title>
+<link>https://techsnap.in/events/winter-school-2026-03dbafbc</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/winter-school-2026-03dbafbc</guid>
+<pubDate>Sun, 20 Dec 2026 19:36:49 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus TKM College of Engineering - Kollam, India]]></dc:creator>
+<category>Other Events</category>
+<category>Kollam</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_gH19GH2" alt="" style="max-width:100%;height:auto"><br>21 Dec 2026 – 23 Dec 2026 · Kollam · ❄️ Winter School 2026 Make your winter break productive with Winter School 2026, a three-day learning experience organized by Google Developer Group on Campus TKMCE! Step beyond scrolling and start building. Explore the world of technology, develop practical skills, and work on a mini project while…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_gH19GH2" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 21 Dec 2026 – 23 Dec 2026</li><li><b>📍 Where:</b> Kollam</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus TKM College of Engineering - Kollam, India</li></ul><p>❄️ Winter School 2026 Make your winter break productive with Winter School 2026, a three-day learning experience organized by Google Developer Group on Campus TKMCE! Step beyond scrolling and start building. Explore the world of technology, develop practical skills, and work on a mini project while learning alongside fellow tech enthusiasts. Choose Your Learning Track Participants can choose from three exciting tracks: Web Development App Development Machine Learning What&#39;s in Store? Free registration ₹1K Prize Pool Certificates for all participants who successfully complete a mini project</p><p>Source: TechSnap · <a href="https://techsnap.in/events/winter-school-2026-03dbafbc">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_gH19GH2" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_gH19GH2" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_gH19GH2"/>
+</item>
+</channel>
+</rss>

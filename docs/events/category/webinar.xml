@@ -6,9 +6,22 @@
 <description>Upcoming webinars in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/webinar.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 12:54:36 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:37:56 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>From Scanner Noise to Proven Attack Paths: AgentZ for CETM</title>
+<link>https://techsnap.in/events/from-scanner-noise-to-proven-attack-paths-agentz-for-cetm-c4f22ab7</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/from-scanner-noise-to-proven-attack-paths-agentz-for-cetm-c4f22ab7</guid>
+<pubDate>Sun, 20 Dec 2026 19:36:49 GMT</pubDate>
+<dc:creator><![CDATA[Kubernetes and Cloud Native Security India]]></dc:creator>
+<category>Webinars</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/6/7/c/5/600_537626565.jpeg" alt="" style="max-width:100%;height:auto"><br>21 Dec 2026 · Online · Attackers discover new subdomains in hours. Periodic scans can miss them for months. Join AccuKnox for a 30-minute live session on how AgentZ turns scanner output into validated, prioritized attack paths you can fix and enforce. What we will cover 1\. Why six\-monthly scans leave security gaps\. 2\…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/6/7/c/5/600_537626565.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 21 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Webinars</li><li><b>🏢 Organizer:</b> Kubernetes and Cloud Native Security India</li></ul><p>Attackers discover new subdomains in hours. Periodic scans can miss them for months. Join AccuKnox for a 30-minute live session on how AgentZ turns scanner output into validated, prioritized attack paths you can fix and enforce. What we will cover 1\. Why six\-monthly scans leave security gaps\. 2\. Discover internal and external attack surfaces across domains\, IPs\, ports\, services\, technologies\, certificates\, and leaked credentials\. 3\. Prioritize real risks beyond CVSS\, map attack paths to critical assets\, and validate them using MITRE Caldera\. 4\.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/from-scanner-noise-to-proven-attack-paths-agentz-for-cetm-c4f22ab7">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/6/7/c/5/600_537626565.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/6/7/c/5/600_537626565.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/6/7/c/5/600_537626565.jpeg"/>
+</item>
 <item>
 <title>Data Analyst with AI – FREE Live Webinar | Quality Thought</title>
 <link>https://unstop.com/workshops-webinars/data-analyst-with-ai-free-live-webinar-quality-thought-quality-thought-info-systems-1875541</link>
