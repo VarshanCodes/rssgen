@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 05:43:05 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:54:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>079 Builder,AI &amp; Tech Meetup</title>
+<link>https://techsnap.in/events/079-builder-ai-tech-meetup-c22084a6</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/079-builder-ai-tech-meetup-c22084a6</guid>
+<pubDate>Sun, 20 Dec 2026 12:54:09 GMT</pubDate>
+<dc:creator><![CDATA[Neil Dave]]></dc:creator>
+<category>Meetups</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Ahmedabad, Gujarat · What Is This? Inspired by San Francisco demo nights, this is an open 2-hour AI &amp; Tech Meetup in Ahmedabad for everyone actually building, experimenting, or learning not a panel, not a recruiting booth, and not a sales deck. Following the momentum from our founders &amp; creators roundtable and setting…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Neil Dave</li></ul><p>What Is This? Inspired by San Francisco demo nights, this is an open 2-hour AI &amp; Tech Meetup in Ahmedabad for everyone actually building, experimenting, or learning not a panel, not a recruiting booth, and not a sales deck. Following the momentum from our founders &amp; creators roundtable and setting the runway toward #Edition2, Sunday’s 4–6 PM slot is about putting real work on screen: live agents, MCP servers, local tools, architecture trade-offs, and what broke in production.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/079-builder-ai-tech-meetup-c22084a6">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png"/>
+</item>
 <item>
 <title>BrandStorm - Prelims(Ahemdabad)</title>
 <link>https://unstop.com/competitions/brandstorm-prelimsahemdabad-iit-roorkee-1874599</link>

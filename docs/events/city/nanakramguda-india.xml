@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Nanakramguda, India</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Nanakramguda, India</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/nanakramguda-india.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 05:43:05 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:54:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>RejectCon</title>
-<link>https://techsnap.in/events/rejectcon-eab42bc8</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/rejectcon-eab42bc8</guid>
-<pubDate>Sat, 19 Dec 2026 00:54:43 GMT</pubDate>
-<dc:creator><![CDATA[prithvi chigurupati]]></dc:creator>
-<category>Hackathons</category>
-<category>Nanakramguda, India</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/8w/d46717e4-2958-4794-b019-14052109c9af.jpg" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 · Nanakramguda, India · REJECTCON Rejected by Google. Not by the world. www.rejectcon.xyz A bunch of builders got a “No” from Google Startup Buildathon 2026. So we&#39;re bringing them into a room anyway. RejectCon is a gathering of founders, builders, makers, investors, and curious people who believe an idea shouldn&#39;t die be…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/8w/d46717e4-2958-4794-b019-14052109c9af.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026</li><li><b>📍 Where:</b> Nanakramguda, India</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> prithvi chigurupati</li></ul><p>REJECTCON Rejected by Google. Not by the world. www.rejectcon.xyz A bunch of builders got a “No” from Google Startup Buildathon 2026. So we&#39;re bringing them into a room anyway. RejectCon is a gathering of founders, builders, makers, investors, and curious people who believe an idea shouldn&#39;t die because someone didn&#39;t select it. Come pitch what you&#39;re building. Come watch ideas you might never have heard of. Meet the people building things in Hyderabad. Give feedback, vote on pitches, connect with founders, and maybe find your next co-founder, collaborator, customer, or investor.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/rejectcon-eab42bc8">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/8w/d46717e4-2958-4794-b019-14052109c9af.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/uploads/8w/d46717e4-2958-4794-b019-14052109c9af.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/uploads/8w/d46717e4-2958-4794-b019-14052109c9af.jpg"/>
-</item>
+
 </channel>
 </rss>

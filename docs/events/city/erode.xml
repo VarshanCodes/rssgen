@@ -6,7 +6,7 @@
 <description>Upcoming events in Erode</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/erode.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 05:43:05 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:54:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -120,21 +120,6 @@
 <description><![CDATA[<img src="https://www.knowafest.com/storage/309/Event-Brochure.jpeg" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 – 29 Dec 2026 · Erode, Tamil Nadu · The National Hackathon on Innovation to Enterprise (NHI2E) 2026 aims to encourage students and young innovators to transform creative ideas into practical products and startups. The two-day event provides a platform for idea presentation, prototype development and validation, market survey, product…]]></description>
 <content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/309/Event-Brochure.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026 – 29 Dec 2026</li><li><b>📍 Where:</b> Erode, Tamil Nadu</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Erode Sengunthar Engineering College</li></ul><p>The National Hackathon on Innovation to Enterprise (NHI2E) 2026 aims to encourage students and young innovators to transform creative ideas into practical products and startups. The two-day event provides a platform for idea presentation, prototype development and validation, market survey, product demonstration and startup pitching. It also promotes innovation, entrepreneurship, IPR awareness and technology commercialisation through hands-on activities and expert interaction.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/national-hackathon-on-innovation-to-enterprisenhi2e-2026">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://www.knowafest.com/storage/309/Event-Brochure.jpeg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/309/Event-Brochure.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/309/Event-Brochure.jpeg"/>
-</item>
-<item>
-<title>6-Day Faculty Development Programme on Emerging Technologies in Generative Ai, Cloud-Native Computing and Edge Intelligence 2026</title>
-<link>https://www.knowafest.com/event/6-day-faculty-development-programme-on-emerging-technologies-in-generative-ai-cloud-native-computing-and-edge-intelligence</link>
-<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/6-day-faculty-development-programme-on-emerging-technologies-in-generative-ai-cloud-native-computing-and-edge-intelligence</guid>
-<pubDate>Mon, 23 Nov 2026 13:35:46 GMT</pubDate>
-<dc:creator><![CDATA[Kongu Engineering College]]></dc:creator>
-<category>Workshops</category>
-<category>Training &amp; FDPs</category>
-<category>Erode</category>
-<category>Tamil Nadu</category>
-<category>KnowAFest</category>
-<description><![CDATA[<img src="https://www.knowafest.com/images/knowafest-event-default.png" alt="" style="max-width:100%;height:auto"><br>14 Dec 2026 – 19 Dec 2026 · Erode, Tamil Nadu · Fully Hands-On Practical Labs: Master Generative AI, autonomous AI agents, containerised microservices, cloud-native CI/CD, Edge AI, and explainable AI. Every session ends with a working project (e.g., PDF Q&amp;A assistant, TinyML model) using free, no-credit-card cloud tools ideal for classroom repet…]]></description>
-<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/images/knowafest-event-default.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 14 Dec 2026 – 19 Dec 2026</li><li><b>📍 Where:</b> Erode, Tamil Nadu</li><li><b>🏷️ Category:</b> Workshops, Training &amp; FDPs</li><li><b>🏢 Organizer:</b> Kongu Engineering College</li></ul><p>Fully Hands-On Practical Labs: Master Generative AI, autonomous AI agents, containerised microservices, cloud-native CI/CD, Edge AI, and explainable AI. Every session ends with a working project (e.g., PDF Q&amp;A assistant, TinyML model) using free, no-credit-card cloud tools ideal for classroom repetition.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/6-day-faculty-development-programme-on-emerging-technologies-in-generative-ai-cloud-native-computing-and-edge-intelligence">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://www.knowafest.com/images/knowafest-event-default.png" length="0" type="image/png"/><media:content url="https://www.knowafest.com/images/knowafest-event-default.png" medium="image" type="image/png"/><media:thumbnail url="https://www.knowafest.com/images/knowafest-event-default.png"/>
 </item>
 </channel>
 </rss>
