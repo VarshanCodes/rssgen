@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Nomadgao Vila Nova</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Nomadgao Vila Nova</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/nomadgao-vila-nova.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 20 Dec 2026 05:43:05 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Session 3: AI for Storytelling &amp; Marketing</title>
+<link>https://techsnap.in/events/session-3-ai-for-storytelling-marketing-e7b4ea75</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/session-3-ai-for-storytelling-marketing-e7b4ea75</guid>
+<pubDate>Sun, 20 Dec 2026 05:42:21 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Other Events</category>
+<category>Nomadgao Vila Nova</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pp/4d71162d-b012-4cab-b221-479058e98093.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Nomadgao Vila Nova · Two talks, one evening. Real work, not tool demos. Hosted by the North Goa Tech &amp; AI Community. 🎬 Behind the Scene: what really goes into making a film with AI with Bhavya What happens when you stop simply generating videos and start thinking like a filmmaker? Bhavya opens the doors to a professio…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pp/4d71162d-b012-4cab-b221-479058e98093.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Nomadgao Vila Nova</li><li><b>🏷️ Category:</b> Other Events</li></ul><p>Two talks, one evening. Real work, not tool demos. Hosted by the North Goa Tech &amp; AI Community. 🎬 Behind the Scene: what really goes into making a film with AI with Bhavya What happens when you stop simply generating videos and start thinking like a filmmaker? Bhavya opens the doors to a professional AI filmmaking workflow, with the first public sneak peek at one of his upcoming AI short films: from the first spark of an idea to the final frame. The creative choices, the unexpected results, the fixes, and the moments it finally comes together. 40 mins · one scene · no experience needed.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/session-3-ai-for-storytelling-marketing-e7b4ea75">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pp/4d71162d-b012-4cab-b221-479058e98093.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pp/4d71162d-b012-4cab-b221-479058e98093.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pp/4d71162d-b012-4cab-b221-479058e98093.png"/>
+</item>
+</channel>
+</rss>

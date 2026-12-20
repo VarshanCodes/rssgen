@@ -6,7 +6,7 @@
 <description>Upcoming events in Nagpur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/nagpur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 00:03:54 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:43:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -37,20 +37,6 @@
 <description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 · Nagpur, Maharashtra · Join us for Cloud Native &amp; Beyond, an open-source community meetup bringing together developers, students, cloud enthusiasts, and technology builders to explore the world of cloud-native technologies and open-source innovation. Discover how open-source projects are powering modern infrastructure, s…]]></description>
 <content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026</li><li><b>📍 Where:</b> Nagpur, Maharashtra</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur</li></ul><p>Join us for Cloud Native &amp; Beyond, an open-source community meetup bringing together developers, students, cloud enthusiasts, and technology builders to explore the world of cloud-native technologies and open-source innovation. Discover how open-source projects are powering modern infrastructure, search, analytics, observability, and cloud computing. ━━━━━━━━━━━━━━━━━━━━ 🚀 WHAT YOU&#39;LL EXPLORE 🔹 AWS Open Source \| Discover open\-source projects\, tools\, and innovations from the AWS ecosystem &amp; Builder Center\.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cloud-native-beyond-fc73ed6c">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/4/f/d/3/600_537500435.jpeg"/>
-</item>
-<item>
-<title>HackKumbh 2026 : Tech For Humanity</title>
-<link>https://techsnap.in/hackathons/hackkumbh-2026-tech-for-humanity-95a0a787</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/hackkumbh-2026-tech-for-humanity-95a0a787</guid>
-<pubDate>Sat, 12 Dec 2026 06:11:19 GMT</pubDate>
-<dc:creator><![CDATA[Yeshwantrao Chavan College of Engineering (YCCE), Nagpur]]></dc:creator>
-<category>Hackathons</category>
-<category>Nagpur</category>
-<category>Maharashtra</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6aef5b47d1eee_hackkumbh-2026-tech-for-humanity.png" alt="" style="max-width:100%;height:auto"><br>18 Dec 2026 – 19 Dec 2026 · Nagpur, Maharashtra · HackKumbh 2026 : Tech For Humanity is a hackathon organised by Yeshwantrao Chavan College of Engineering (YCCE), Nagpur, listed on Unstop. Applications close on 20 Nov 2026.]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6aef5b47d1eee_hackkumbh-2026-tech-for-humanity.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Dec 2026 – 19 Dec 2026</li><li><b>📍 Where:</b> Nagpur, Maharashtra</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Yeshwantrao Chavan College of Engineering (YCCE), Nagpur</li></ul><p>HackKumbh 2026 : Tech For Humanity is a hackathon organised by Yeshwantrao Chavan College of Engineering (YCCE), Nagpur, listed on Unstop. Applications close on 20 Nov 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/hackkumbh-2026-tech-for-humanity-95a0a787">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6aef5b47d1eee_hackkumbh-2026-tech-for-humanity.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6aef5b47d1eee_hackkumbh-2026-tech-for-humanity.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6aef5b47d1eee_hackkumbh-2026-tech-for-humanity.png"/>
 </item>
 <item>
 <title>Craft N Code (Maharashtra)</title>
