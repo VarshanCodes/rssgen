@@ -1,7 +1,207 @@
 {
- "updated": "2026-12-20T19:36:49.687Z",
- "count": 832,
+ "updated": "2026-12-21T00:45:26.713Z",
+ "count": 836,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/innovathon-2026-24-hour-national-level-hackathon-a473eab8",
+   "source": "TechSnap",
+   "title": "INNOVATHON 2026 – 24-Hour National Level Hackathon",
+   "link": "https://techsnap.in/hackathons/innovathon-2026-24-hour-national-level-hackathon-a473eab8",
+   "image": "https://internshala-competitions.s3.ap-south-1.amazonaws.com/competitions/wp-content/uploads/2026/12/04134215/Gemini_Generated_Image_ho869eho869eho86-1.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-20T18:30:00.000Z",
+   "end": "2026-12-22T18:29:59.000Z",
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "INNOVATHON 2026 – 24-Hour National Level Hackathon is a hybrid event in Coimbatore. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agent-d856915c",
+   "source": "TechSnap",
+   "title": "Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents",
+   "link": "https://techsnap.in/events/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agent-d856915c",
+   "image": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797319892.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T03:30:00.000Z",
+   "end": null,
+   "organizer": "Quality Thought Info Systems",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents is a workshop or webinar in Hyderabad by Quality Thought Info Systems. Topics: Agents, AI/ML, Python, Data, Webinar. Registration on Unstop closes on 21 December 2026."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/free-live-webinar-on-generative-ai-gen-ai-quality-thought-b0a1046b",
+   "source": "TechSnap",
+   "title": "Free Live Webinar on Generative AI (Gen AI) | Quality Thought",
+   "link": "https://techsnap.in/events/free-live-webinar-on-generative-ai-gen-ai-quality-thought-b0a1046b",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1b974b18a2b_free-live-webinar-on-generative-ai-gen-ai-quality-thought-21-december-2026.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T03:30:00.000Z",
+   "end": null,
+   "organizer": "Quality Thought Info Systems",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "webinar"
+   ],
+   "fee": "",
+   "description": "Free Live Webinar on Generative AI (Gen AI) | Quality Thought is a workshop or webinar online by Quality Thought Info Systems. Topics: GenAI, AI/ML, LLM, Webinar. Registration on Unstop closes on 20 December 2026."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-d-cb01ee72",
+   "source": "TechSnap",
+   "title": "Build AI Agents to Automate GCP Data Engineering Workflows | GCP Cloud Data Engineer Master Course Demo",
+   "link": "https://techsnap.in/events/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-d-cb01ee72",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b20d25508fc2_build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T03:30:00.000Z",
+   "end": null,
+   "organizer": "Quality Thought Info Systems",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Build AI Agents to Automate GCP Data Engineering Workflows | GCP Cloud Data Engineer Master Course Demo is a workshop or webinar in Hyderabad by Quality Thought Info Systems. Topics: Agents, GCP, AI/ML, Data, Webinar. Registration on Unstop closes on 21 December 2026."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/ai-at-work-from-hype-to-everyday-use-20559d65",
+   "source": "TechSnap",
+   "title": "AI at Work: From Hype to Everyday Use",
+   "link": "https://techsnap.in/events/ai-at-work-from-hype-to-everyday-use-20559d65",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_1080,q_100,w_1080/v1/gcs/platform-data-atlassian/events/blob_r5LSeTK",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T14:30:26.000Z",
+   "end": null,
+   "organizer": "Atlassian Community Events",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Most of us have tried AI. But how much has it actually changed the way we work?Join Dr. Valeri Colón for a practical con..."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/christmas-etiquette-bootcamp-7742d2fe",
+   "source": "TechSnap",
+   "title": "Christmas Etiquette Bootcamp",
+   "link": "https://techsnap.in/events/christmas-etiquette-bootcamp-7742d2fe",
+   "image": "https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T05:00:00.000Z",
+   "end": "2026-12-28T11:00:00.000Z",
+   "organizer": "Personify Global Academy",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Christmas Etiquette Bootcamp is an in-person event organised by Personify Global Academy in Mumbai. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/so-you-want-to-be-a-founder-entrepreneurship-101-f65bd488",
+   "source": "TechSnap",
+   "title": "So, You Want to Be a Founder? | Entrepreneurship 101",
+   "link": "https://techsnap.in/events/so-you-want-to-be-a-founder-entrepreneurship-101-f65bd488",
+   "image": "https://images.lumacdn.com/uploads/f4/291b36d0-3709-4c4a-89ca-9f5b20e8267e.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T05:30:00.000Z",
+   "end": null,
+   "organizer": "QUAD AI",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Everyone has a startup idea. Far fewer know what to do with it on Monday morning. This Monday, spend two hours with someone who has been there. Sandip Goswami left a seven-year run at The Times of India to start his own company in 2014, and he has been building businesses ever since. QuadX, in association with The StartUp, brings you Entrepreneurship 101: a practical masterclass on what it takes to start up. WHO SHOULD COME Students curious about starting up Working professionals sitting on an idea Early founders still figuring out the first few steps No business background or startup needed."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/all-agents-festive-christmas-party-for-ai-people-11a41ee1",
+   "source": "TechSnap",
+   "title": "All Agents Festive: Christmas party for AI People",
+   "link": "https://techsnap.in/events/all-agents-festive-christmas-party-for-ai-people-11a41ee1",
+   "image": "https://images.lumacdn.com/uploads/eb/8c106807-e1dc-4122-be43-26857c6af787.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T11:30:00.000Z",
+   "end": null,
+   "organizer": "Nivedit Jain",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "The alerts are fixed and the year is shipped. Come celebrate with the failproof ai team in Bengaluru. All Systems: Festive is our Christmas party for people who build with AI agents: cake, and engineering conversations. No talks, no slides. What to expect Cake. We cut it at 6:00 pm. Engineering conversations. Small tables, real problems: what your agents broke this year, how you caught it, and what you'd build next. Bring a war story. The strangest thing an agent did to you in 2026. The best ones get retold."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/founders-over-coffee-73869b50",
+   "source": "TechSnap",
+   "title": "Founders Over Coffee",
+   "link": "https://techsnap.in/events/founders-over-coffee-73869b50",
+   "image": "https://images.lumacdn.com/uploads/ah/a8200644-92c5-4765-9ce6-f83c4e7d9ebd.png",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T09:00:00.000Z",
+   "end": null,
+   "organizer": "Vishakha Gupta",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "Founders over Coffee A relaxed afternoon for founders, over good coffee. No pitch decks and no formal presentations, just open conversations, fresh ideas and genuine connections with people building alongside you. 📅 Monday, 21 December 2026 🕑 2:30 – 4:30 PM 📍 Only Coffee, Safdarjung, Delhi What to expect: Meet: fellow founders from across the community Connect: real conversations and potential partnerships Share: your story and your learnings Grow: new ideas and opportunities Come with your story. Leave with your people. Presented by Arthashakti × Hortizi"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/devops-plus-multi-cloud-ai-agents-demo-session-68307e63",
+   "source": "TechSnap",
+   "title": "DevOps + Multi-Cloud AI Agents Demo Session",
+   "link": "https://techsnap.in/events/devops-plus-multi-cloud-ai-agents-demo-session-68307e63",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b2100142b0a1_devops-multi-cloud-ai-agents-demo-session.jpeg",
+   "posted": "2026-12-21T00:45:26.713Z",
+   "start": "2026-12-21T03:30:00.000Z",
+   "end": null,
+   "organizer": "Quality Thought",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "DevOps + Multi-Cloud AI Agents Demo Session is a workshop or webinar in Hyderabad by Quality Thought. Topics: DevOps, Agents, AI/ML, Kubernetes. Registration on Unstop closes on 20 December 2026."
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/innov-ai-thon-93f39522",
    "source": "TechSnap",
@@ -388,32 +588,32 @@
    "source": "Unstop",
    "title": "Business Quiz Competition",
    "link": "https://unstop.com/quiz/business-quiz-competition-ibs-hyderabad-1876776",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b28236810ad5_",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b283769495bf_",
    "posted": "2026-12-20T18:49:40.000Z",
    "start": "2026-12-19T18:30:00.000Z",
    "end": "2026-12-23T15:00:00.000Z",
    "deadline": "2026-12-23T13:59:00.000Z",
    "organizer": "ICFAI Business School (IBS), Hyderabad",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "country": "India",
+   "mode": "hybrid",
    "categories": [
     "competition"
    ],
    "prize": "",
-   "team": "1–2 members",
-   "description": "Business Quiz Competition is a fast-paced, single-round quiz organized to test commercial awareness and analytical recall. Bridging classroom concepts with real-world corporate intelligence, the event challenges participants to answer timed questions across strategy, brands, finance, and current business affairs. All registered participants compete in a single comprehensive round, and the top three scorers based on accuracy and speed are declared the 1st, 2nd, and 3rd position winners. General Rules: Teams must consist of 2–3 members. Every team must register under a unique team name and will receive a team identification number. Participants must adhere to the time limits specified for each question. All decisions made by the judges and event coordinators will be considered final. The participants must maintain discipline, fairness and sportsmanship throughout the competition. Any form of plagiarism, unfair assistance or deliberate disruption will lead to disqualification."
+   "team": "2–2 members",
+   "description": "Business Quiz Competition is a fast-paced, single-round quiz organized to test commercial awareness and analytical recall. Bridging classroom concepts with real-world corporate intelligence, the event challenges participants to answer timed questions across strategy, brands, finance, and current business affairs. All registered participants compete in a single comprehensive round, and the top three scorers based on accuracy and speed are declared the 1st, 2nd, and 3rd position winners. General Rules: Every team must register under a unique team name and will receive a team identification number. Participants must adhere to the time limits specified for each question. All decisions made by the judges and event coordinators will be considered final. The participants must maintain discipline, fairness and sportsmanship throughout the competition. Any form of plagiarism, unfair assistance or deliberate disruption will lead to disqualification."
   },
   {
    "id": "unstop:1876652",
    "source": "Unstop",
    "title": "Nexus BizVerse",
    "link": "https://unstop.com/quiz/nexus-bizverse-vit-vellore-1876652",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2813b54a257_VIT_vellore_logo.png",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2846488fdf1_VIT_vellore_logo.png",
    "posted": "2026-12-20T17:42:44.000Z",
    "start": "2026-12-17T18:30:00.000Z",
-   "end": "2026-12-22T03:30:00.000Z",
+   "end": "2026-12-22T12:30:00.000Z",
    "deadline": "2026-12-22T03:30:00.000Z",
    "organizer": "Vellore Institute of Technology (VIT), Vellore",
    "city": "",
@@ -425,7 +625,7 @@
    ],
    "prize": "",
    "team": "1–1 members",
-   "description": "Guidelines: The quiz is open to all students across colleges and specialisations. Individual participation only; team entries are not allowed. The quiz consists of 10 multiple-choice questions. Participants must complete the quiz via Unstop between 9:00 AM and 6:00 PM. Only one submission per participant is permitted. Any form of unfair means will lead to disqualification."
+   "description": "Nexus: BizVerse is a business and entrepreneurship event exploring the dynamic world of business strategy, finance, marketing and startups. It covers key business concepts, financial fundamentals, market trends and entrepreneurial practices, testing participants' ability to think strategically and make informed decisions. The event aims to develop business awareness, financial literacy and an entrepreneurial mindset. Guidelines: The quiz is open to all students across colleges and specialisations. Individual participation only; team entries are not allowed. The quiz consists of 10 multiple-choice questions. Participants must complete the quiz through Google Forms between 9:00 AM and 6:00 PM. Only one submission per participant is permitted. Any form of unfair means will lead to disqualification."
   },
   {
    "id": "unstop:1876399",
@@ -866,7 +1066,7 @@
    "source": "Unstop",
    "title": "HackWithUs India 2026 – National Hackathon",
    "link": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2777f0b5fa8_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b283e3762c78_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
    "posted": "2026-12-20T06:41:36.000Z",
    "start": "2026-12-18T18:31:47.000Z",
    "end": "2027-02-01T04:32:13.000Z",
@@ -881,7 +1081,7 @@
    ],
    "prize": "",
    "team": "1–4 members",
-   "description": "Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI"
+   "description": "Join group to get more info: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI"
   },
   {
    "id": "techsnap:https://techsnap.in/events/session-3-ai-for-storytelling-marketing-e7b4ea75",
@@ -1325,27 +1525,6 @@
    ],
    "fee": "",
    "description": "ForgeHacks December 2026 is an online hackathon, running from 20 December 2026 to 27 December 2026. The listed prize pool is $11,808. Topics: AI/ML, Agents, LLM, NLP. Check the organiser's page for rules and eligibility."
-  },
-  {
-   "id": "techsnap:https://techsnap.in/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-523f36c1",
-   "source": "TechSnap",
-   "title": "BlackPanda Labs CTF 2026 | Free International Cybersecurity Competition",
-   "link": "https://techsnap.in/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-523f36c1",
-   "image": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795492918.png",
-   "posted": "2026-12-19T19:20:24.597Z",
-   "start": "2026-12-20T00:00:00.000Z",
-   "end": "2026-12-20T00:00:00.000Z",
-   "organizer": "blackpandalabs",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon",
-    "coding-contest"
-   ],
-   "fee": "",
-   "description": "BlackPanda Labs CTF 2026 | Free International Cybersecurity Competition — competition hosted on Unstop."
   },
   {
    "id": "techsnap:https://techsnap.in/events/stripe-community-navi-mumbai-launch-building-software-in-the-age-of-ai-a4ace6ff",
@@ -6947,28 +7126,6 @@
    "description": "Markettatva: An Experience is an interactive marketing event inspired by the world of Avatar. It brings together the Five Elements—Agni (Fire), Jal (Water), Prithvi (Earth), Vayu (Air) and Akash (Space)—and connects them with five dimensions of management: initiating, coordinating, building, innovating and envisioning. The event also celebrates 25 years of excellence of Club Maverick, the official Marketing and Strategy Club of IBS Hyderabad. The event aims to provide participants with an engaging platform to apply marketing concepts through fun, interactive and strategic challenges. Across three elimination-based rounds, teams demonstrate creativity, confidence, adaptability, practical problem-solving, marketing knowledge and strategic thinking. The PPT's proposed progression begins with 30 teams in Round 1, advances the top 10 to Round 2, and sends the highest-scoring teams to the Grand Finale. General Guidelines The event will be conducted in teams. Team size is subject to confirmation by the organising team. The competition follows an elimination-based format. Teams must qualify through each round to progress. Participants must follow the time limits announced by the organiser…"
   },
   {
-   "id": "unstop:1829233",
-   "source": "Unstop",
-   "title": "TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon",
-   "link": "https://unstop.com/hackathons/tekzithon-2027-national-level-36-hour-hardware-hackathon-st-peters-engineering-college-1829233",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0802b220478_whatsapp_image_2026-11-26_at_3_27_16_pm.jpeg",
-   "posted": "2026-12-15T09:07:43.000Z",
-   "start": "2026-11-25T18:30:00.000Z",
-   "end": "2026-12-19T23:28:00.000Z",
-   "deadline": "2026-12-19T18:30:00.000Z",
-   "organizer": "St Peters Engineering College",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "hackathon"
-   ],
-   "prize": "",
-   "team": "1–4 members",
-   "description": "TEKZITHON 2027 is a national-level 36-hour hardware hackathon organized by the Department of Electronics and Communication Engineering, St. Peter's Engineering College, Hyderabad. The hackathon aims to bring together engineering students, innovators and technology enthusiasts to transform creative ideas into practical hardware-based solutions. It provides a platform to explore emerging technologies, develop innovative prototypes and address real-world challenges through engineering and innovation. TEKZITHON is an open-domain, hardware-focused hackathon. Participants are encouraged to develop any innovative hardware-based solution, with a primary focus on designing, building and demonstrating functional prototypes. Focus Domains: Participants can explore solutions across the following domains: Embedded systems and IoT Robotics and automation Sensors and biomedical electronics Smart energy and green electronics AI, edge computing and intelligent electronics Electronic circuit design and prototyping Communication and wireless systems VLSI, FPGA and digital electronics Antennas and RF systems Open innovation These domains serve as suggested areas of innovation. Participants are free t…"
-  },
-  {
    "id": "unstop:1864630",
    "source": "Unstop",
    "title": "AI Coding Agents for Developers & Testers: Automate Coding, Debugging, Testing & Code Reviews",
@@ -6989,28 +7146,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "AI Coding Agents for Developers & Testers: Automate Coding, Debugging, Testing & Code Reviews Are you a software developer or tester spending hours writing code, fixing bugs, preparing test cases, executing regression tests and reviewing code changes? What if you could delegate many of these repetitive activities to AI agents and focus more on solving important engineering problems? Join this practical webinar by Quality Thought to understand how AI coding agents like Claude Code and OpenAI Codex help developers, testers, technical leads and software architects simplify their everyday work. This session focuses on real-world engineering workflows and demonstrates how AI agents work with project files, repositories, tickets, test results and logs. Our session will be conducted by an experienced real-time working professional who will demonstrate how AI agents are applied to everyday business and data-related tasks. Learn practical approaches to automating repetitive activities, generating reports and building dashboards through real-world examples. What Will You Learn? Automate Everyday Developer Tasks Explore unfamiliar codebases and understand project structures. Develop new feat…"
-  },
-  {
-   "id": "unstop:1864462",
-   "source": "Unstop",
-   "title": "Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents",
-   "link": "https://unstop.com/workshops-webinars/beyond-data-science-automate-end-to-end-workflows-with-ai-coding-agents-quality-thought-info-systems-1864462",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b20c599e7e0e_qt_logo-removebg-preview.png",
-   "posted": "2026-12-15T07:31:30.000Z",
-   "start": "2026-12-15T05:00:00.000Z",
-   "end": "2026-12-21T01:59:00.000Z",
-   "deadline": "2026-12-21T01:59:00.000Z",
-   "organizer": "Quality Thought Info Systems",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Data Science is evolving rapidly with the integration of Artificial Intelligence and intelligent coding agents. Today's data professionals are expected not only to analyse datasets and build machine learning models but also to automate repetitive tasks, improve workflow efficiency and deliver meaningful business insights. Quality Thought presents an informative webinar on \"Beyond Data Science: Automate End-to-End Workflows with AI Coding Agents\", designed for aspiring Data Scientists, Data Analysts, Python developers, AI enthusiasts, students and working professionals who want to understand how AI-powered coding agents can support modern Data Science workflows. This session introduces the practical applications of AI coding agents in everyday Data Science activities. Participants will explore how coding agents can assist with data collection, data preparation, exploratory data analysis (EDA), feature engineering, model development, experiment tracking and report generation. The webinar will also explain how AI agents can help reduce repetitive coding activities, improve productivity and enable professionals to concentrate on analytical thinking, problem-solving and high-impact wor…"
   },
   {
    "id": "unstop:1864925",
@@ -7100,28 +7235,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "About the Event Are you a Data Analyst spending valuable time on repetitive data preparation, reporting, documentation, and routine analytical tasks? Discover how AI Agents can support modern Data Analytics workflows and help professionals work more efficiently. Quality Thought invites students, freshers, aspiring Data Analysts, and working professionals to a live Webinar focused on AI-powered data workflow automation. Explore how coding agents such as Claude Code and OpenAI Codex can assist with everyday analytical tasks, from working with datasets to preparing reports and organizing information. What Will You Explore? During this live Webinar, participants will get an introduction to practical AI-assisted data workflows, including: Analysing CSV, Excel, and JSON datasets. Cleaning and preparing data for analysis. Generating analytical reports and dashboards. Summarising documents and meeting information. Automating repetitive data preparation tasks. Creating reusable AI-powered workflows. Reviewing and verifying AI-generated outputs. How Do AI Agents Work? Explore a simple workflow for using AI Agents in Data Analytics: DELEGATE → EXECUTE → VERIFY Define the data analysis task a…"
-  },
-  {
-   "id": "unstop:1864553",
-   "source": "Unstop",
-   "title": "Build AI Agents to Automate GCP Data Engineering Workflows | GCP Cloud Data Engineer Master Course Demo",
-   "link": "https://unstop.com/workshops-webinars/build-ai-agents-to-automate-gcp-data-engineering-workflows-gcp-cloud-data-engineer-master-course-demo-1864553",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b20d0c2119d6_qt_logo-removebg-preview.png",
-   "posted": "2026-12-15T06:08:01.000Z",
-   "start": "2026-12-15T05:45:00.000Z",
-   "end": "2026-12-21T01:59:00.000Z",
-   "deadline": "2026-12-21T01:59:00.000Z",
-   "organizer": "Quality Thought Info Systems",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "About the Webinar Cloud computing and data engineering are playing an increasingly important role in modern business operations. Organizations generate large volumes of data and require scalable cloud platforms to collect, process, store, analyze and manage that information efficiently. Google Cloud Platform (GCP) provides a range of services that help data professionals build reliable and scalable data engineering solutions. Artificial Intelligence is also creating new opportunities to simplify repetitive tasks, improve workflow efficiency and support intelligent automation. AI Agents can help streamline different stages of data engineering workflows, from managing pipeline activities to supporting monitoring, analysis and documentation. Quality Thought invites students, fresh graduates, aspiring cloud professionals, data engineers and working professionals to participate in an informative live webinar on Building AI Agents to Automate GCP Data Engineering Workflows. This webinar will introduce participants to Google Cloud Data Engineering concepts and demonstrate how AI Agents can support automation in cloud-based data workflows. Participants will gain an understanding of import…"
   },
   {
    "id": "unstop:1864627",
@@ -7515,28 +7628,6 @@
    "prize": "",
    "team": "1–3 members",
    "description": "PRATHIYOGITHA VOLUME 3 – DOOM IS HERE!, presented by the IEEE Communications Society, Kongu Engineering College, is a national-level technical symposium bringing together aspiring engineers, innovators, researchers, and technology enthusiasts from colleges across India. Featuring seven exciting technical events, the symposium offers a competitive platform for participants to demonstrate their technical expertise, creativity, analytical thinking, and problem-solving abilities. From presenting innovative projects and research ideas to tackling AI-powered challenges, electronics competitions, and programming battles, PRATHIYOGITHA provides an opportunity to explore, compete, and excel. Technical Events: Project Presentation A Platform for Innovators to Showcase Their Engineering Projects, Demonstrate Working Prototypes, and Explain how Their Solutions Address Real-World Challenges. Event Workflow: Idea Screening: Teams Submit Their Project Ideas for Initial Evaluation and Shortlisting. Project Presentation: Shortlisted Teams Explain Their Projects Using Power Point Presentations and Prototypes. Pitch Round: Participants Highlight the Uniqueness, Usefulness, and Real-World Application…"
-  },
-  {
-   "id": "unstop:1858142",
-   "source": "Unstop",
-   "title": "DevOps + Multi-Cloud AI Agents Demo Session",
-   "link": "https://unstop.com/workshops-webinars/devops-multi-cloud-ai-agents-demo-session-quality-thought-1858142",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1cf51f5df42_quality-thought-logo.webp",
-   "posted": "2026-12-14T16:42:01.000Z",
-   "start": "2026-12-14T12:30:00.000Z",
-   "end": "2026-12-21T14:00:00.000Z",
-   "deadline": "2026-12-21T01:30:00.000Z",
-   "organizer": "Quality Thought",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Discover how AI agents powered by Claude Code and OpenAI Codex can simplify everyday DevOps tasks, automate workflows, and improve cloud operations. The workshop will cover practical applications of AI agents in DevOps, including infrastructure management, automation, troubleshooting, cloud operations, and incident analysis. Topics Covered CI/CD Pipeline Setup and Troubleshooting. Docker and Container Operations. Kubernetes (K8s) Management. AWS, Azure, and Google Cloud Operations. Log and Metrics Analysis. Incident Analysis and Root Cause Analysis. Automated Runbooks and Scripts. AI Agent Workflows for DevOps. Faculty Details Faculty: Mr. Kaja Event Details Date: 21 December 2026 Location: Ameerpet, Hyderabad Mode: Offline"
   },
   {
    "id": "unstop:1862592",
@@ -10194,29 +10285,6 @@
    "prize": "₹10,000",
    "team": "1–2 members",
    "description": "RISE AND FALL is a general competition organised by the International Institute of Information Technology (IIIT), Bhubaneswar. Pitchers back real companies, investors bet virtual capital on them, and a secret market determines who comes out on top. The competition combines persuasion, strategy, decision-making, and the ability to make informed choices with incomplete information. Eligibility Open to students from any recognised institution. Participants will compete as pitchers, with each pitcher backing one company. Mode: Offline. Competition Format Company Selection: Each pitcher selects an existing company, such as Zomato, Swiggy, Tesla, or Amazon. The Secret Market: The three organisers prepare a confidential document showing which companies will rise or fall across different market rounds. Investor Capital: Each of the five investors receives a different virtual investment budget. Mystery Chits: Investors randomly pick clues about historical company performance. These clues provide only incomplete information about the companies. Live Pitching: Each pitcher gets 2–3 minutes to convince investors to invest in their selected company. Investment Decisions: Investors allocate the…"
-  },
-  {
-   "id": "unstop:1856117",
-   "source": "Unstop",
-   "title": "Free Live Webinar on Generative AI (Gen AI) | Quality Thought ",
-   "link": "https://unstop.com/workshops-webinars/free-live-webinar-on-generative-ai-gen-ai-quality-thought-quality-thought-info-systems-1856117",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1b9634a2108_quality-thought-logo-software-training-institute-india_jpg.jpeg",
-   "posted": "2026-12-11T09:33:54.000Z",
-   "start": "2026-12-10T18:30:00.000Z",
-   "end": "2026-12-20T12:30:00.000Z",
-   "deadline": "2026-12-20T12:30:00.000Z",
-   "organizer": "Quality Thought Info Systems",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "workshop",
-    "webinar"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Are you interested in learning Generative Artificial Intelligence (Gen AI) and discovering how AI is changing the future of technology? Join Quality Thought for an exclusive Free Live Online Webinar on Generative AI (Gen AI) Training on 21 December 2026 at 07:30 AM onwards. Generative AI is changing the way businesses create content, develop applications, automate tasks and solve real-world problems. From AI-powered content creation and image generation to intelligent automation and video generation, Generative AI is creating new opportunities across multiple industries. This exclusive free webinar by Quality Thought is designed for students, freshers, job seekers, IT professionals, working professionals and anyone interested in understanding the power of Artificial Intelligence. About Quality Thought Quality Thought is a Software Training Institute established in 2010, focused on providing industry-oriented software training and technical learning opportunities. Our training programs cover emerging technologies, practical learning, live projects, expert trainer guidance and placement assistance. Through our free webinars and workshops, we aim to help aspiring professionals unders…"
   },
   {
    "id": "unstop:1836982",

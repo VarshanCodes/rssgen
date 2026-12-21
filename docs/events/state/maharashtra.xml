@@ -6,9 +6,23 @@
 <description>Upcoming events in Maharashtra</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/maharashtra.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 19:37:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:46:08 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Christmas Etiquette Bootcamp</title>
+<link>https://techsnap.in/events/christmas-etiquette-bootcamp-7742d2fe</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/christmas-etiquette-bootcamp-7742d2fe</guid>
+<pubDate>Mon, 21 Dec 2026 00:45:26 GMT</pubDate>
+<dc:creator><![CDATA[Personify Global Academy]]></dc:creator>
+<category>Workshops</category>
+<category>Mumbai</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" alt="" style="max-width:100%;height:auto"><br>21 Dec 2026 – 28 Dec 2026 · Mumbai, Maharashtra · Christmas Etiquette Bootcamp is an in-person event organised by Personify Global Academy in Mumbai. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 21 Dec 2026 – 28 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Personify Global Academy</li></ul><p>Christmas Etiquette Bootcamp is an in-person event organised by Personify Global Academy in Mumbai. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/christmas-etiquette-bootcamp-7742d2fe">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" length="0" type="image/jpeg"/><media:content url="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://media.konfhub.com/default-event-posters/default-event-posters-image5.jpg"/>
+</item>
 <item>
 <title>Pune AI Leadership Forum</title>
 <link>https://techsnap.in/events/pune-ai-leadership-forum-efa3ae0e</link>
