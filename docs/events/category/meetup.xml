@@ -1,83 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Meetups — upcoming</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming meetups in India and online</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 21 Dec 2026 06:28:57 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:18:24 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>079 Builder,AI &amp; Tech Meetup</title>
-<link>https://techsnap.in/events/079-builder-ai-tech-meetup-c22084a6</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/079-builder-ai-tech-meetup-c22084a6</guid>
-<pubDate>Sun, 20 Dec 2026 12:54:09 GMT</pubDate>
-<dc:creator><![CDATA[Neil Dave]]></dc:creator>
-<category>Meetups</category>
-<category>Ahmedabad</category>
-<category>Gujarat</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Ahmedabad, Gujarat · What Is This? Inspired by San Francisco demo nights, this is an open 2-hour AI &amp; Tech Meetup in Ahmedabad for everyone actually building, experimenting, or learning not a panel, not a recruiting booth, and not a sales deck. Following the momentum from our founders &amp; creators roundtable and setting…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Neil Dave</li></ul><p>What Is This? Inspired by San Francisco demo nights, this is an open 2-hour AI &amp; Tech Meetup in Ahmedabad for everyone actually building, experimenting, or learning not a panel, not a recruiting booth, and not a sales deck. Following the momentum from our founders &amp; creators roundtable and setting the runway toward #Edition2, Sunday’s 4–6 PM slot is about putting real work on screen: live agents, MCP servers, local tools, architecture trade-offs, and what broke in production.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/079-builder-ai-tech-meetup-c22084a6">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/gallery-images/s1/5a2246e6-d215-459d-874a-d482524c7f35.png"/>
-</item>
-<item>
-<title>Beyond the Code | KUG Coimbatore Developers Meetup</title>
-<link>https://techsnap.in/events/beyond-the-code-kug-coimbatore-developers-meetup-926fe6df</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/beyond-the-code-kug-coimbatore-developers-meetup-926fe6df</guid>
-<pubDate>Sun, 20 Dec 2026 05:42:21 GMT</pubDate>
-<dc:creator><![CDATA[Coimbatore Kotlin User Group]]></dc:creator>
-<category>Meetups</category>
-<category>Coimbatore</category>
-<category>Tamil Nadu</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/8p/65677097-7be5-4dc7-9c57-91ee0e9dc319.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Coimbatore, Tamil Nadu · Something Exciting Is Brewing in Coimbatore! The developer community is growing, and it&#39;s time to bring like-minded people together. Join us for an exciting Kotlin User Group Coimbatore Meetup, where developers, students, builders, and technology enthusiasts come together to explore new technologie…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/8p/65677097-7be5-4dc7-9c57-91ee0e9dc319.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Coimbatore, Tamil Nadu</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Coimbatore Kotlin User Group</li></ul><p>Something Exciting Is Brewing in Coimbatore! The developer community is growing, and it&#39;s time to bring like-minded people together. Join us for an exciting Kotlin User Group Coimbatore Meetup, where developers, students, builders, and technology enthusiasts come together to explore new technologies, exchange ideas, share experiences, and build meaningful connections. Whether you&#39;re an experienced developer, just starting your coding journey, exploring Kotlin, or passionate about technology, you&#39;re welcome here.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/beyond-the-code-kug-coimbatore-developers-meetup-926fe6df">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/8p/65677097-7be5-4dc7-9c57-91ee0e9dc319.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/8p/65677097-7be5-4dc7-9c57-91ee0e9dc319.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/8p/65677097-7be5-4dc7-9c57-91ee0e9dc319.png"/>
-</item>
-<item>
-<title>Data &amp; RL Meetup - Bangalore</title>
-<link>https://techsnap.in/events/data-rl-meetup-bangalore-53a32ce6</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/data-rl-meetup-bangalore-53a32ce6</guid>
-<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Meetups</category>
-<category>Bengaluru</category>
-<category>Karnataka</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/b5eb6947-d2a1-4660-9eff-b51ab9c22fa9.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Bengaluru, Karnataka · We&#39;re partnering with Proximal to bring together Bangalore&#39;s builders and researchers in data and RL under one roof. This industry runs on network effects, yet most of us have been building in silos. We hope this event is a starting point for closing that gap. Who should come People building RL env…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/b5eb6947-d2a1-4660-9eff-b51ab9c22fa9.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>We&#39;re partnering with Proximal to bring together Bangalore&#39;s builders and researchers in data and RL under one roof. This industry runs on network effects, yet most of us have been building in silos. We hope this event is a starting point for closing that gap. Who should come People building RL environments, creating training data or evals, researching in the space, or starting a company around it. Schedule 4:00 pm Intros 4:15 pm Lightning talks from founders and researchers 5:15 pm Networking, drinks and snacks Venue partner: Together.fund</p><p>Source: TechSnap · <a href="https://techsnap.in/events/data-rl-meetup-bangalore-53a32ce6">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/b5eb6947-d2a1-4660-9eff-b51ab9c22fa9.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/b5eb6947-d2a1-4660-9eff-b51ab9c22fa9.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/b5eb6947-d2a1-4660-9eff-b51ab9c22fa9.png"/>
-</item>
-<item>
-<title>Tekken 8 Beginners to Champions: A Free Community Fighting-Game Meetup in Gurugram</title>
-<link>https://techsnap.in/events/tekken-8-beginners-to-champions-a-free-community-fighting-game-meetup-1e04dca1</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/tekken-8-beginners-to-champions-a-free-community-fighting-game-meetup-1e04dca1</guid>
-<pubDate>Sat, 19 Dec 2026 19:20:24 GMT</pubDate>
-<dc:creator><![CDATA[Anooj Gupta (community gaming host)]]></dc:creator>
-<category>Meetups</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Delhi, Delhi · Free Tekken 8 community meetup for beginners and regulars: practice, combos and friendly matches, Gurugram, Sun 20 Dec 2026, 12–5:30 pm IST. Approval required.]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Anooj Gupta (community gaming host)</li></ul><p>Free Tekken 8 community meetup for beginners and regulars: practice, combos and friendly matches, Gurugram, Sun 20 Dec 2026, 12–5:30 pm IST. Approval required.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tekken-8-beginners-to-champions-a-free-community-fighting-game-meetup-1e04dca1">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2i/5d2919f6-401a-424d-a411-5590c5c80ae3.png"/>
-</item>
-<item>
-<title>Kotlin User Group Coimbatore Meetup 2026</title>
-<link>https://www.knowafest.com/event/kotlin-user-group-coimbatore-meetup-2026</link>
-<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/kotlin-user-group-coimbatore-meetup-2026</guid>
-<pubDate>Mon, 07 Dec 2026 06:05:35 GMT</pubDate>
-<dc:creator><![CDATA[Kotlin User Group Coimbatore]]></dc:creator>
-<category>Meetups</category>
-<category>Coimbatore</category>
-<category>Tamil Nadu</category>
-<category>KnowAFest</category>
-<description><![CDATA[<img src="https://www.knowafest.com/images/knowafest-event-default.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 · Coimbatore, Tamil Nadu · Kotlin User Group Coimbatore is bringing together developers, students, Android enthusiasts, and technology professionals for an engaging offline community meetup.Connect with fellow developers, explore the Kotlin ecosystem, exchange ideas, and learn through technical sessions and interactive discu…]]></description>
-<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/images/knowafest-event-default.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026</li><li><b>📍 Where:</b> Coimbatore, Tamil Nadu</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Kotlin User Group Coimbatore</li><li><b>💳 Fee:</b> ₹100</li></ul><p>Kotlin User Group Coimbatore is bringing together developers, students, Android enthusiasts, and technology professionals for an engaging offline community meetup.Connect with fellow developers, explore the Kotlin ecosystem, exchange ideas, and learn through technical sessions and interactive discussions.Whether you are an experienced developer or just starting your coding journey, this meetup is an opportunity to learn, collaborate, network, and grow with the local developer community.Join us and be part of Coimbatore&#39;s growing Kotlin ecosystem!</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/kotlin-user-group-coimbatore-meetup-2026">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://www.knowafest.com/images/knowafest-event-default.png" length="0" type="image/png"/><media:content url="https://www.knowafest.com/images/knowafest-event-default.png" medium="image" type="image/png"/><media:thumbnail url="https://www.knowafest.com/images/knowafest-event-default.png"/>
-</item>
+
 </channel>
 </rss>
