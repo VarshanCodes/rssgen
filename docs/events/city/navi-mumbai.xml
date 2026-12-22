@@ -6,9 +6,23 @@
 <description>Upcoming events in Navi Mumbai</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/navi-mumbai.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 10:51:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:41:00 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Code Relay</title>
+<link>https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172</link>
+<guid isPermaLink="false">unstop:1882172</guid>
+<pubDate>Tue, 22 Dec 2026 15:26:16 GMT</pubDate>
+<dc:creator><![CDATA[Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai]]></dc:creator>
+<category>Competitions</category>
+<category>Navi Mumbai</category>
+<category>Maharashtra</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 – 5 Jan 2027 · Navi Mumbai, Maharashtra · A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off. Four rounds climb from basic coding through algorithms and debugging to optimisation. Read fast, write cleanly and trust your teammates: the baton is the codebase. Rules &amp; Regulations: Each team…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026 – 5 Jan 2027</li><li><b>📍 Where:</b> Navi Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai</li><li><b>⏳ Register by:</b> 5 Jan 2027</li><li><b>👥 Team:</b> 4–4 members</li></ul><p>A team of four takes turns at a single keyboard on HackerRank, each picking up where the last left off. Four rounds climb from basic coding through algorithms and debugging to optimisation. Read fast, write cleanly and trust your teammates: the baton is the codebase. Rules &amp; Regulations: Each team has exactly four registered members. Only one member may use the keyboard and change the code at a time, for a fixed turn length announced before each round. The relay order is fixed: Member 1 → Member 2 → Member 3 → Member 4. On your turn you may continue, debug or optimise the existing code. Teammates may discuss the solution only during the permitted changeovers. Languages: C, C++, Java, Python or JavaScript (as available on the HackerRank question). Pick one per challenge; you may switch between rounds. Outside help, unauthorised resources and collaboration with other teams are prohibited. Submit the final solution before the round timer runs out. Round duration, qualification and scoring are announced on the day. Judging Criteria: Correctness: Test cases passed (60%) Efficiency: Runtime and edge cases (15%) Code Quality: 10% Team Coordination &amp; Relay Compliance: 10% Submission Time:…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg"/>
+</item>
 <item>
 <title>Robo Soccer | Robomania Season 4</title>
 <link>https://unstop.com/competitions/robo-soccer-robomania-season-4-robomania-season-4-national-robotics-competition-bharati-vidyapeeth-college--1847949</link>

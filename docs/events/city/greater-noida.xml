@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Hackathons &amp; Events in Greater Noida</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming events in Greater Noida</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/greater-noida.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 10:51:16 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:41:00 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>CRUCIBLE&#39;27: 24-Hour Bizathon</title>
+<link>https://unstop.com/competitions/crucible27-24-hour-bizathon-e-cell-gla-university-greater-noida-1874082</link>
+<guid isPermaLink="false">unstop:1874082</guid>
+<pubDate>Tue, 22 Dec 2026 18:01:07 GMT</pubDate>
+<dc:creator><![CDATA[E-Cell, GLA University, Greater Noida]]></dc:creator>
+<category>Competitions</category>
+<category>Greater Noida</category>
+<category>Uttar Pradesh</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ab19337f96_upload-456db3bb0c21366b.png" alt="" style="max-width:100%;height:auto"><br>21 Dec 2026 – 15 Jan 2027 · Greater Noida, Uttar Pradesh · The Bizathon is a 24-hour business-building challenge for student teams. It&#39;s part of CRUCIBLE&#39;27, a two-day startup and entrepreneurship event run by E-Cell, GLA University, Greater Noida, on campus on 22 and 23 January 2027. Format Day 1 (22 Jan): Opening ceremony and problem statement reveal at…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ab19337f96_upload-456db3bb0c21366b.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 21 Dec 2026 – 15 Jan 2027</li><li><b>📍 Where:</b> Greater Noida, Uttar Pradesh</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> E-Cell, GLA University, Greater Noida</li><li><b>⏳ Register by:</b> 15 Jan 2027</li><li><b>👥 Team:</b> 2–2 members</li></ul><p>The Bizathon is a 24-hour business-building challenge for student teams. It&#39;s part of CRUCIBLE&#39;27, a two-day startup and entrepreneurship event run by E-Cell, GLA University, Greater Noida, on campus on 22 and 23 January 2027. Format Day 1 (22 Jan): Opening ceremony and problem statement reveal at 11:00 AM. The Bizathon starts at 12:00 PM. Every team gets the same industry problem statement and has 24 hours to build a solution, with mentors through the evening and night. Day 2 (23 Jan): The Bizathon ends at 12:00 PM and teams pitch to a panel of 5 judges. The CRUCIBLE&#39;27 Startup Expo runs alongside it, with 20 stalls from student and graduate founders. The two days also include expert sessions, workshops and mentoring, and end with a valedictory ceremony and awards. Eligibility Open to students from any college. Teams of exactly 2 members. Process Register your team here by 15 January 2027. When you register, upload a PPT and give the title and a short brief of one startup idea. It can be a new idea or something you&#39;re already working on. This idea is only used for shortlisting. At the event, every team works on the same problem statement, which is revealed on Day 1. Registrations…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/crucible27-24-hour-bizathon-e-cell-gla-university-greater-noida-1874082">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ab19337f96_upload-456db3bb0c21366b.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ab19337f96_upload-456db3bb0c21366b.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ab19337f96_upload-456db3bb0c21366b.png"/>
+</item>
 </channel>
 </rss>

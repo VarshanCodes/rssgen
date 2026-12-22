@@ -6,9 +6,23 @@
 <description>Upcoming events in Indore</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/indore.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 10:51:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:41:00 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>DOOMVERSE: Chapter 01 — The Linux Protocol</title>
+<link>https://techsnap.in/events/doomverse-chapter-01-the-linux-protocol-8b0e64a9</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/doomverse-chapter-01-the-linux-protocol-8b0e64a9</guid>
+<pubDate>Tue, 22 Dec 2026 19:39:45 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus IIPS - International Institute of Professional Studies, DAVV - Indore, India]]></dc:creator>
+<category>Workshops</category>
+<category>Indore</category>
+<category>Madhya Pradesh</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cxSOcum" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Indore, Madhya Pradesh · A DOOMVERSE Technical Workshop | GDG On Campus – IIPS DAVV The first transmission has arrived. Before you can understand the threats hidden within a system, you need to understand the system itself. Welcome to DOOMVERSE, a cybersecurity-themed event series where technology, exploration and problem-…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cxSOcum" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Indore, Madhya Pradesh</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus IIPS - International Institute of Professional Studies, DAVV - Indore, India</li></ul><p>A DOOMVERSE Technical Workshop | GDG On Campus – IIPS DAVV The first transmission has arrived. Before you can understand the threats hidden within a system, you need to understand the system itself. Welcome to DOOMVERSE, a cybersecurity-themed event series where technology, exploration and problem-solving come together. Our first chapter begins with Linux — the operating system and command-line environment that powers much of today&#39;s development and cybersecurity ecosystem.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/doomverse-chapter-01-the-linux-protocol-8b0e64a9">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cxSOcum" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cxSOcum" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cxSOcum"/>
+</item>
 <item>
 <title>Chain Reaction: The Operations and Supply Chain Event | IRIS&#39;27</title>
 <link>https://unstop.com/competitions/chain-reaction-the-operations-and-supply-chain-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1845029</link>

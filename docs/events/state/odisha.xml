@@ -6,9 +6,23 @@
 <description>Upcoming events in Odisha</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/odisha.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 10:51:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:40:59 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Pixel Riot</title>
+<link>https://unstop.com/competitions/pixel-riot-bis-student-chapter-kiit-1882108</link>
+<guid isPermaLink="false">unstop:1882108</guid>
+<pubDate>Tue, 22 Dec 2026 15:12:18 GMT</pubDate>
+<dc:creator><![CDATA[BIS Student Chapter KIIT]]></dc:creator>
+<category>Competitions</category>
+<category>Bhubaneswar</category>
+<category>Odisha</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a90bf58b05_pixel_riot_futuristic_lab_mayhem_1.png" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 – 17 Jan 2027 · Bhubaneswar, Odisha (online + in person) · PIXEL RIOT: UI/UX Hackathon Break the Grid. Build the Future. Tired of apps that confuse more than they help? Come fix them. PIXEL RIOT is a two-day offline UI/UX hackathon by the BIS Student Chapter, KIIT. Design digital solutions that are creative, accessible and built to a standard. No coding ne…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a90bf58b05_pixel_riot_futuristic_lab_mayhem_1.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026 – 17 Jan 2027</li><li><b>📍 Where:</b> Bhubaneswar, Odisha (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> BIS Student Chapter KIIT</li><li><b>⏳ Register by:</b> 16 Jan 2027</li><li><b>👥 Team:</b> 1–3 members</li></ul><p>PIXEL RIOT: UI/UX Hackathon Break the Grid. Build the Future. Tired of apps that confuse more than they help? Come fix them. PIXEL RIOT is a two-day offline UI/UX hackathon by the BIS Student Chapter, KIIT. Design digital solutions that are creative, accessible and built to a standard. No coding needed, and beginners are welcome. ️ Day 1, 16 January 2027: Learn &amp; Build Hands-on UI/UX, Figma and standards workshop, followed by a quiz, problem statement reveal and prototyping. Day 2, 17 January 2027: Finish &amp; Pitch Complete and submit your prototype. The top 10–15 teams pitch live to the judges. Timing: 10:30 AM – 5:00 PM on both days Venue: KIIT, Bhubaneswar Team size: 1–3 members Eligibility: KIIT students from any branch or year What to submit A clickable prototype link A short deck covering the problem, users, user flow and standards followed ️ Judging (100 marks) Quiz: 10 User-centred approach: 20 Creativity and innovation: 20 Effectiveness: 20 Accessibility and use of standards: 20 Sustainability: 10 Rewards Prize money, trophies and Certificates of Excellence for the top 3 teams Certificates of Merit for finalists Special recognition for Best Accessible Design Participation c…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/pixel-riot-bis-student-chapter-kiit-1882108">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a90bf58b05_pixel_riot_futuristic_lab_mayhem_1.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a90bf58b05_pixel_riot_futuristic_lab_mayhem_1.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a90bf58b05_pixel_riot_futuristic_lab_mayhem_1.png"/>
+</item>
 <item>
 <title>Buildathon</title>
 <link>https://unstop.com/competitions/buildathon-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuban-1867885</link>

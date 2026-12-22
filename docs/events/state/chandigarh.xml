@@ -6,9 +6,22 @@
 <description>Upcoming events in Chandigarh</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/chandigarh.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 10:51:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:40:59 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Skill Boost Jams 2026 : Virtual Masterclass 02- Backend Workshop</title>
+<link>https://techsnap.in/events/skill-boost-jams-2026-virtual-masterclass-02-backend-workshop-53a36001</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/skill-boost-jams-2026-virtual-masterclass-02-backend-workshop-53a36001</guid>
+<pubDate>Tue, 22 Dec 2026 19:39:45 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Chandigarh University - Chandigarh, India]]></dc:creator>
+<category>Workshops</category>
+<category>Chandigarh</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cKVrC6t" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Chandigarh · Join us for our second session in Skill Boost Jams where we&#39;ll dive deep into mastering the backend of a React website. This session will focus on enhancing your skills in building efficient and robust backend systems, crucial for any application. Whether you&#39;re a beginner or looking to refine your…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cKVrC6t" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Chandigarh</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus Chandigarh University - Chandigarh, India</li></ul><p>Join us for our second session in Skill Boost Jams where we&#39;ll dive deep into mastering the backend of a React website. This session will focus on enhancing your skills in building efficient and robust backend systems, crucial for any application. Whether you&#39;re a beginner or looking to refine your skills, this interactive masterclass is for you. Don&#39;t miss this opportunity to learn from experts, collaborate with peers, and elevate your coding prowess. RSVP now to secure your spot!</p><p>Source: TechSnap · <a href="https://techsnap.in/events/skill-boost-jams-2026-virtual-masterclass-02-backend-workshop-53a36001">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cKVrC6t" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cKVrC6t" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_cKVrC6t"/>
+</item>
 <item>
 <title>Ideastorm-Prelims(Chandigarh)</title>
 <link>https://unstop.com/competitions/ideastorm-prelimschandigarh-indian-institute-of-technology-roorkee-1876339</link>

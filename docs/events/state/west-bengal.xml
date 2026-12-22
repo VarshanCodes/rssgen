@@ -6,9 +6,23 @@
 <description>Upcoming events in West Bengal</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/west-bengal.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 10:51:15 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:40:59 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>From Prompt to Play | Workshop by OAISC IEM x IEEE CIS IEM SB</title>
+<link>https://techsnap.in/events/from-prompt-to-play-workshop-by-oaisc-iem-x-ieee-cis-iem-sb-b21b5d0a</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/from-prompt-to-play-workshop-by-oaisc-iem-x-ieee-cis-iem-sb-b21b5d0a</guid>
+<pubDate>Tue, 22 Dec 2026 19:39:45 GMT</pubDate>
+<dc:creator><![CDATA[Arpan Ghosh]]></dc:creator>
+<category>Workshops</category>
+<category>Kolkata</category>
+<category>West Bengal</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/47/b89ad893-d31d-49d5-b0ab-251dbf7dff21.png" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Kolkata, West Bengal · From Prompt to Play | OpenAI Student Collective at IEM KolkataTHIS EVENT IS FOR STUDENTS OF IEM KOLKATA ONLY Ever imagined creating your own video game? Designing unique characters, exploring futuristic cities, or building an entirely new world? What if you could bring those ideas to life using Cha…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/47/b89ad893-d31d-49d5-b0ab-251dbf7dff21.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Kolkata, West Bengal</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Arpan Ghosh</li></ul><p>From Prompt to Play | OpenAI Student Collective at IEM KolkataTHIS EVENT IS FOR STUDENTS OF IEM KOLKATA ONLY Ever imagined creating your own video game? Designing unique characters, exploring futuristic cities, or building an entirely new world? What if you could bring those ideas to life using ChatGPT? We’ll start with a live demonstration of games built using ChatGPT, then get into teams to design and develop your own playable game. Explore creative ideas, experiment with prompts, customize game mechanics and improve your visuals through hands-on testing.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/from-prompt-to-play-workshop-by-oaisc-iem-x-ieee-cis-iem-sb-b21b5d0a">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/47/b89ad893-d31d-49d5-b0ab-251dbf7dff21.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/47/b89ad893-d31d-49d5-b0ab-251dbf7dff21.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/47/b89ad893-d31d-49d5-b0ab-251dbf7dff21.png"/>
+</item>
 <item>
 <title>EPOCH 2026: Build &amp; Deploy Your First ML Model</title>
 <link>https://techsnap.in/events/epoch-2026-build-deploy-your-first-ml-model-d4c1d8a3</link>
