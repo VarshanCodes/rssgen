@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 21 Dec 2026 16:18:24 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:03:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Frontier AI: CodeX &amp; Multi-Agent Chess Arena</title>
+<link>https://techsnap.in/events/frontier-ai-codex-multi-agent-chess-arena-f3191f17</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/frontier-ai-codex-multi-agent-chess-arena-f3191f17</guid>
+<pubDate>Tue, 22 Dec 2026 01:02:11 GMT</pubDate>
+<dc:creator><![CDATA[Prachita Bhatia]]></dc:creator>
+<category>Workshops</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/gallery-images/69/35c15d11-c117-498b-86d4-ce5eaf0b6d8c" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 · Ahmedabad, Gujarat · Build your AI. Define its strategy. Let it battle. Step into the world of Agentic AI with an immersive, hands-on workshop where intelligence meets strategy. Learn how AI agents work, explore neural networks and AI-assisted development using OpenAI Codex, and build your very own chess-playing AI age…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/gallery-images/69/35c15d11-c117-498b-86d4-ce5eaf0b6d8c" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Prachita Bhatia</li></ul><p>Build your AI. Define its strategy. Let it battle. Step into the world of Agentic AI with an immersive, hands-on workshop where intelligence meets strategy. Learn how AI agents work, explore neural networks and AI-assisted development using OpenAI Codex, and build your very own chess-playing AI agent. Participants will work in teams to develop, customize, and optimize their agents before putting them to the ultimate test in a competitive AI vs. AI Chess Arena.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/frontier-ai-codex-multi-agent-chess-arena-f3191f17">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/gallery-images/69/35c15d11-c117-498b-86d4-ce5eaf0b6d8c" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/gallery-images/69/35c15d11-c117-498b-86d4-ce5eaf0b6d8c" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/gallery-images/69/35c15d11-c117-498b-86d4-ce5eaf0b6d8c"/>
+</item>
 <item>
 <title>DotSlash 10.0 – Beyond the Binary</title>
 <link>https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255</link>

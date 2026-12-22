@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Panaji</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Panaji</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/panaji.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 21 Dec 2026 16:18:24 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:03:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Goa AI Governance Hackathon</title>
-<link>https://techsnap.in/hackathons/goa-ai-governance-hackathon-52c948f0</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/goa-ai-governance-hackathon-52c948f0</guid>
-<pubDate>Sat, 12 Dec 2026 22:45:43 GMT</pubDate>
-<dc:creator><![CDATA[GDG Goa]]></dc:creator>
-<category>Hackathons</category>
-<category>Panaji</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_N5pH69j" alt="" style="max-width:100%;height:auto"><br>19 Dec 2026 – 20 Dec 2026 · Panaji · Goa is entering a new chapter in its AI journey. With the launch of its AI Policy, the state has an opportunity to shape how artificial intelligence is developed, deployed, and governed. The Goa AI Governance Hackathon is a two-day, community-driven innovation event bringing together developers, st…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_N5pH69j" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Dec 2026 – 20 Dec 2026</li><li><b>📍 Where:</b> Panaji</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> GDG Goa</li></ul><p>Goa is entering a new chapter in its AI journey. With the launch of its AI Policy, the state has an opportunity to shape how artificial intelligence is developed, deployed, and governed. The Goa AI Governance Hackathon is a two-day, community-driven innovation event bringing together developers, students, designers, researchers, startups, and technology professionals to explore the intersection of Artificial Intelligence, governance, and responsible innovation.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/goa-ai-governance-hackathon-52c948f0">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_N5pH69j" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_N5pH69j" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/blob_N5pH69j"/>
-</item>
+
 </channel>
 </rss>

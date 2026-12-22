@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Meetups — upcoming</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 21 Dec 2026 16:18:24 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:03:42 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>Namma Bengaluru Startups Meetup</title>
+<link>https://techsnap.in/events/namma-bengaluru-startups-meetup-800e1380</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/namma-bengaluru-startups-meetup-800e1380</guid>
+<pubDate>Tue, 22 Dec 2026 01:02:11 GMT</pubDate>
+<dc:creator><![CDATA[Namma Bengaluru Startups Meetups]]></dc:creator>
+<category>Meetups</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/04/4fe25dec-a49e-4e1c-9aa5-f1094bcf6cba.png" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 · Bengaluru, Karnataka · Welcome to the Namma Bengaluru Startups Meetup a place where you feel at home with like-minded people. Whether you are starting your journey, running a business or just exploring ideas, you will find support, inspiration and real conversations here. Engage with industry leaders, gain insights from…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/04/4fe25dec-a49e-4e1c-9aa5-f1094bcf6cba.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Namma Bengaluru Startups Meetups</li></ul><p>Welcome to the Namma Bengaluru Startups Meetup a place where you feel at home with like-minded people. Whether you are starting your journey, running a business or just exploring ideas, you will find support, inspiration and real conversations here. Engage with industry leaders, gain insights from seasoned entrepreneurs and explore opportunities to collaborate with like-minded individuals. This meetup provides a unique chance to learn from the experiences of others, share your challenges and discover innovative solutions to accelerate your journey.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/namma-bengaluru-startups-meetup-800e1380">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/04/4fe25dec-a49e-4e1c-9aa5-f1094bcf6cba.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/04/4fe25dec-a49e-4e1c-9aa5-f1094bcf6cba.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/04/4fe25dec-a49e-4e1c-9aa5-f1094bcf6cba.png"/>
+</item>
 </channel>
 </rss>
