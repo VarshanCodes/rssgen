@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 01:03:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:51:16 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Studio Session — Let&#39;s Build Together</title>
+<link>https://techsnap.in/events/studio-session-let-s-build-together-717ebc97</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/studio-session-let-s-build-together-717ebc97</guid>
+<pubDate>Tue, 22 Dec 2026 10:50:28 GMT</pubDate>
+<dc:creator><![CDATA[OpenAI Student Collective at REVA University, Bengaluru]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wo/007f6ed2-6262-4d49-a175-be9b0f6a7390.png" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 · Bengaluru, Karnataka · Bring an idea. Make progress. Meet fellow builders. Join us for our studio session hosted by the OpenAI Student Collective at REVA University! Whether you&#39;re building a startup, working on a personal project, preparing for a hackathon, or simply exploring AI, this is your space to experiment, colla…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wo/007f6ed2-6262-4d49-a175-be9b0f6a7390.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> OpenAI Student Collective at REVA University, Bengaluru</li></ul><p>Bring an idea. Make progress. Meet fellow builders. Join us for our studio session hosted by the OpenAI Student Collective at REVA University! Whether you&#39;re building a startup, working on a personal project, preparing for a hackathon, or simply exploring AI, this is your space to experiment, collaborate and get unstuck using ChatGPT and Codex. What to expect: Work on your own ideas and projects. Explore ChatGPT and Codex. Get support, feedback and fresh perspectives. Connect with like-minded student builders. Access Codex credits to continue building. No lectures, no fixed assignments.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/studio-session-let-s-build-together-717ebc97">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wo/007f6ed2-6262-4d49-a175-be9b0f6a7390.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wo/007f6ed2-6262-4d49-a175-be9b0f6a7390.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wo/007f6ed2-6262-4d49-a175-be9b0f6a7390.png"/>
+</item>
 <item>
 <title>Inceptrix 3.0</title>
 <link>https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479</link>

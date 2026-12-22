@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Bihar</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/bihar.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 01:03:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:51:16 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>OSINT Sprint | Enyugma &#39;27-IIIT Bhagalpur</title>
+<link>https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967</link>
+<guid isPermaLink="false">unstop:1874967</guid>
+<pubDate>Sun, 20 Dec 2026 09:05:07 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Information Technology (IIIT), Bhagalpur]]></dc:creator>
+<category>Hackathons</category>
+<category>Bhagalpur</category>
+<category>Bihar</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png" alt="" style="max-width:100%;height:auto"><br>20 Dec 2026 – 19 Feb 2027 · Bhagalpur, Bihar (online + in person) · OSINT Sprint | Cyber Gauntlet is a two-stage hybrid cybersecurity Capture-the-Flag (CTF) competition organised by CySec (Cybersecurity Club), IIIT Bhagalpur, as part of Enyugma, the institute&#39;s annual technical fest. The competition aims to provide participants with a platform to demonstrate their…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 20 Dec 2026 – 19 Feb 2027</li><li><b>📍 Where:</b> Bhagalpur, Bihar (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Indian Institute of Information Technology (IIIT), Bhagalpur</li><li><b>⏳ Register by:</b> 19 Jan 2027</li><li><b>🏆 Prizes:</b> ₹35,000</li><li><b>👥 Team:</b> 1–3 members</li></ul><p>OSINT Sprint | Cyber Gauntlet is a two-stage hybrid cybersecurity Capture-the-Flag (CTF) competition organised by CySec (Cybersecurity Club), IIIT Bhagalpur, as part of Enyugma, the institute&#39;s annual technical fest. The competition aims to provide participants with a platform to demonstrate their cybersecurity knowledge, technical skills, analytical thinking, and teamwork through practical challenges. The competition will begin with OSINT Sprint, a free 12-hour online qualifier open to participants from all institutions. Teams of 1–3 members will solve challenges involving open-source intelligence, geolocation, metadata analysis, public-source research, and digital investigations. The top 50 teams from the online leaderboard will qualify for the offline final. The second stage, Cyber Gauntlet, will be a 12-hour offline, multi-domain CTF competition hosted at IIIT Bhagalpur. Qualified teams will compete across various cybersecurity domains, including web security, digital forensics, cryptography, reverse engineering, and network security. The top three teams will receive cash prizes, while the top 10 teams will receive additional recognition and rewards. Guidelines: The competitio…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png"/>
+</item>
 <item>
 <title>Competitive Programming</title>
 <link>https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499</link>
