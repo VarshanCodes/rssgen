@@ -6,9 +6,23 @@
 <description>Upcoming events in Pune</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/pune.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 19:40:59 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:48:34 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Building Your First Major Project with OpenAI</title>
+<link>https://techsnap.in/events/building-your-first-major-project-with-openai-c9337089</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/building-your-first-major-project-with-openai-c9337089</guid>
+<pubDate>Wed, 23 Dec 2026 01:47:53 GMT</pubDate>
+<dc:creator><![CDATA[Aditya S Nambiar]]></dc:creator>
+<category>Workshops</category>
+<category>Pune</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/gallery-images/rw/47afa882-917c-4310-a22e-7d30ae0d94ae" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Pune, Maharashtra · Having explored the capabilities of ChatGPT over our previous workshops, it&#39;s time to start building something of your own! Join us for our fourth workshop under the OpenAI Student Collective at SCMS Pune, where we&#39;ll explore what it takes to build your first major project with AI. We&#39;ll be taking…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/gallery-images/rw/47afa882-917c-4310-a22e-7d30ae0d94ae" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Pune, Maharashtra</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Aditya S Nambiar</li></ul><p>Having explored the capabilities of ChatGPT over our previous workshops, it&#39;s time to start building something of your own! Join us for our fourth workshop under the OpenAI Student Collective at SCMS Pune, where we&#39;ll explore what it takes to build your first major project with AI. We&#39;ll be taking you through a live demonstration of Skydive, discussing potential projects you can build for our upcoming Student Project Showcase &amp; conducting a hands-on activity to help you develop your own project ideas.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/building-your-first-major-project-with-openai-c9337089">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/gallery-images/rw/47afa882-917c-4310-a22e-7d30ae0d94ae" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/gallery-images/rw/47afa882-917c-4310-a22e-7d30ae0d94ae" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/gallery-images/rw/47afa882-917c-4310-a22e-7d30ae0d94ae"/>
+</item>
 <item>
 <title>Heroes Under Hammer 5.0</title>
 <link>https://unstop.com/competitions/heroes-under-hammer-50-saarang-2027-sibm-pune-1873275</link>

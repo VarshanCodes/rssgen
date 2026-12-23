@@ -6,9 +6,23 @@
 <description>Upcoming events in Mumbai</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/mumbai.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 22 Dec 2026 19:40:59 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:48:34 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Unlock the Future: Automation with n8n, Make &amp; AI</title>
+<link>https://techsnap.in/events/unlock-the-future-automation-with-n8n-make-ai-cb5bf79d</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/unlock-the-future-automation-with-n8n-make-ai-cb5bf79d</guid>
+<pubDate>Wed, 23 Dec 2026 01:47:53 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus MGM's College of Engineering and Technology - Navi Mumbai, India]]></dc:creator>
+<category>Workshops</category>
+<category>Mumbai</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_YAFc7mT" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Mumbai, Maharashtra · Join our workshop to explore workflow automation with tools like n8n, Make, and AI. Enhance productivity by automating tasks, and network with tech enthusiasts. Discover both technical and strategic insights from case studies, and engage in interactive Q&amp;A sessions. Learn about the latest AI advanc…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_YAFc7mT" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus MGM&#39;s College of Engineering and Technology - Navi Mumbai, India</li></ul><p>Join our workshop to explore workflow automation with tools like n8n, Make, and AI. Enhance productivity by automating tasks, and network with tech enthusiasts. Discover both technical and strategic insights from case studies, and engage in interactive Q&amp;A sessions. Learn about the latest AI advancements and apply new techniques to your workflows. Be part of a tech-forward community. Register now and step into the future of automation! Our event will offer in-depth sessions on how these automation tools revolutionize business processes across various industries.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/unlock-the-future-automation-with-n8n-make-ai-cb5bf79d">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_YAFc7mT" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_YAFc7mT" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_YAFc7mT"/>
+</item>
 <item>
 <title>EdTech Founders Mixer (Mumbai)</title>
 <link>https://techsnap.in/events/edtech-founders-mixer-mumbai-c30cd9b7</link>

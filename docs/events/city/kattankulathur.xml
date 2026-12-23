@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Kattankulathur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Kattankulathur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/kattankulathur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Wed, 23 Dec 2026 01:48:34 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Figma Basics &amp; Designing</title>
+<link>https://techsnap.in/events/figma-basics-designing-0cf17c15</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/figma-basics-designing-0cf17c15</guid>
+<pubDate>Wed, 23 Dec 2026 01:47:53 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus SRM Institute of Science & Technology - Kattankulathur, India]]></dc:creator>
+<category>Other Events</category>
+<category>Kattankulathur</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_a4y4QX0" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Kattankulathur · This session is designed to introduce you to Figma, one of the most widely used tools for UI/UX and digital design. We&#39;ll walk you through the platform, help you understand its interface, and explore the essential tools and features used to create designs. You&#39;ll get an introduction to the fundamen…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_a4y4QX0" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Kattankulathur</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus SRM Institute of Science &amp; Technology - Kattankulathur, India</li></ul><p>This session is designed to introduce you to Figma, one of the most widely used tools for UI/UX and digital design. We&#39;ll walk you through the platform, help you understand its interface, and explore the essential tools and features used to create designs. You&#39;ll get an introduction to the fundamentals of designing, including frames, shapes, text, colours, layouts, and basic design principles. The session will also give you an idea of how designers use Figma to turn ideas and concepts into visually appealing digital interfaces.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/figma-basics-designing-0cf17c15">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_a4y4QX0" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_a4y4QX0" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_a4y4QX0"/>
+</item>
+</channel>
+</rss>

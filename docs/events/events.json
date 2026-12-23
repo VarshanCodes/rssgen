@@ -1,7 +1,107 @@
 {
- "updated": "2026-12-22T19:39:45.574Z",
- "count": 877,
+ "updated": "2026-12-23T01:47:53.826Z",
+ "count": 882,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/events/unlock-the-future-automation-with-n8n-make-ai-cb5bf79d",
+   "source": "TechSnap",
+   "title": "Unlock the Future: Automation with n8n, Make & AI",
+   "link": "https://techsnap.in/events/unlock-the-future-automation-with-n8n-make-ai-cb5bf79d",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_YAFc7mT",
+   "posted": "2026-12-23T01:47:53.826Z",
+   "start": "2026-12-23T06:15:00.000Z",
+   "end": null,
+   "organizer": "GDG on Campus MGM's College of Engineering and Technology - Navi Mumbai, India",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Join our workshop to explore workflow automation with tools like n8n, Make, and AI. Enhance productivity by automating tasks, and network with tech enthusiasts. Discover both technical and strategic insights from case studies, and engage in interactive Q&A sessions. Learn about the latest AI advancements and apply new techniques to your workflows. Be part of a tech-forward community. Register now and step into the future of automation! Our event will offer in-depth sessions on how these automation tools revolutionize business processes across various industries."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/figma-basics-designing-0cf17c15",
+   "source": "TechSnap",
+   "title": "Figma Basics & Designing",
+   "link": "https://techsnap.in/events/figma-basics-designing-0cf17c15",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_a4y4QX0",
+   "posted": "2026-12-23T01:47:53.826Z",
+   "start": "2026-12-23T09:30:00.000Z",
+   "end": null,
+   "organizer": "GDG on Campus SRM Institute of Science & Technology - Kattankulathur, India",
+   "city": "Kattankulathur",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "This session is designed to introduce you to Figma, one of the most widely used tools for UI/UX and digital design. We'll walk you through the platform, help you understand its interface, and explore the essential tools and features used to create designs. You'll get an introduction to the fundamentals of designing, including frames, shapes, text, colours, layouts, and basic design principles. The session will also give you an idea of how designers use Figma to turn ideas and concepts into visually appealing digital interfaces."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/want-a-high-package-tech-job-within-4-months-07563caf",
+   "source": "TechSnap",
+   "title": "🚀 Want a High-Package Tech Job Within 4 Months?",
+   "link": "https://techsnap.in/events/want-a-high-package-tech-job-within-4-months-07563caf",
+   "image": "https://st-app-assets-beta.b-cdn.net/events/posters/46ce0a5c-b652-446e-a1ab-7807dc5bcb74/2026-12/ff106aa5-8797-4c38-b4f3-aef92f38beb2.webp",
+   "posted": "2026-12-23T01:47:53.826Z",
+   "start": "2026-12-23T12:30:00.000Z",
+   "end": null,
+   "organizer": "Stschool",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "webinar"
+   ],
+   "fee": "",
+   "description": "Join Our FREE Live AI Engineer Webinar! Are you looking to build a successful career in the IT industry? Wondering which skills to learn, what career path to choose, and how to prepare for high-paying tech jobs? Join our exclusive webinar and discover a step-by-step roadmap to crack a tech job in 4 months! 🔥 What You Will Learn Right Career Path in AI/ML Essential Technical Skills to Learn Project & Portfolio Development Plan Resume Building & Interview Preparation Job Search & Placement Strategy 🎯 Who Should Attend? Freshers looking to enter the IT industry Students interested in AI &"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/openai-student-collective-thapar-campus-showcase-2026-cf57e373",
+   "source": "TechSnap",
+   "title": "OpenAI Student Collective | Thapar Campus Showcase 2026",
+   "link": "https://techsnap.in/events/openai-student-collective-thapar-campus-showcase-2026-cf57e373",
+   "image": "https://images.lumacdn.com/gallery-images/9q/b3f91b18-6301-4d08-bc72-20518f6841ff.png",
+   "posted": "2026-12-23T01:47:53.826Z",
+   "start": "2026-12-23T07:30:00.000Z",
+   "end": null,
+   "organizer": "Shresth Samyak",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Join the OpenAI Student Collective at Thapar for our Campus Showcase, celebrating student creativity, innovation, and experimentation with ChatGPT and Codex. Explore five exciting student-led AI project concepts spanning multimodal AI, game development, autonomous agents, gesture-controlled interfaces, and multi-agent collaboration. What to expect: Five student-led project presentations and concept walkthroughs. Insights into how ChatGPT and Codex can turn ambitious ideas into applications. Highlights from our campus community and previous workshops."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/building-your-first-major-project-with-openai-c9337089",
+   "source": "TechSnap",
+   "title": "Building Your First Major Project with OpenAI",
+   "link": "https://techsnap.in/events/building-your-first-major-project-with-openai-c9337089",
+   "image": "https://images.lumacdn.com/gallery-images/rw/47afa882-917c-4310-a22e-7d30ae0d94ae",
+   "posted": "2026-12-23T01:47:53.826Z",
+   "start": "2026-12-23T07:00:00.000Z",
+   "end": null,
+   "organizer": "Aditya S Nambiar",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Having explored the capabilities of ChatGPT over our previous workshops, it's time to start building something of your own! Join us for our fourth workshop under the OpenAI Student Collective at SCMS Pune, where we'll explore what it takes to build your first major project with AI. We'll be taking you through a live demonstration of Skydive, discussing potential projects you can build for our upcoming Student Project Showcase & conducting a hands-on activity to help you develop your own project ideas."
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/z-kei-jam-3c4be6d1",
    "source": "TechSnap",
@@ -391,7 +491,7 @@
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ad1a89f26a_organisation_image-uuBwHcrSUg632912462AFnID7Rz5X.png",
    "posted": "2026-12-22T19:39:44.000Z",
    "start": "2026-12-22T18:30:00.000Z",
-   "end": "2027-01-30T11:30:00.000Z",
+   "end": "2027-01-30T14:30:00.000Z",
    "deadline": "2027-01-30T11:30:00.000Z",
    "organizer": "Sheet Surfer",
    "city": "",
@@ -401,7 +501,7 @@
    "categories": [
     "competition"
    ],
-   "prize": "",
+   "prize": "₹6,696",
    "team": "1–1 members",
    "description": "Sheet Surfer Cup #1 is a free, 45-minute Excel competition. You get 12 tasks that get harder as you go: percentages, conditional totals, lookups, text, dates, dynamic arrays like FILTER and SORT, loan and NPV maths, and LAMBDA. You don't need Excel. The tasks run in a spreadsheet in your browser on sheetsurfer.com, and the formulas work as they do in Excel. A laptop is easier than a phone. Eligibility Everyone aged 18 or over: college students, CA, ACCA and MBA students, graduates and working professionals, from any country. Individual entry only. How to take part Register here on Unstop. From 19 January, make a free Sheet Surfer account, confirm your email, and register at sheetsurfer.com/cup with your city and college. This step is required: it is where you sit the Cup. On Saturday 30 January, open sheetsurfer.com/cup and press Start between 7:00 and 7:15 pm IST. You have 45 minutes from then. Format One online round on sheetsurfer.com: 12 tasks in 45 minutes from when you press Start. Rules Work on your own, in one tab. Pasting and copying are switched off, and leaving the tab more than 3 times takes your sitting out of the rankings. One account each. Sittings from a second acc…"
   },
@@ -3190,7 +3290,7 @@
     "competition"
    ],
    "prize": "",
-   "team": "2–4 members",
+   "team": "1–5 members",
    "description": "HackRift is a flagship national-level hackathon organised by Hoollow, built around Cyberpunk × Neo-Brutalism × Competitive Gaming. Open to builders, designers, and gamers across India, HackRift challenges participants to conceptualise and build high-impact Cyberpunk and Neo-Brutalism-style games across a two-stage online-to-offline sprint. Theme & Focus Core Theme: Cyberpunk × Neo-Brutalism × Competitive Gaming What You’ll Build: Original games and interactive experiences combining stark, bold Neo-Brutalist aesthetics with Cyberpunk worlds and competitive gameplay mechanics. Eligibility Eligible Participants: Undergraduate (UG) students, Postgraduate (PG) students, and working professionals. Team Size: 2–4 members. Hackathon Format & Timeline HackRift will be conducted across two rounds (Online → Offline), culminating in an 8-hour on-ground build sprint for the shortlisted teams. Round 1 – Online Submission & Shortlisting Mode: Online Duration: 15 December 2026 – 19 February 2027 Details: Online submission and shortlisting phase. Submission Requirements: PPT, deployed project link, repository link, and demo video. Round 2 – Offline Grand Finale Mode: Offline Date: 25 February 2027…"
   },
   {
@@ -17757,8 +17857,8 @@
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b05df2ab997a_organisation_image-Q8wmxhGXT9665050263atTaNWsqc1.png",
    "posted": "2026-11-24T19:02:49.000Z",
    "start": "2026-11-25T00:30:00.000Z",
-   "end": "2026-12-26T06:30:00.000Z",
-   "deadline": "2026-12-26T06:30:00.000Z",
+   "end": "2027-01-31T06:30:00.000Z",
+   "deadline": "2027-01-31T06:30:00.000Z",
    "organizer": "Elevate Careers India",
    "city": "",
    "state": "",
