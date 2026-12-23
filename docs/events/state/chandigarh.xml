@@ -6,9 +6,22 @@
 <description>Upcoming events in Chandigarh</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/chandigarh.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 23 Dec 2026 10:58:21 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:21:38 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Bring Your Own Agent, Bring Your Own Problem | GDG Jalandhar</title>
+<link>https://techsnap.in/hackathons/bring-your-own-agent-bring-your-own-problem-gdg-jalandhar-121f1a67</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/bring-your-own-agent-bring-your-own-problem-gdg-jalandhar-121f1a67</guid>
+<pubDate>Wed, 23 Dec 2026 19:20:25 GMT</pubDate>
+<dc:creator><![CDATA[GDG Jalandhar]]></dc:creator>
+<category>Hackathons</category>
+<category>Chandigarh</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_geeq4NH" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Chandigarh · You already build with AI agents every day. Now bring yours to the table. Bring Your Own Agent, Bring Your Own Problem is GDG Jalandhar&#39;s year-end meetup for professional developers. It&#39;s a small, hands-on session: 25 developers, one cafe and two hours of building, with no talks. Bring the coding a…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_geeq4NH" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Chandigarh</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> GDG Jalandhar</li></ul><p>You already build with AI agents every day. Now bring yours to the table. Bring Your Own Agent, Bring Your Own Problem is GDG Jalandhar&#39;s year-end meetup for professional developers. It&#39;s a small, hands-on session: 25 developers, one cafe and two hours of building, with no talks. Bring the coding agent or AI tools you already work with, and your laptop. When you arrive, we&#39;ll reveal the challenge. You&#39;ll have two hours to build something that solves it, and then show the room what you made. We won&#39;t tell you the challenge in advance, so there&#39;s no pre-building and no planning ahead.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/bring-your-own-agent-bring-your-own-problem-gdg-jalandhar-121f1a67">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_geeq4NH" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_geeq4NH" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_geeq4NH"/>
+</item>
 <item>
 <title>Skill Boost Jams 2026 : Virtual Masterclass 02- Backend Workshop</title>
 <link>https://techsnap.in/events/skill-boost-jams-2026-virtual-masterclass-02-backend-workshop-53a36001</link>

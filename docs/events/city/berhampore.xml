@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Berhampore</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Berhampore</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/berhampore.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 23 Dec 2026 10:58:21 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:21:38 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>The Future of Web Development: A Hands-On Journey</title>
-<link>https://techsnap.in/events/the-future-of-web-development-a-hands-on-journey-b831c79e</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/the-future-of-web-development-a-hands-on-journey-b831c79e</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:11 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus Government College of Engineering & Textile Technology - Berhampore, India]]></dc:creator>
-<category>Workshops</category>
-<category>Berhampore</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EChHjXD" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 · Berhampore · Hey there! We&#39;re putting together a super cool session called &#39;The Future of Web Development: A Hands-On Journey&#39;, and we want you to be part of it! We&#39;re diving into all the latest trends and tech that&#39;s shaping web development. It&#39;s going to be an awesome deep dive where we&#39;ll check out some cutt…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EChHjXD" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026</li><li><b>📍 Where:</b> Berhampore</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus Government College of Engineering &amp; Textile Technology - Berhampore, India</li></ul><p>Hey there! We&#39;re putting together a super cool session called &#39;The Future of Web Development: A Hands-On Journey&#39;, and we want you to be part of it! We&#39;re diving into all the latest trends and tech that&#39;s shaping web development. It&#39;s going to be an awesome deep dive where we&#39;ll check out some cutting-edge frameworks and innovative strategies that are making waves in web design. We&#39;ll have a hands-on workshop where you can really get into the modern frameworks, design thinking, and new tools that are changing how we build web apps these days.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-future-of-web-development-a-hands-on-journey-b831c79e">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EChHjXD" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EChHjXD" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_EChHjXD"/>
-</item>
+
 </channel>
 </rss>

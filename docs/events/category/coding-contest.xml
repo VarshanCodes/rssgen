@@ -6,9 +6,38 @@
 <description>Upcoming coding contests in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/coding-contest.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 23 Dec 2026 10:58:21 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:21:38 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Workshop: CTF Bootcamp (Web &amp; Crypto Fundamentals)</title>
+<link>https://unstop.com/workshops-webinars/workshop-ctf-bootcamp-web-crypto-fundamentals-lnm-institute-of-information-technology-lnmiit-jaipur-1884316</link>
+<guid isPermaLink="false">unstop:1884316</guid>
+<pubDate>Wed, 23 Dec 2026 13:43:36 GMT</pubDate>
+<dc:creator><![CDATA[LNM Institute of Information Technology (LNMIIT), Jaipur]]></dc:creator>
+<category>Coding Contests</category>
+<category>Workshops</category>
+<category>Jaipur</category>
+<category>Rajasthan</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5634fd55_unnamed.png" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 – 21 Jan 2027 · Jaipur, Rajasthan (online + in person) · New to CTFs? Build your toolkit and get ready to capture your first flags. Introduction A beginner-friendly, hands-on session that prepares participants for CTF 4.O. The speakers walk through how CTF challenges are designed and solve live examples from the most common categories. What You Will Lear…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5634fd55_unnamed.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026 – 21 Jan 2027</li><li><b>📍 Where:</b> Jaipur, Rajasthan (online + in person)</li><li><b>🏷️ Category:</b> Coding Contests, Workshops</li><li><b>🏢 Organizer:</b> LNM Institute of Information Technology (LNMIIT), Jaipur</li><li><b>⏳ Register by:</b> 21 Jan 2027</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>New to CTFs? Build your toolkit and get ready to capture your first flags. Introduction A beginner-friendly, hands-on session that prepares participants for CTF 4.O. The speakers walk through how CTF challenges are designed and solve live examples from the most common categories. What You Will Learn How jeopardy-style CTFs work and how to pick challenges. Web basics: inspecting requests, SQL injection, XSS and broken authentication. Crypto basics: classical ciphers, encoding vs. encryption and common RSA mistakes. Essential tools: Burp Suite, browser dev tools, CyberChef and Python scripting. Requirements Laptop with Python 3 and a modern browser installed. Burp Suite Community Edition (installation guide shared before the session). No prior CTF experience needed. Format Duration: 2 hours (talk + live practice). Mode: On campus, with a livestream for online participants. Contact Ninaad Mathur · [phone on event page] Nitish Matta · [phone on event page]</p><p>Source: Unstop · <a href="https://unstop.com/workshops-webinars/workshop-ctf-bootcamp-web-crypto-fundamentals-lnm-institute-of-information-technology-lnmiit-jaipur-1884316">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5634fd55_unnamed.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5634fd55_unnamed.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5634fd55_unnamed.png"/>
+</item>
+<item>
+<title>LNMHacks 9.0: CTF 4.O</title>
+<link>https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952</link>
+<guid isPermaLink="false">unstop:1883952</guid>
+<pubDate>Wed, 23 Dec 2026 11:57:21 GMT</pubDate>
+<dc:creator><![CDATA[LNM Institute of Information Technology (LNMIIT), Jaipur]]></dc:creator>
+<category>Coding Contests</category>
+<category>Competitions</category>
+<category>Online</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 – 21 Jan 2027 · Online · Hunt the exploit. Capture every flag. A cybersecurity sprint you can play from anywhere in the country. CTF 4.0 is the cybersecurity competition of LNMHacks 9.0, organised by Cipher. It is a jeopardy-style Capture The Flag competition held entirely online, allowing students and security enthusiasts…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026 – 21 Jan 2027</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Coding Contests, Competitions</li><li><b>🏢 Organizer:</b> LNM Institute of Information Technology (LNMIIT), Jaipur</li><li><b>⏳ Register by:</b> 21 Jan 2027</li><li><b>👥 Team:</b> 1–4 members</li></ul><p>Hunt the exploit. Capture every flag. A cybersecurity sprint you can play from anywhere in the country. CTF 4.0 is the cybersecurity competition of LNMHacks 9.0, organised by Cipher. It is a jeopardy-style Capture The Flag competition held entirely online, allowing students and security enthusiasts from across India to compete without travelling. More than 700 hackers and security researchers competed in the last edition, and this year&#39;s challenges are bigger and sharper. Event Details Team Size: 1–4 members (solo or squad). Start Date: 22 January 2027, 6:00 PM IST. End Date: 24 January 2027, 6:00 AM IST (time to be confirmed). Mode: Online. Platform: Platform link and credentials will be shared with registered teams. Guidelines Teams of 1–4 members can participate; solo players are welcome. Each team must register once and play from a single team account on the CTF platform. A stable internet connection and a personal laptop are required. Participants may use any tools, scripts, and public documentation, but must not share flags or hints with other teams. Format &amp; Objective Type: Jeopardy-style CTF with challenges across multiple categories. Duration: To be confirmed. Categories:…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png"/>
+</item>
 <item>
 <title>YSecCyber Beginner CTF — 20 Challenges, One Night</title>
 <link>https://techsnap.in/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-a5342f28</link>
@@ -22,18 +51,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797860927.png" alt="" style="max-width:100%;height:auto"><br>24 Dec 2026 – 25 Dec 2026 · Online · YSecCyber Beginner CTF — 20 Challenges, One Night is an online event. Find details and register through Techsnap.]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797860927.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 24 Dec 2026 – 25 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Hackathons, Coding Contests</li></ul><p>YSecCyber Beginner CTF — 20 Challenges, One Night is an online event. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-a5342f28">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797860927.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797860927.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797860927.png"/>
-</item>
-<item>
-<title>TLE &amp; CHILL</title>
-<link>https://techsnap.in/events/tle-chill-f85b2356</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/tle-chill-f85b2356</guid>
-<pubDate>Tue, 22 Dec 2026 19:39:45 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Coding Contests</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/aq/d2cdac65-3b99-49bb-9d9c-8303e5161f3b.png" alt="" style="max-width:100%;height:auto"><br>23 Dec 2026 · Not given · TLE &amp; CHILL – Beat the Clock. Break the Limit. Keep Your Cool! Get ready for a six-hour offline competitive programming showdown hosted by Google Developers Group on Campus – AEC. Inspired by the ICPC tradition, challenge yourself with 6 coding problems ranging from Basic to Advanced, test your pro…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/aq/d2cdac65-3b99-49bb-9d9c-8303e5161f3b.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Coding Contests</li></ul><p>TLE &amp; CHILL – Beat the Clock. Break the Limit. Keep Your Cool! Get ready for a six-hour offline competitive programming showdown hosted by Google Developers Group on Campus – AEC. Inspired by the ICPC tradition, challenge yourself with 6 coding problems ranging from Basic to Advanced, test your problem-solving skills, and compete with fellow coders on Codeforces. 🏆 Exciting prizes and medals for the Top 3 participants!📜 Official hard-copy participation certificates for all participants.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/tle-chill-f85b2356">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/aq/d2cdac65-3b99-49bb-9d9c-8303e5161f3b.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/aq/d2cdac65-3b99-49bb-9d9c-8303e5161f3b.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/aq/d2cdac65-3b99-49bb-9d9c-8303e5161f3b.png"/>
 </item>
 <item>
 <title>YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool</title>
