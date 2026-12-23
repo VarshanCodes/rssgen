@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Howrah</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Howrah</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/howrah.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 23 Dec 2026 01:48:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:58:21 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>An Online Expert Session on Agentic AI</title>
-<link>https://techsnap.in/events/an-online-expert-session-on-agentic-ai-8c08a870</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/an-online-expert-session-on-agentic-ai-8c08a870</guid>
-<pubDate>Tue, 22 Dec 2026 01:02:11 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus MCKV Institute of Engineering - Howrah, India]]></dc:creator>
-<category>Other Events</category>
-<category>Howrah</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VxLFkxy" alt="" style="max-width:100%;height:auto"><br>22 Dec 2026 · Howrah · An Online Expert Session on Agentic AI Join Google Developer Groups on Campus MCKV Institute of Engineering in collaboration with MCKV Institute of Engineering for An Online Expert Session on Agentic AI on 22 December 2026. This virtual session explores how autonomous AI agents plan, reason, use to…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VxLFkxy" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 22 Dec 2026</li><li><b>📍 Where:</b> Howrah</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus MCKV Institute of Engineering - Howrah, India</li></ul><p>An Online Expert Session on Agentic AI Join Google Developer Groups on Campus MCKV Institute of Engineering in collaboration with MCKV Institute of Engineering for An Online Expert Session on Agentic AI on 22 December 2026. This virtual session explores how autonomous AI agents plan, reason, use tools, and collaborate across real-world software and mobile workflows. Attendees will gain practical insights into moving beyond single-prompt models toward reliable agentic architectures, design trade-offs, and industry applications.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/an-online-expert-session-on-agentic-ai-8c08a870">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VxLFkxy" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VxLFkxy" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VxLFkxy"/>
-</item>
+
 </channel>
 </rss>

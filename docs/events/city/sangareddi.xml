@@ -6,9 +6,23 @@
 <description>Upcoming events in Sangareddi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/sangareddi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 23 Dec 2026 01:48:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:58:21 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>AI/ML in Biotechnology</title>
+<link>https://unstop.com/workshops-webinars/aiml-in-biotechnology-iit-hyderabad-1869916</link>
+<guid isPermaLink="false">unstop:1869916</guid>
+<pubDate>Wed, 23 Dec 2026 07:58:24 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology (IIT), Hyderabad]]></dc:creator>
+<category>Workshops</category>
+<category>Sangareddi</category>
+<category>Telangana</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ab29f506bb4d_vertical_black.png" alt="" style="max-width:100%;height:auto"><br>18 Dec 2026 – 29 Jan 2027 · Sangareddi, Telangana · Organised by Elan &amp; nVision, a student body of IIT Hyderabad, this workshop introduces students and enthusiasts to the fundamentals of AI and Machine Learning in biotechnology, covering ML basics, biological data, protein structure prediction, drug discovery, genomics, and generative models for bio…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ab29f506bb4d_vertical_black.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 18 Dec 2026 – 29 Jan 2027</li><li><b>📍 Where:</b> Sangareddi, Telangana</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Indian Institute of Technology (IIT), Hyderabad</li><li><b>⏳ Register by:</b> 29 Jan 2027</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>Organised by Elan &amp; nVision, a student body of IIT Hyderabad, this workshop introduces students and enthusiasts to the fundamentals of AI and Machine Learning in biotechnology, covering ML basics, biological data, protein structure prediction, drug discovery, genomics, and generative models for biology. Through engaging lectures and hands-on sessions, participants will explore how AI/ML models can analyse biological data, predict molecular properties, accelerate drug discovery, and support new research in the life sciences. What You Will Learn Understand the fundamentals of Machine Learning, Deep Learning, and Generative AI as applied to biology. Learn how to work with biological data such as DNA/RNA sequences, protein structures, and omics datasets. Explore AI-driven protein structure prediction, drug discovery, and genomics. Gain hands-on experience building and training ML models on real biological datasets. Explore applications in healthcare, diagnostics, synthetic biology, and biomedical research. Who Should Attend? Students interested in AI/ML, biotechnology, bioinformatics, and computational biology. Biologists, developers, researchers, and technology enthusiasts. Anyone in…</p><p>Source: Unstop · <a href="https://unstop.com/workshops-webinars/aiml-in-biotechnology-iit-hyderabad-1869916">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ab29f506bb4d_vertical_black.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ab29f506bb4d_vertical_black.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ab29f506bb4d_vertical_black.png"/>
+</item>
 <item>
 <title>Fixed Wing Fighter Aircraft Design: A Hands-On Deep Dive Into Sizing, Modelling,  Simulation and Fly Demo</title>
 <link>https://unstop.com/workshops-webinars/fixed-wing-fighter-aircraft-design-a-hands-on-deep-dive-into-sizing-modelling-simulation-and-fly-demo-1870809</link>
