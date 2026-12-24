@@ -6,9 +6,21 @@
 <description>Upcoming other events in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/other.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 23 Dec 2026 19:21:38 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:57:38 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>GDG Kickoff: Intro to GDG on Campus BITS</title>
+<link>https://techsnap.in/events/gdg-kickoff-intro-to-gdg-on-campus-bits-db880e30</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/gdg-kickoff-intro-to-gdg-on-campus-bits-db880e30</guid>
+<pubDate>Thu, 24 Dec 2026 01:57:19 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Bhaskar Institute of Technology and Science - Rayachoty, India]]></dc:creator>
+<category>Other Events</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_6jno2ER" alt="" style="max-width:100%;height:auto"><br>24 Dec 2026 · Not given · Join us for the inaugural GDG event at Bhaskar Institute of Technology and Science, where we introduce GDG on Campus BITS! Discover how you can be part of a global community of developers and tech enthusiasts. Dive into an overview of our mission, upcoming activities, and how you can contribute to…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_6jno2ER" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 24 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Bhaskar Institute of Technology and Science - Rayachoty, India</li></ul><p>Join us for the inaugural GDG event at Bhaskar Institute of Technology and Science, where we introduce GDG on Campus BITS! Discover how you can be part of a global community of developers and tech enthusiasts. Dive into an overview of our mission, upcoming activities, and how you can contribute to driving innovation on campus. Don’t miss this opportunity to connect, learn, and shape the future with us. Let&#39;s make a difference together! RSVP now to secure your spot.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/gdg-kickoff-intro-to-gdg-on-campus-bits-db880e30">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_6jno2ER" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_6jno2ER" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_6jno2ER"/>
+</item>
 <item>
 <title>Role of an Architect in the Coming Age of AI</title>
 <link>https://techsnap.in/events/role-of-an-architect-in-the-coming-age-of-ai-3a0dd95a</link>

@@ -1,7 +1,92 @@
 {
- "updated": "2026-12-23T19:20:25.057Z",
- "count": 912,
+ "updated": "2026-12-24T01:57:19.678Z",
+ "count": 915,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/ethchiangmai-longevity-hackathon-2026-72e7a1c7",
+   "source": "TechSnap",
+   "title": "ETHChiangmai & Longevity Hackathon 2026",
+   "link": "https://techsnap.in/hackathons/ethchiangmai-longevity-hackathon-2026-72e7a1c7",
+   "image": "https://assets.devfolio.co/hackathons/cf5fb5645ec44de88ee455be936825da/assets/cover/807.png",
+   "posted": "2026-12-24T01:57:19.678Z",
+   "start": "2026-12-26T01:00:00.000Z",
+   "end": "2026-12-27T01:00:00.000Z",
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/gdg-kickoff-intro-to-gdg-on-campus-bits-db880e30",
+   "source": "TechSnap",
+   "title": "GDG Kickoff: Intro to GDG on Campus BITS",
+   "link": "https://techsnap.in/events/gdg-kickoff-intro-to-gdg-on-campus-bits-db880e30",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_6jno2ER",
+   "posted": "2026-12-24T01:57:19.678Z",
+   "start": "2026-12-24T05:30:00.000Z",
+   "end": null,
+   "organizer": "GDG on Campus Bhaskar Institute of Technology and Science - Rayachoty, India",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Join us for the inaugural GDG event at Bhaskar Institute of Technology and Science, where we introduce GDG on Campus BITS! Discover how you can be part of a global community of developers and tech enthusiasts. Dive into an overview of our mission, upcoming activities, and how you can contribute to driving innovation on campus. Don’t miss this opportunity to connect, learn, and shape the future with us. Let's make a difference together! RSVP now to secure your spot."
+  },
+  {
+   "id": "unstop:1880162",
+   "source": "Unstop",
+   "title": "Neural Finesse: The AI Debate Competition | Neural Nexus'27",
+   "link": "https://unstop.com/competitions/neural-finesse-the-ai-debate-competition-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-1880162",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2c1f573c5c7_finesse.png",
+   "posted": "2026-12-23T19:42:48.000Z",
+   "start": "2026-12-23T18:30:00.000Z",
+   "end": "2026-12-31T19:22:00.000Z",
+   "deadline": "2026-12-31T18:30:00.000Z",
+   "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+   "city": "Navi Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition",
+    "cultural"
+   ],
+   "prize": "₹15,000",
+   "team": "2–4 members",
+   "description": "Neural Finesse is an AI-centric debate competition that will bring together participants to explore and discuss contemporary issues surrounding Artificial Intelligence. Centred around the evolving impact, applications, and implications of AI, the competition will challenge participants to examine diverse perspectives, question existing viewpoints, and develop well-supported arguments. It will provide a platform to demonstrate critical thinking, research, logical reasoning, and effective communication while engaging with some of the most relevant discussions shaping the future of Artificial Intelligence. Event Flow: Screening Round: A total of 10 teams will be shortlisted based on the resumes submitted during the screening round. Topic Announcement & Preparation: The debate topic will be announced on the spot. Teams will be assigned either the Proposition or Opposition stance and provided with 30 minutes to research the topic, formulate arguments, and prepare their opening statements. Opening Statements: Teams from both sides will present their opening arguments alternately, with each team receiving 2 minutes to establish its stance and key arguments. Rebuttal & Cross-Questioning:…"
+  },
+  {
+   "id": "unstop:1880129",
+   "source": "Unstop",
+   "title": "Neural Téchne: The AI Poster and Video Competition | Neural Nexus'27",
+   "link": "https://unstop.com/competitions/neural-techne-the-ai-poster-and-video-competition-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ra-1880129",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2c1d071f9e1_techne.png",
+   "posted": "2026-12-23T19:37:40.000Z",
+   "start": "2026-12-23T18:30:00.000Z",
+   "end": "2027-01-01T18:30:00.000Z",
+   "deadline": "2027-01-01T18:30:00.000Z",
+   "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹15,000",
+   "team": "1–1 members",
+   "description": "Neural Téchne is a Generative AI-based creative competition where participants will create original posters or videos based on themes or creative briefs provided by the organisers. Participants will leverage AI-powered tools to explore creative design, visual storytelling, and content generation, transforming their ideas into compelling visual creations. The competition will feature two categories: Poster Design and Video Creation, allowing participants to demonstrate their creativity and effective utilisation of Generative AI. Both categories will be conducted and evaluated independently, with separate evaluation criteria, scoring, and prizes. The competition will provide a platform to showcase creative thinking, visual communication, and the practical application of Generative AI in digital content creation. Event Flow: Registration & Track Selection: Participants will register for the competition and select their preferred category: Poster Design, Video Creation, or both. Submission Window: Once the themes are revealed, the submission window will open. Participants can create their entries based on the announced themes and submit their work through the designated submission pla…"
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/hackthefuture-hackathon-4a8f20a7",
    "source": "TechSnap",
@@ -546,8 +631,8 @@
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2c0adbdd6bf_",
    "posted": "2026-12-23T17:08:15.000Z",
    "start": "2026-12-23T17:00:00.000Z",
-   "end": "2027-01-24T07:00:00.000Z",
-   "deadline": "2027-01-24T07:00:00.000Z",
+   "end": "2027-01-24T07:20:00.000Z",
+   "deadline": "2027-01-24T07:20:00.000Z",
    "organizer": "Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur",
    "city": "",
    "state": "",
@@ -559,6 +644,28 @@
    "prize": "",
    "team": "1–1 members",
    "description": "BRAILLE CODE About: BRAILLE CODE is a competitive programming event that challenges participants to decode problems, think critically, and transform logical ideas into efficient solutions. Through a series of intellectually stimulating challenges, participants will test their aptitude, programming fundamentals, and computational thinking. Competition Format: ROUND 1: Aptitude & Programming Fundamentals The first round of Braille Code is designed to assess participant's analytical abilities, quantitative aptitude and foundational programming knowledge. This round challenges participants to demonstrate their problem-solving skills, computational thinking, and understanding of fundamental computer science concepts. Participants will be evaluated on the following areas: - Fundamental Coding Concepts - Programming Logic - Programming Languages - Core Computer Science Fundamentals Duration: 30 Minutes No. of Questions: 25 Qualification Criteria: Only the top-performing participants will advance to Round 2. ROUND 2: Qualifying participants will take part in 2nd round, This will be the blindfold challenge. Eligibility: Open to students from all academic years. Registration is completely f…"
+  },
+  {
+   "id": "unstop:1885260",
+   "source": "Unstop",
+   "title": "Brain & Brawn -TechSrijan'27",
+   "link": "https://unstop.com/quiz/brain-brawn-techsrijan27-mmmut-gorakhpur-1885260",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2c1de2a8d9d_",
+   "posted": "2026-12-23T16:40:21.000Z",
+   "start": "2026-12-23T16:30:00.000Z",
+   "end": "2026-12-24T07:30:00.000Z",
+   "deadline": "2026-12-24T06:45:00.000Z",
+   "organizer": "Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "BRAINS AND BRAWN \"Somewhere, something incredible is waiting to be known.\" – Carl Sagan Get ready for BRAINS AND BRAWN, an exciting adventure at TECHSRIJAN'27, organized by IEEE STB MMMUT. The event challenges participants to test their intelligence, observation skills, logical reasoning, teamwork, and problem-solving abilities through a series of mind-bending puzzles, hidden symbols, coded messages, and unexpected twists. Participants must work together, connect seemingly unrelated pieces of information, uncover hidden meanings, and overcome challenging obstacles to solve the mystery. Eligibility The competition is open to students pursuing undergraduate and postgraduate courses. Participants must register within the specified registration period. Participants must carry their valid college ID cards during the event. Team size and inter-college participation will be as per the guidelines announced by the organizers. Students from different branches and specializations may participate, subject to the organizers' approval. Competition Format The competition will consist of multiple rounds designed to test participants' intelligence, logical reasoning, observation, analytical thinki…"
   },
   {
    "id": "unstop:1884882",
@@ -3045,29 +3152,6 @@
    "prize": "",
    "team": "1–4 members",
    "description": "GramBasket is an early-stage local e-commerce startup with a vision to empower local retailers, grocery stores, and independent sellers by bringing their businesses online. We aim to build a digital platform that connects local sellers with customers, making it easier for people to discover and purchase products from nearby businesses. However, building an e-commerce platform is only one part of the journey. The real challenge is building a sustainable business, onboarding local sellers, acquiring customers, generating consistent orders, and creating a business model that can grow over time. This is where we need your ideas. The Challenge: Imagine you are part of the founding strategy team at GramBasket. Your responsibility is to develop a practical business strategy that can help GramBasket establish itself in the local market, attract sellers and customers, generate revenue, and become financially sustainable. We are not looking for theoretical business plans. We want practical, realistic, and implementable solutions. Key Problems to Solve: Seller Acquisition & Store Onboarding How can GramBasket convince local retailers and shop owners to join our platform? How can we onboard 1…"
-  },
-  {
-   "id": "unstop:1880909",
-   "source": "Unstop",
-   "title": "Playwright Automation Testing with JavaScript & TypeScript | Live Webinar",
-   "link": "https://unstop.com/workshops-webinars/playwright-automation-testing-with-javascript-typescript-live-webinar-quality-thought-info-systems-1880909",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a0ff4b9e45_qt_logo-removebg-preview.png",
-   "posted": "2026-12-22T06:45:10.000Z",
-   "start": "2026-12-22T06:00:00.000Z",
-   "end": "2026-12-23T01:29:00.000Z",
-   "deadline": "2026-12-23T01:29:00.000Z",
-   "organizer": "Quality Thought Info Systems",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "workshop",
-    "webinar"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Are you interested in building a career in software testing and automation? Do you want to understand how modern organizations automate web application testing and improve software quality? As businesses increasingly depend on web applications and digital platforms, software testing plays an important role in delivering reliable user experiences. Traditional manual testing is useful for validating application functionality, but automation testing helps teams execute repetitive test scenarios efficiently, improve test coverage and identify defects during the software development lifecycle. Playwright is a modern browser automation framework used for end-to-end testing of web applications. It supports browser automation, cross-browser testing, web element interactions, assertions and automated test execution. Combined with JavaScript and TypeScript, Playwright provides a practical foundation for developing maintainable automation test scripts. Quality Thought invites students, freshers, graduates, job seekers, manual testers, QA engineers, automation testers and working professionals to attend an educational webinar on Playwright Automation Testing with JavaScript and TypeScript. Th…"
   },
   {
    "id": "unstop:1878358",
@@ -15236,29 +15320,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "About Cloud Quest: World's Biggest Cloud Quiz Cloud Quest is a flagship cloud computing quiz powered by Cloud Junction (India's Largest Cloud Community) and organized by the Cloud Junction Campus Leader. Built for cloud enthusiasts, developers, and tech learners across campuses, this quiz puts your knowledge of cloud fundamentals, architecture, DevOps, and real-world cloud services to the test. Whether you are just starting your cloud journey or already building scalable systems, Cloud Quest is your chance to compete at scale, benchmark your skills, and connect with a thriving nationwide tech community. Eligibility Open to all college/university students (Undergraduate & Postgraduate) across all streams and branches. Tech enthusiasts, aspiring cloud engineers, and working professionals interested in cloud technologies are also welcome to participate. Participation Type: Individual. Quiz Format & Guidelines Mode: Online (hosted on Unstop) Topics Covered: Cloud Computing Fundamentals, Major Cloud Platforms (GCP, AWS, Azure), Cloud Architecture, Networking, Security, and DevOps basics. Total Questions: 15 MCQs Duration: 20 Minutes Scoring: Each correct answer carries +1 mark. There i…"
-  },
-  {
-   "id": "unstop:1847406",
-   "source": "Unstop",
-   "title": "Cyber Security Free Webinar - How to start and tricks to crack interview easily",
-   "link": "https://unstop.com/workshops-webinars/cyber-security-free-webinar-job-oriented-program-quality-thought-1847406",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1639ec8f22e_qt_logo.webp",
-   "posted": "2026-12-07T19:32:40.000Z",
-   "start": "2026-12-07T05:30:00.000Z",
-   "end": "2026-12-23T00:30:00.000Z",
-   "deadline": "2026-12-23T00:30:00.000Z",
-   "organizer": "quality thought",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "workshop",
-    "webinar"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Explore the exciting world of Cyber security with Quality Thought Software. Join our exclusive Cyber sercutity Free webinar and discover how Cyber security is transforming the IT industry. Learn about AI technologies, practical applications, and the skills needed to build a successful career in the evolving technology landscape. Whether you are a student, graduate, developer, software tester, or working professional, this session is a great opportunity to explore Cyber security with AI. What You Can Explore: Work with Real SOC centre Introduction to Cyber security Understanding AI tools and applications Cyber security fundamentals to adavance level Real-world cyber security use cases Career opportunities in cyber security Date: December 9th,12th & 19th, 2026 Session: Free Webinar ️Entry: Free – Reserve Your Slot Contact: [phone on event page] Organized by: Quality Thought Software Take your first step towards an AI-powered career!"
   },
   {
    "id": "unstop:1848645",
