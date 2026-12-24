@@ -6,9 +6,23 @@
 <description>Upcoming events in Lucknow</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/lucknow.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 24 Dec 2026 10:57:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:17:17 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>December 2026 Meetup</title>
+<link>https://techsnap.in/events/december-2026-meetup-0f895287</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/december-2026-meetup-0f895287</guid>
+<pubDate>Thu, 24 Dec 2026 19:16:11 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Meetups</category>
+<category>Lucknow</category>
+<category>Uttar Pradesh</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://og.fossunited.org/gen/events_new?event_name=December+2026+Meetup&amp;event_date=26+December+2026&amp;event_type=Meet+Up&amp;event_chapter=LUCKNOW&amp;event_location=None" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Lucknow, Uttar Pradesh · December 2026 Meetup is being organized on Saturday, 26 December 2026 by LUCKNOW Community. Come and learn about FOSS. Meet like-minded people who are interested in and working with FOSS.]]></description>
+<content:encoded><![CDATA[<p><img src="https://og.fossunited.org/gen/events_new?event_name=December+2026+Meetup&amp;event_date=26+December+2026&amp;event_type=Meet+Up&amp;event_chapter=LUCKNOW&amp;event_location=None" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Lucknow, Uttar Pradesh</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>December 2026 Meetup is being organized on Saturday, 26 December 2026 by LUCKNOW Community. Come and learn about FOSS. Meet like-minded people who are interested in and working with FOSS.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/december-2026-meetup-0f895287">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://og.fossunited.org/gen/events_new?event_name=December+2026+Meetup&amp;event_date=26+December+2026&amp;event_type=Meet+Up&amp;event_chapter=LUCKNOW&amp;event_location=None" length="0" type="image/jpeg"/><media:content url="https://og.fossunited.org/gen/events_new?event_name=December+2026+Meetup&amp;event_date=26+December+2026&amp;event_type=Meet+Up&amp;event_chapter=LUCKNOW&amp;event_location=None" medium="image" type="image/jpeg"/><media:thumbnail url="https://og.fossunited.org/gen/events_new?event_name=December+2026+Meetup&amp;event_date=26+December+2026&amp;event_type=Meet+Up&amp;event_chapter=LUCKNOW&amp;event_location=None"/>
+</item>
 <item>
 <title>Samadhan 1.0: Academic Case Competition, IIM L</title>
 <link>https://unstop.com/competitions/samadhan-10-indian-institute-of-management-lucknow-1881397</link>

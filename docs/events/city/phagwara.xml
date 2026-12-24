@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Phagwara</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Phagwara</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/phagwara.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Thu, 24 Dec 2026 19:17:17 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Kickoff Workshop: Building Your First Web App Using AI Studio</title>
+<link>https://techsnap.in/events/kickoff-workshop-building-your-first-web-app-using-ai-studio-f3f22f2d</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/kickoff-workshop-building-your-first-web-app-using-ai-studio-f3f22f2d</guid>
+<pubDate>Thu, 24 Dec 2026 19:16:11 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Lovely Professional University - Phagwara, India]]></dc:creator>
+<category>Workshops</category>
+<category>Phagwara</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_LevyzyW" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Phagwara · Ready to turn your idea into a working web application? Join GDG on Campus for a beginner-friendly, hands-on workshop where you&#39;ll explore how AI can simplify the web development process. Using Google AI Studio, you&#39;ll learn how to turn natural-language prompts into application ideas, generate and…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_LevyzyW" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Phagwara</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus Lovely Professional University - Phagwara, India</li></ul><p>Ready to turn your idea into a working web application? Join GDG on Campus for a beginner-friendly, hands-on workshop where you&#39;ll explore how AI can simplify the web development process. Using Google AI Studio, you&#39;ll learn how to turn natural-language prompts into application ideas, generate and refine code, and build your first web app with AI assistance. Whether you&#39;re completely new to web development or already have some coding experience, this workshop will help you understand how AI-powered tools can accelerate the way you build.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/kickoff-workshop-building-your-first-web-app-using-ai-studio-f3f22f2d">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_LevyzyW" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_LevyzyW" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_LevyzyW"/>
+</item>
+</channel>
+</rss>
