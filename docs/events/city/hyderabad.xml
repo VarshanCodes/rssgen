@@ -6,9 +6,23 @@
 <description>Upcoming events in Hyderabad</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/hyderabad.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 24 Dec 2026 19:17:17 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:54:16 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>eChai Startup Demo Day in Hyderabad</title>
+<link>https://techsnap.in/events/echai-startup-demo-day-in-hyderabad-7bd1de9f</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/echai-startup-demo-day-in-hyderabad-7bd1de9f</guid>
+<pubDate>Fri, 25 Dec 2026 01:53:35 GMT</pubDate>
+<dc:creator><![CDATA[eChai Ventures]]></dc:creator>
+<category>Other Events</category>
+<category>Hyderabad</category>
+<category>Telangana</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Hyderabad, Telangana · Where founders show what they are building. eChai Startup Demo Days happen every month, bringing together early-stage founders who are actively building. We usually start with quick introductions so everyone knows who is around. After that, a few selected founders come up, one at a time, to walk ev…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> eChai Ventures</li></ul><p>Where founders show what they are building. eChai Startup Demo Days happen every month, bringing together early-stage founders who are actively building. We usually start with quick introductions so everyone knows who is around. After that, a few selected founders come up, one at a time, to walk everyone through what they are building, with their website or live product open on the screen. Each gets a few minutes, followed by questions and feedback from the group. How many come up just depends on the turnout and how the conversation is flowing, so it never feels rushed.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/echai-startup-demo-day-in-hyderabad-7bd1de9f">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85"/>
+</item>
 <item>
 <title>YUTLI FOUNDERS CONNECT</title>
 <link>https://techsnap.in/events/yutli-founders-connect-fe3ed357</link>

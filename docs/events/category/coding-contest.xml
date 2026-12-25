@@ -6,9 +6,22 @@
 <description>Upcoming coding contests in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/coding-contest.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 24 Dec 2026 19:17:17 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:54:16 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Bypass CTF</title>
+<link>https://techsnap.in/hackathons/bypass-ctf-f87caaba</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/bypass-ctf-f87caaba</guid>
+<pubDate>Fri, 25 Dec 2026 01:53:35 GMT</pubDate>
+<dc:creator><![CDATA[Army Institute of Technology (AIT), Pune]]></dc:creator>
+<category>Hackathons</category>
+<category>Coding Contests</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1844ce062d7_bypass-ctf.png" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 – 24 Jan 2027 · (online + in person) · Bypass CTF is a hybrid event organised by Army Institute of Technology (AIT), Pune in Pune. Find details and register through Techsnap.]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1844ce062d7_bypass-ctf.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026 – 24 Jan 2027</li><li><b>📍 Where:</b> (online + in person)</li><li><b>🏷️ Category:</b> Hackathons, Coding Contests</li><li><b>🏢 Organizer:</b> Army Institute of Technology (AIT), Pune</li></ul><p>Bypass CTF is a hybrid event organised by Army Institute of Technology (AIT), Pune in Pune. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/bypass-ctf-f87caaba">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1844ce062d7_bypass-ctf.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1844ce062d7_bypass-ctf.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1844ce062d7_bypass-ctf.png"/>
+</item>
 <item>
 <title>HACKxCRAFT – A House-Based Coding Challenge</title>
 <link>https://techsnap.in/hackathons/hackxcraft-a-house-based-coding-challenge-c1af896f</link>
@@ -262,21 +275,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17d86bc4bf8_rv.jpg" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 – 30 Jan 2027 · Online · A case has landed on our desk, and we need detectives. Google Developer Groups On Campus RVCE presents Sherlock&#39;D, a mystery-themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Break encrypted messages, dig through su…]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17d86bc4bf8_rv.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026 – 30 Jan 2027</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Hackathons, Coding Contests</li><li><b>🏢 Organizer:</b> R.V. College of Engineering (RVCE), Bangalore</li><li><b>⏳ Register by:</b> 18 Dec 2026</li><li><b>👥 Team:</b> 1–3 members</li></ul><p>A case has landed on our desk, and we need detectives. Google Developer Groups On Campus RVCE presents Sherlock&#39;D, a mystery-themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Break encrypted messages, dig through suspicious files, trace digital footprints across the web, and pull apart binaries to see what they&#39;re hiding. Bring your team, trust your instincts, and follow the trail wherever it leads. The clues are all there; you just have to find them. Event Structure: Sherlock&#39;D will be conducted in two rounds: Round 1 – Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST Mode: Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Note: Round 2 Teams which get qualifed will have to pay ₹ 400 as a registration fee. Eligibility &amp; Registration Guidelines: Target Audience: Anyone interested in cybersecurity and CTFs. Inter-College Teams: Allowed. Inter-Specialization Teams: Allowed; participa…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17d86bc4bf8_rv.jpg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17d86bc4bf8_rv.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17d86bc4bf8_rv.jpg"/>
-</item>
-<item>
-<title>Bypass CTF</title>
-<link>https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647</link>
-<guid isPermaLink="false">unstop:1850647</guid>
-<pubDate>Tue, 08 Dec 2026 19:03:42 GMT</pubDate>
-<dc:creator><![CDATA[Army Institute of Technology (AIT), Pune]]></dc:creator>
-<category>Hackathons</category>
-<category>Coding Contests</category>
-<category>Pune</category>
-<category>Maharashtra</category>
-<category>Unstop</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png" alt="" style="max-width:100%;height:auto"><br>8 Dec 2026 – 25 Dec 2026 · Pune, Maharashtra (online + in person) · BYPASS CTF 2026–27 is a national-level Capture The Flag (CTF) competition designed to challenge and identify India&#39;s brightest cybersecurity minds. The event brings together passionate students who love solving complex puzzles, breaking barriers, and defending systems. Organized by a dedicated team…]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Dec 2026 – 25 Dec 2026</li><li><b>📍 Where:</b> Pune, Maharashtra (online + in person)</li><li><b>🏷️ Category:</b> Hackathons, Coding Contests</li><li><b>🏢 Organizer:</b> Army Institute of Technology (AIT), Pune</li><li><b>⏳ Register by:</b> 25 Dec 2026</li><li><b>🏆 Prizes:</b> ₹2,50,000</li><li><b>👥 Team:</b> 1–2 members</li></ul><p>BYPASS CTF 2026–27 is a national-level Capture The Flag (CTF) competition designed to challenge and identify India&#39;s brightest cybersecurity minds. The event brings together passionate students who love solving complex puzzles, breaking barriers, and defending systems. Organized by a dedicated team of security enthusiasts, BYPASS CTF aims to inspire curiosity, collaboration, and innovation among the next generation of ethical hackers. Event Overview: The competition will be conducted in two rounds — an online qualifier followed by an onsite grand finale. Round 1: Online Qualifier: Duration: 36 hours (non-stop CTF) Dates: 26–27 December 2026 Mode: Online (accessible worldwide) Eligibility: open to all Team Size: individual participation or teams of up to 2 members Format: Jeopardy-style CTF with multiple challenge categories Domains Covered: Web Exploitation Steganography Digital Forensics Reverse Engineering OSINT (Open-Source Intelligence) Cryptography Miscellaneous Challenges Top 30 teams from the online leaderboard will qualify for the onsite finals. Round 2: Onsite Grand Finale: Dates: 23–24 January 2027 Venue: Army Institute of Technology, Pune Duration: 2 days Format: Live,…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png"/>
 </item>
 <item>
 <title>CyberSlayer CTF 2027</title>

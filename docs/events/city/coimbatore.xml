@@ -6,9 +6,23 @@
 <description>Upcoming events in Coimbatore</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/coimbatore.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 24 Dec 2026 19:17:17 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:54:16 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>🎄 TechXmas 2026 – Round 2 | GDGoC KCE</title>
+<link>https://techsnap.in/events/techxmas-2026-round-2-gdgoc-kce-890397bc</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/techxmas-2026-round-2-gdgoc-kce-890397bc</guid>
+<pubDate>Fri, 25 Dec 2026 01:53:35 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Karpagam College of Engineering - Coimbatore, India]]></dc:creator>
+<category>Competitions</category>
+<category>Coimbatore</category>
+<category>Tamil Nadu</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ed2eqzi" alt="" style="max-width:100%;height:auto"><br>25 Dec 2026 · Coimbatore, Tamil Nadu · The annual Christmas challenge is underway! With the conclusion of the initial round, we invite you to elevate your competitive spirit in TechXmas 2026 – Round 2, presented by Google Developer Groups on Campus at Karpagam College of Engineering. Participants will be expected to showcase their promp…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ed2eqzi" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 25 Dec 2026</li><li><b>📍 Where:</b> Coimbatore, Tamil Nadu</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> GDG on Campus Karpagam College of Engineering - Coimbatore, India</li></ul><p>The annual Christmas challenge is underway! With the conclusion of the initial round, we invite you to elevate your competitive spirit in TechXmas 2026 – Round 2, presented by Google Developer Groups on Campus at Karpagam College of Engineering. Participants will be expected to showcase their prompting skills in creating creative images using Gemini nano banana.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/techxmas-2026-round-2-gdgoc-kce-890397bc">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ed2eqzi" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ed2eqzi" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ed2eqzi"/>
+</item>
 <item>
 <title>Algo15 – 24-Hour SDG Challenge (Software Edition)</title>
 <link>https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198</link>

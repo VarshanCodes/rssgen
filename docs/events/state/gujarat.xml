@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 24 Dec 2026 19:17:17 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:54:16 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>A Very Merry Christmas at Hogwarts! 🪄</title>
+<link>https://techsnap.in/events/a-very-merry-christmas-at-hogwarts-3ed38be4</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/a-very-merry-christmas-at-hogwarts-3ed38be4</guid>
+<pubDate>Fri, 25 Dec 2026 01:53:35 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus L.D. College of Engineering - Ahmedabad, India]]></dc:creator>
+<category>Other Events</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_L2crcMk" alt="" style="max-width:100%;height:auto"><br>25 Dec 2026 · Ahmedabad, Gujarat · Dear witches, wizards, and fellow Muggles, Join us as the Great Hall at GDGoC opens its doors to all for an enchanting evening filled with festive cheer and magical surprises! 🎉 This Christmas, immerse yourself in the world of witchcraft and wizardry with our virtual Hogwarts experience. Participa…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_L2crcMk" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 25 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus L.D. College of Engineering - Ahmedabad, India</li></ul><p>Dear witches, wizards, and fellow Muggles, Join us as the Great Hall at GDGoC opens its doors to all for an enchanting evening filled with festive cheer and magical surprises! 🎉 This Christmas, immerse yourself in the world of witchcraft and wizardry with our virtual Hogwarts experience. Participate in the Sorting Ceremony, test your Harry Potter knowledge to win points for your house, and create a &quot;2027 Vision Board&quot; to bring a little magic into your future! 🌟 🧙‍♂️ Dress in Christmas colors (red, green, or yellow) or showcase your favorite Harry Potter-inspired attire for an extra touch</p><p>Source: TechSnap · <a href="https://techsnap.in/events/a-very-merry-christmas-at-hogwarts-3ed38be4">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_L2crcMk" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_L2crcMk" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_L2crcMk"/>
+</item>
 <item>
 <title>DotSlash 10.0 – Beyond the Binary</title>
 <link>https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255</link>

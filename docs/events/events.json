@@ -1,7 +1,190 @@
 {
- "updated": "2026-12-24T19:16:11.677Z",
- "count": 941,
+ "updated": "2026-12-25T01:53:35.695Z",
+ "count": 951,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/bypass-ctf-f87caaba",
+   "source": "TechSnap",
+   "title": "Bypass CTF",
+   "link": "https://techsnap.in/hackathons/bypass-ctf-f87caaba",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1844ce062d7_bypass-ctf.png",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-24T18:29:00.000Z",
+   "organizer": "Army Institute of Technology (AIT), Pune",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon",
+    "coding-contest"
+   ],
+   "fee": "",
+   "description": "Bypass CTF is a hybrid event organised by Army Institute of Technology (AIT), Pune in Pune. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/a-very-merry-christmas-at-hogwarts-3ed38be4",
+   "source": "TechSnap",
+   "title": "A Very Merry Christmas at Hogwarts! 🪄",
+   "link": "https://techsnap.in/events/a-very-merry-christmas-at-hogwarts-3ed38be4",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_L2crcMk",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-25T14:30:00.000Z",
+   "end": null,
+   "organizer": "GDG on Campus L.D. College of Engineering - Ahmedabad, India",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Dear witches, wizards, and fellow Muggles, Join us as the Great Hall at GDGoC opens its doors to all for an enchanting evening filled with festive cheer and magical surprises! 🎉 This Christmas, immerse yourself in the world of witchcraft and wizardry with our virtual Hogwarts experience. Participate in the Sorting Ceremony, test your Harry Potter knowledge to win points for your house, and create a \"2027 Vision Board\" to bring a little magic into your future! 🌟 🧙‍♂️ Dress in Christmas colors (red, green, or yellow) or showcase your favorite Harry Potter-inspired attire for an extra touch"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/techxmas-2026-round-2-gdgoc-kce-890397bc",
+   "source": "TechSnap",
+   "title": "🎄 TechXmas 2026 – Round 2 | GDGoC KCE",
+   "link": "https://techsnap.in/events/techxmas-2026-round-2-gdgoc-kce-890397bc",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_ed2eqzi",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": null,
+   "organizer": "GDG on Campus Karpagam College of Engineering - Coimbatore, India",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "The annual Christmas challenge is underway! With the conclusion of the initial round, we invite you to elevate your competitive spirit in TechXmas 2026 – Round 2, presented by Google Developer Groups on Campus at Karpagam College of Engineering. Participants will be expected to showcase their prompting skills in creating creative images using Gemini nano banana."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/studio-session-build-connect-9fe657c0",
+   "source": "TechSnap",
+   "title": "Studio Session: Build & Connect",
+   "link": "https://techsnap.in/events/studio-session-build-connect-9fe657c0",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/829fda30-ef88-490a-ab0d-02b4feef8137.png",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-25T06:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Studio Session: Build & Connect is an in-person event. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/echai-startup-demo-day-in-hyderabad-7bd1de9f",
+   "source": "TechSnap",
+   "title": "eChai Startup Demo Day in Hyderabad",
+   "link": "https://techsnap.in/events/echai-startup-demo-day-in-hyderabad-7bd1de9f",
+   "image": "https://images.lumacdn.com/event-covers/nv/fc16e75d-29a2-47ba-89e9-b3c6fdb69d85",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-26T12:30:00.000Z",
+   "end": null,
+   "organizer": "eChai Ventures",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Where founders show what they are building. eChai Startup Demo Days happen every month, bringing together early-stage founders who are actively building. We usually start with quick introductions so everyone knows who is around. After that, a few selected founders come up, one at a time, to walk everyone through what they are building, with their website or live product open on the screen. Each gets a few minutes, followed by questions and feedback from the group. How many come up just depends on the turnout and how the conversation is flowing, so it never feels rushed."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/global-startups-club-startup-networking-chandigarh-2026-90ffc82a",
+   "source": "TechSnap",
+   "title": "Global Startups Club | Startup Networking Chandigarh 2026",
+   "link": "https://techsnap.in/events/global-startups-club-startup-networking-chandigarh-2026-90ffc82a",
+   "image": "https://secure-content.meetupstatic.com/images/classic-events/537206765/676x676.jpg",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-26T08:30:00.000Z",
+   "end": null,
+   "organizer": "GSC Chandigarh",
+   "city": "",
+   "state": "Chandigarh",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "This is the paid event To register click here:- (https://chandigarh.globalstartups.club/) GLOBAL STARTUPS CLUB l STARTUP NETWORKING CHANDIGARH 2026 Innovate. Network. Execute. WHAT YOU GAIN FROM THE MEET? Networking accesses Business Speed Dating 30 sec Elevator Pitch for Startups Introducing Global Startups Club - a networking hub & community powered by 3X Events Mojo Startup that will meet once a month over tea & coffee. Our mission is to bring together talented founders experts consultants influential leaders and startup professionals."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/global-startups-club-startup-networking-mumbai-2026-84132474",
+   "source": "TechSnap",
+   "title": "Global Startups Club | Startup Networking Mumbai 2026",
+   "link": "https://techsnap.in/events/global-startups-club-startup-networking-mumbai-2026-84132474",
+   "image": "https://secure-content.meetupstatic.com/images/classic-events/537206868/676x676.jpg",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-26T08:30:00.000Z",
+   "end": null,
+   "organizer": "Mumbai Startups & Business Meetups",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "Note this is a paid event. Click here for the Registration Link (https://mumbai.globalstartups.club/). GLOBAL STARTUPS CLUB l STARTUP NETWORKING MUMBAI 2026 Innovate. Network. Execute. WHAT YOU GAIN FROM THE MEET? Networking accesses Business Speed Dating 30 sec Elevator Pitch for Startups Introducing Global Startups Club - a networking hub & community powered by 3X Events Mojo Startup that will meet once a month over tea & coffee. Our mission is to bring together talented founders experts consultants influential leaders and startup professionals."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/msme-business-networking-gurugram-2026-4d62fc04",
+   "source": "TechSnap",
+   "title": "MSME | Business Networking Gurugram 2026",
+   "link": "https://techsnap.in/events/msme-business-networking-gurugram-2026-4d62fc04",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198382286%2F3494980802%2F1%2Foriginal.20261120-094941?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e4b8f3b8a529ff87afc4ea03fb8f3fa0",
+   "posted": "2026-12-25T01:53:35.695Z",
+   "start": "2026-12-26T05:00:00.000Z",
+   "end": null,
+   "organizer": "MOJO STARTUP PVT LTD",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "*WHAT YOU GAIN FROM THE MEET?* Networking accesses Business Speed Dating 30 sec Elevator Pitch for Businesses Introducing MSME Business Networking - a networking hub & community powered by 3X Events Mojo Startup that will meet once a month over tea & coffee. Our mission is to bring together talented business owners entrepreneurs experts consultants influential leaders and business professionals. Business community will come together for a well curated agenda driven 3 hrs offline meet showcasing their businesses."
+  },
+  {
+   "id": "unstop:1888850",
+   "source": "Unstop",
+   "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
+   "link": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d679a61b33_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+   "posted": "2026-12-24T19:19:36.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-09T18:30:00.000Z",
+   "deadline": "2027-01-09T18:30:00.000Z",
+   "organizer": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "city": "Navi Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–3 members",
+   "description": "Event Overview: Category: Technical | Inter-College Date: 21st January 2027 Time: 12:30 PM – 1:30 PM (please confirm duration) Venue: CC Lab Team Size: 1–3 Members Entry Fee: ₹100 per team Prize Pool: ₹1,500 Mode: Offline About the Event: The AI Wizarding Film Challenge is an on-the-spot video creation competition where teams receive a randomly assigned wizarding-world theme, such as a daring quest, mysterious adventure, tale of friendship, or clever heist. Participants must use AI-powered tools to generate, edit, and submit an original 30–60 second video. But there's a twist! A surprise element will be revealed during the challenge, and every team must incorporate it into their film. Creativity, storytelling, prompt engineering, and editing skills will determine the winners. Event Schedule: Date: 21st January 2027 Time: 12:30 PM – 1:30 PM Venue: CC Lab Challenge Flow: Draw a random wizarding-world theme. Receive the surprise constraint. Generate and edit your video using AI tools. Submit your final film within the allotted time. Prizes & Recognition: Total Prize Pool: ₹1,500 First Place – Prize + Certificate Second Place – Prize + Certificate Third Place – Prize + Certificate Eve…"
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/smart-mobility-innovation-challenge-2026-83c0945e",
    "source": "TechSnap",
@@ -1022,7 +1205,7 @@
    ],
    "prize": "₹3,00,000",
    "team": "3–5 members",
-   "description": "CHECK OUT THE WEBSITE: https://pretitanium.titaniumfest.com/ TiForge is a 24 hour National level hackathon, open to students from colleges across India. It is designed to challenge participants to innovate, collaborate with peers, and build impactful solutions within a limited timeframe. Teams will compete in multiple evaluation rounds and interactive sessions, fostering a competitive yet supportive environment. Rules and Guidelines Round 1 : Online Idea Submission All teams must register through Unstop. Teams must submit their project ideas using the prescribed PPT template. The presentation must clearly explain the proposed solution, innovation, uniqueness and feasibility. The PPT submission deadline is 19th January 2027. Shortlisted teams will be announced on 21st January 2027. The top 50 teams will qualify for the offline round based on their ideas and potential. Round 2 : Offline Hackathon Shortlisted teams must attend the 24-hour hackathon at Rajalakshmi Engineering College on 30th and 31st January 2027. Teams may choose general problem statements or those provided by partner companies. Teams must develop and demonstrate their proposed solutions during the hackathon. All tea…"
+   "description": "CHECK OUT THE WEBSITE: https://pretitanium.titaniumfest.com/ TiForge is a 24 hour National level hackathon, open to students from colleges across India. It is designed to challenge participants to innovate, collaborate with peers, and build impactful solutions within a limited timeframe. Teams will compete in multiple evaluation rounds and interactive sessions, fostering a competitive yet supportive environment. TRACKS: AI & Intelligent Systems Healthcare & MedTech FinTech & Digital Economy Cybersecurity & Digital Trust Sustainability & Smart Cities Robotics, Mobility & Industry 4.0 Rules and Guidelines Round 1 : Online Idea Submission All teams must register through Unstop. Teams must submit their project ideas using the prescribed PPT template. The presentation must clearly explain the proposed solution, innovation, uniqueness and feasibility. The PPT submission deadline is 19th January 2027. Shortlisted teams will be announced on 21st January 2027. The top 50 teams will qualify for the offline round based on their ideas and potential. Round 2 : Offline Hackathon Shortlisted teams must attend the 24-hour hackathon at Rajalakshmi Engineering College on 30th and 31st January 2027.…"
   },
   {
    "id": "unstop:1872189",
@@ -2285,6 +2468,50 @@
    "description": "UEC BuildFest is the flagship 24-Hour Offline Hackathon organized by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into real-world system architecture, rapid prototyping, and deployable MVPs, UEC BuildFest brings together top student builders for an intense 24-hour sprint. Registration Note: Teams (2–4 members) can register either here on Unstop. Only one registration per team is required—do not submit duplicate entries. Event Format & Timeline: Stage 1 — Online Registration & Open Innovation Screening (Dec 15, 2026 – Jan 3, 2027) Theme: Open Innovation — build practical, scalable solutions addressing real sociological, infrastructural, or economic challenges. Submission Window (Dec 25, 2026 – Jan 3, 2027; extendable up to Jan 5): Teams must submit a Presentation Deck (PPT/PDF), a Working MVP / Prototype (GitHub repo or live link), and a YouTube Demo Video Link. Evaluation & Shortlist (Jan 5 – Jan 10, 2027): Top 20–25 teams (~80 finalists) will be shortlisted on January 10, 2027 by our Core Technical Team, Advisory Board, and Faculty Mentors. Offline Finale Confirmation (Jan 11 – Jan 13, 20…"
   },
   {
+   "id": "unstop:1885119",
+   "source": "Unstop",
+   "title": "Code-1-Out",
+   "link": "https://unstop.com/competitions/code-1-out-army-institute-of-technology-ait-pune-1885119",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2be9090a927_985ef30b-1c6d-4018-a731-39ab016ef675.png",
+   "posted": "2026-12-23T17:23:21.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-24T06:30:00.000Z",
+   "deadline": "2027-01-22T18:30:00.000Z",
+   "organizer": "Army Institute of Technology (AIT), Pune",
+   "city": "Khadki",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹8,500",
+   "team": "1–1 members",
+   "description": "CODE-1-OUT – Think. Code. Solve. Organised by: College Innovation and Development Club (CIDC), Army Institute of Technology, Pune. About the Event Code-1-Out is a 1.5-hour, pen-and-paper Data Structures and Algorithms (DSA) competition organised exclusively for Second-Year (SE) students. The competition aims to test participants' programming logic, analytical thinking, algorithmic understanding and problem-solving abilities through a variety of technical challenges. Competition Categories Participants will encounter the following types of questions: Code Writing: Develop complete code solutions for given problem statements. Debugging: Identify and correct logical and syntactical errors in existing code. Code Optimization: Improve solutions in terms of time and space complexity. Output Prediction: Analyse code snippets and determine their expected outputs. Complexity Analysis: Evaluate the time and space complexity of algorithms. Algorithm Design: Develop logical approaches and pseudocode to solve specific problems. Edge Case Identification: Identify boundary conditions and test the reliability of proposed solutions. Competition Format Duration: 1.5 Hours (90 Minutes). Mode: Offlin…"
+  },
+  {
+   "id": "unstop:1884898",
+   "source": "Unstop",
+   "title": "Consultrix ",
+   "link": "https://unstop.com/competitions/consultrix-datrimatrix-2027-narsee-monjee-institute-of-management-studies-nmims-mumbai-1884898",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bd8681daf9_whatsapp_image_2026-12-23_at_5_45_10_pm.jpeg",
+   "posted": "2026-12-23T17:20:16.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-28T18:29:00.000Z",
+   "deadline": "2027-01-11T18:29:00.000Z",
+   "organizer": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹36,000",
+   "team": "2–4 members",
+   "description": "Step into the role of a consultant with Consultrix, a premier case competition under DatriMatrix, organized by Analytica – The Analytics Committee of NMIMS Mumbai. The event challenges participants to move beyond surface-level analysis and apply structured thinking to solve complex, data-backed business problems. Consultrix evaluates how effectively participants interpret data, identify key issues, build logical arguments, and translate insights into clear strategic recommendations. The focus is not just on analysis, but on judgment, storytelling, and decision-making under real-world constraints. Stages and guidelines: Round 1: Screening Quiz Round 1 is an online screening quiz conducted post-registration. This round is designed to test participants on core consulting fundamentals and business aptitude. The quiz evaluates how well teams can interpret information, apply logic, and make quick and accurate judgments. What This Round Tests Decision Making Logical reasoning puzzles Business awareness This round is used only for shortlisting teams for the next stage. Round 1 Rules Only the team leader (as registered on Unstop) is eligible to attempt the quiz The quiz score will be used…"
+  },
+  {
    "id": "unstop:1885223",
    "source": "Unstop",
    "title": "Braille code-Techsrijan'27",
@@ -2504,6 +2731,28 @@
    "prize": "",
    "team": "1–1 members",
    "description": "The CAMS IIT-M FinTech Innovation Lab, in association with CODE, IIT Madras, invites you to an exciting 3-hour webinar on: AI, Blockchain and Digital Finance. Explore the Latest Developments In: Generative AI & Agentic AI in Banking. AI-Based Credit Scoring & Digital Lending. Blockchain, Tokenisation & CBDCs. Digital Finance & Emerging Career Opportunities. Event Details: Date: 5 January 2027 (Tuesday) Time: 10:00 AM – 1:00 PM IST Mode: Online (live via Zoom) Registration: 100% free Certificate: Free certificate from CIFIL, IIT Madras An excellent opportunity for students, faculty members, research scholars and industry professionals to learn from IIT Madras faculty, regulators and industry experts."
+  },
+  {
+   "id": "unstop:1884453",
+   "source": "Unstop",
+   "title": "Heroes of Tomorrow",
+   "link": "https://unstop.com/competitions/heroes-of-tomorrow-bml-munjal-university-bmu-gurgaon-1884453",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bd5c1cf93e_",
+   "posted": "2026-12-23T14:09:11.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-23T11:30:00.000Z",
+   "deadline": "2027-01-10T18:29:00.000Z",
+   "organizer": "BML Munjal University (BMU), Gurgaon",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹1,50,000",
+   "team": "2–4 members",
+   "description": "Every business problem looks simple until you have to solve it. Heroes of Tomorrow 2027, is an online case competition that tests how students think under time pressure, make sense of information and turn analysis into action. Across three rounds, you will sharpen your aptitude, work through a business case and present your strategy to a panel. Bring your team, question the obvious and build a solution that can work in practice. Stages and Timelines: Round 1: Aptitude Assessment 11 Jan 2027, 12:00 AM to 11:59 PM IST The journey begins with a timed online test of 30 questions, to be completed in 30 minutes. It covers quantitative aptitude, logical reasoning, data interpretation and business awareness, so both speed and accuracy matter. Results will be announced on 12 January. Round 2: Case Analysis 13 Jan 2027, 12:00 PM to 17 Jan 2027, 11:59 PM IST Qualified teams will receive a business case to study and solve. Submit a 7 slide presentation, excluding the intro and thank-you slides, covering: The core problem and its causes. Your analysis, with supporting data and clear assumptions. Your recommended strategy and why it beats the alternatives. An implementation plan with timelines,…"
   },
   {
    "id": "unstop:1884316",
@@ -2747,6 +2996,28 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Go beyond swaps: add custom logic to liquidity pools with Uniswap V4 hooks. Introduction A technical workshop on decentralised exchange design and the new hooks architecture of Uniswap V4. The session starts with AMM fundamentals and ends with a live build of a simple hook, giving participants ideas and starter code for DeFi tracks in the hackathon. What You Will Learn How constant-product AMMs, liquidity provision and impermanent loss work. The Uniswap V4 architecture: singleton pool manager, hooks and flash accounting. The hook lifecycle and how to write, test and deploy a basic hook. Design ideas for DeFi projects during the hackathon. Requirements Laptop with Foundry and Node.js installed. Working knowledge of Solidity; basic DeFi knowledge is helpful. Format Duration: 2 hours (concepts + live coding). Mode: On campus. Contact Amrendra Vikram Singh [phone on event page] Vaibhav Rawat [phone on event page]"
+  },
+  {
+   "id": "unstop:1882384",
+   "source": "Unstop",
+   "title": "Casecade",
+   "link": "https://unstop.com/competitions/casecade-narsee-monjee-institute-of-management-studies-nmims-mumbai-1882384",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bc6d8976e2_whatsapp_image_2026-12-23_at_5_45_19_pm.jpeg",
+   "posted": "2026-12-23T12:02:09.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-28T18:29:00.000Z",
+   "deadline": "2027-01-10T18:30:00.000Z",
+   "organizer": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹36,000",
+   "team": "2–4 members",
+   "description": "Casecade is a predictive analytics and insight-driven strategy competition designed to test participants’ ability to move beyond descriptive analysis and build forward-looking, data-backed insights. The event challenges participants to use data to anticipate outcomes, identify risks and opportunities, and translate predictions into clear strategic actions. The focus of Casecade lies not only in technical modelling, but in how well participants interpret predictions, explain their logic, and apply them to real business decisions. Round 1: Screening Quiz Round 1 is an online screening quiz conducted post-registration. This round is designed to assess participants’ foundational understanding of statistical concepts and data interpretation. The quiz evaluates how well teams can interpret trends, apply quantitative logic, and reason through data-driven scenarios. What This Round Tests Statistical aptitude Logical reasoning puzzles Data interpretation This round is used only for shortlisting teams for the next stage. Round 1 Rules The quiz will be MCQ-based and conducted online Only the team leader (as registered on Unstop) is eligible to attempt the quiz Quiz scores will be used solely…"
   },
   {
    "id": "unstop:1884065",
@@ -3556,28 +3827,6 @@
    "description": "Join us for an exciting opportunity to explore AI-powered development with Codex! Echo Engineers is organizing an online Codex Round to introduce participants to Codex, help them understand AI-assisted coding workflows, and encourage them to build smarter and faster using modern developer tools. What Participants Get: 1 Month of Codex Premium – FREE: Eligible participants will receive one month of free Codex Premium access. Hackathon Opportunity: The Top 3 performers from the Codex Round will be eligible for the upcoming hackathon featuring a prize pool of ₹8,00,000. Hands-on Learning: Explore Codex, AI-assisted coding, prompt engineering, and practical development workflows. Community Access: Connect with fellow developers, innovators, and technology enthusiasts through Echo Engineers. Event Details: Event: Echo Engineers × Codex Adoption – Codex Round Date: 6 January 2027 Mode: Online Platform: Google Meet Time: Evening (exact meeting time and joining link will be shared through the WhatsApp group). Rules & Eligibility: Open to students, developers, beginners, and technology enthusiasts interested in AI-assisted development. Participants should have a valid email address and be…"
   },
   {
-   "id": "unstop:1882102",
-   "source": "Unstop",
-   "title": "Code-1-Out",
-   "link": "https://unstop.com/competitions/code-1-out-army-institute-of-technology-ait-pune-1882102",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2aa0b840c0b_985ef30b-1c6d-4018-a731-39ab016ef675.png",
-   "posted": "2026-12-22T17:03:08.000Z",
-   "start": "2026-12-21T18:30:00.000Z",
-   "end": "2027-01-21T18:30:00.000Z",
-   "deadline": "2027-01-21T18:30:00.000Z",
-   "organizer": "Army Institute of Technology (AIT), Pune",
-   "city": "Khadki",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Code-1-Out is a 1.5-hour, pen-and-paper Data Structures and Algorithms (DSA) competition organised exclusively for Second-Year (SE) students. The competition aims to test participants' programming logic, analytical thinking, algorithmic understanding and problem-solving abilities through a variety of technical challenges. Competition Categories: Participants will encounter the following types of questions: Code Writing: Develop complete code solutions for given problem statements. Debugging: Identify and correct logical and syntactical errors in existing code. Code Optimization: Improve solutions in terms of time and space complexity. Output Prediction: Analyse code snippets and determine their expected outputs. Complexity Analysis: Evaluate the time and space complexity of algorithms. Algorithm Design: Develop logical approaches and pseudocode to solve specific problems. Edge Case Identification: Identify boundary conditions and test the reliability of proposed solutions. Competition Format: Duration: 1.5 hours (90 minutes). Mode: Offline, pen-and-paper. Eligibility: Second-Year (SE) students. Organiser: CIDC. Evaluation: Answer sheets will be evaluated by Third-Year (TE) student…"
-  },
-  {
    "id": "unstop:1882172",
    "source": "Unstop",
    "title": "Code Relay",
@@ -3593,7 +3842,7 @@
    "country": "India",
    "mode": "offline",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "4–4 members",
@@ -11460,26 +11709,6 @@
    "description": "Solo or Team (1-4 people). You can participate alone or in a team of up to 4. Everyone registers individually on Unstop so we can review each person's profile. Once accepted, you form your team on the hackathon portal before kickoff. Website: https://hack.produck.dev/quack/ Quackathon is a 24-hour online hackathon hosted by Produck for developers in India. It runs from Dec 29, 2026 at 8:00 PM IST to Dec 30, 2026 at 8:00 PM IST. You install Produck on your existing Claude Code or Codex setup, draw a theme at kickoff on Discord, and build working software in 24 hours. About Produck Produck is a plugin for Claude Code and Codex. It gives your coding agent access to workflows for common tasks like billing, webhooks, scraping, OAuth, migrations, preview deploys, and E2E tests. Useful workflows from your runs are shared back to the Produck network in the background. How it works Register individually on Unstop. Every team member needs their own registration. GitHub is required for screening; LinkedIn and X/Twitter are optional, though adding them helps. We send acceptances on a rolling basis through Dec 28. If accepted, you will get the hackathon portal and Discord invite link. Sign in…"
   },
   {
-   "id": "techsnap:https://techsnap.in/hackathons/robotrix-ieee-hackathon-2ec1ec7c",
-   "source": "TechSnap",
-   "title": "Robotrix - IEEE Hackathon",
-   "link": "https://techsnap.in/hackathons/robotrix-ieee-hackathon-2ec1ec7c",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1ede319df9e_robotrix-ieee-hackathon.png",
-   "posted": "2026-12-15T02:49:54.580Z",
-   "start": "2026-12-21T05:30:00.000Z",
-   "end": "2026-12-24T01:30:00.000Z",
-   "organizer": "National Institute of Technology Karnataka (NITK), Surathkal",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "Robotrix - IEEE Hackathon is a hackathon organised by National Institute of Technology Karnataka (NITK), Surathkal, listed on Unstop. Applications close on 20 Dec 2026."
-  },
-  {
    "id": "unstop:1863695",
    "source": "Unstop",
    "title": "Code Guerra 2026",
@@ -15453,29 +15682,6 @@
    "prize": "₹60,000",
    "team": "2–4 members",
    "description": "The IEEE Technology and Engineering Management Society (TEMS) Chapter at IIM Indore is proud to present its Hackathon as part of the annual fest IRIS at IIM Indore. Centered around the theme of Artificial Intelligence, this event aims to provide a platform for the brightest minds to showcase their ingenuity, technical prowess, and problem-solving skills. The competition will unfold in two distinct phases: a Quiz Round to test participants’ foundational and advanced knowledge of AI, followed by a Hackathon Round, where teams will design and implement innovative solutions to address real-world challenges. With exciting problem statements and an opportunity to compete against some of the most talented teams, this event is designed to foster creativity, collaboration, and impactful innovations. General Guidelines: Eligibility: Open to undergraduate and postgraduate students across disciplines. Team Composition: Teams can have 2-4 members. Participation: All team members must register individually and mention their team name during registration. Theme: All projects must align with the theme and adhere to provided problem statements or open-ended challenges. Plagiarism: Any form of plag…"
-  },
-  {
-   "id": "unstop:1850647",
-   "source": "Unstop",
-   "title": "Bypass CTF",
-   "link": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png",
-   "posted": "2026-12-08T19:03:42.000Z",
-   "start": "2026-12-07T18:30:00.000Z",
-   "end": "2026-12-25T18:00:00.000Z",
-   "deadline": "2026-12-25T18:00:00.000Z",
-   "organizer": "Army Institute of Technology (AIT), Pune",
-   "city": "Pune",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "hackathon",
-    "coding-contest"
-   ],
-   "prize": "₹2,50,000",
-   "team": "1–2 members",
-   "description": "BYPASS CTF 2026–27 is a national-level Capture The Flag (CTF) competition designed to challenge and identify India's brightest cybersecurity minds. The event brings together passionate students who love solving complex puzzles, breaking barriers, and defending systems. Organized by a dedicated team of security enthusiasts, BYPASS CTF aims to inspire curiosity, collaboration, and innovation among the next generation of ethical hackers. Event Overview: The competition will be conducted in two rounds — an online qualifier followed by an onsite grand finale. Round 1: Online Qualifier: Duration: 36 hours (non-stop CTF) Dates: 26–27 December 2026 Mode: Online (accessible worldwide) Eligibility: open to all Team Size: individual participation or teams of up to 2 members Format: Jeopardy-style CTF with multiple challenge categories Domains Covered: Web Exploitation Steganography Digital Forensics Reverse Engineering OSINT (Open-Source Intelligence) Cryptography Miscellaneous Challenges Top 30 teams from the online leaderboard will qualify for the onsite finals. Round 2: Onsite Grand Finale: Dates: 23–24 January 2027 Venue: Army Institute of Technology, Pune Duration: 2 days Format: Live,…"
   },
   {
    "id": "unstop:1848648",
