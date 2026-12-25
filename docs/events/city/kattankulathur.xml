@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Kattankulathur</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Kattankulathur</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/kattankulathur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 25 Dec 2026 01:54:16 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:09:00 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>GitHub Workshop Part 1: Git &amp; GitHub Fundamentals</title>
-<link>https://techsnap.in/events/github-workshop-part-1-git-github-fundamentals-4e0efdde</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/github-workshop-part-1-git-github-fundamentals-4e0efdde</guid>
-<pubDate>Wed, 23 Dec 2026 19:20:25 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus SRM Institute of Science & Technology - Kattankulathur, India]]></dc:creator>
-<category>Workshops</category>
-<category>Kattankulathur</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"><br>24 Dec 2026 · Kattankulathur · Get familiar with GitHub and learn how to collaborate on projects as a team. In this session, we&#39;ll cover the basics of working with repositories, including pulling code, making commits, creating Pull Requests, merging changes and handling merge conflicts. The goal is to understand how developers c…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 24 Dec 2026</li><li><b>📍 Where:</b> Kattankulathur</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus SRM Institute of Science &amp; Technology - Kattankulathur, India</li></ul><p>Get familiar with GitHub and learn how to collaborate on projects as a team. In this session, we&#39;ll cover the basics of working with repositories, including pulling code, making commits, creating Pull Requests, merging changes and handling merge conflicts. The goal is to understand how developers collaborate and manage code using GitHub.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/github-workshop-part-1-git-github-fundamentals-4e0efdde">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" length="0" type="image/png"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" medium="image" type="image/png"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png"/>
-</item>
+
 </channel>
 </rss>
