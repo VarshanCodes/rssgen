@@ -6,9 +6,22 @@
 <description>Upcoming coding contests in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/coding-contest.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:40:03 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>HackQuest 2K27 – National-Level Cybersecurity CTF Hackathon</title>
+<link>https://www.knowafest.com/event/hackquest-2k27-national-level-cybersecurity-ctf-hackathon</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/hackquest-2k27-national-level-cybersecurity-ctf-hackathon</guid>
+<pubDate>Sat, 26 Dec 2026 03:25:03 GMT</pubDate>
+<dc:creator><![CDATA[Jamal Mohamed College]]></dc:creator>
+<category>Hackathons</category>
+<category>Coding Contests</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/453/HackQuest-2K27.jpg" alt="" style="max-width:100%;height:auto"><br>2 Jan 2027 – 13 Jan 2027 · (online + in person) · HackQuest 2K27 is a national-level Capture the Flag (CTF) cybersecurity competition organised by the Department of Information Technology (SF-Men), Jamal Mohamed College (Autonomous), in collaboration with CyberHeals.Teams solve cybersecurity challenges to capture flags across two online rounds and…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/453/HackQuest-2K27.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 2 Jan 2027 – 13 Jan 2027</li><li><b>📍 Where:</b> (online + in person)</li><li><b>🏷️ Category:</b> Hackathons, Coding Contests</li><li><b>🏢 Organizer:</b> Jamal Mohamed College</li></ul><p>HackQuest 2K27 is a national-level Capture the Flag (CTF) cybersecurity competition organised by the Department of Information Technology (SF-Men), Jamal Mohamed College (Autonomous), in collaboration with CyberHeals.Teams solve cybersecurity challenges to capture flags across two online rounds and a six-hour campus final in Tiruchirappalli. The top three teams share ₹85,000 in cash prizes.Previous editions brought together more than 2,500 participants from over 300 institutions.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/hackquest-2k27-national-level-cybersecurity-ctf-hackathon">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/453/HackQuest-2K27.jpg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/453/HackQuest-2K27.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/453/HackQuest-2K27.jpg"/>
+</item>
 <item>
 <title>Bypass CTF</title>
 <link>https://techsnap.in/hackathons/bypass-ctf-f87caaba</link>

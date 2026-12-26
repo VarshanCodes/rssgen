@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Telangana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/telangana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:40:03 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>UNHACKABLE 2027</title>
+<link>https://www.knowafest.com/event/unhackable-2027</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/unhackable-2027</guid>
+<pubDate>Sat, 26 Dec 2026 03:24:44 GMT</pubDate>
+<dc:creator><![CDATA[KL University Hyderabad Campus]]></dc:creator>
+<category>Hackathons</category>
+<category>Hyderabad</category>
+<category>Telangana</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/454/event.jpg" alt="" style="max-width:100%;height:auto"><br>23 Jan 2027 – 24 Jan 2027 · Hyderabad, Telangana · UNHACKABLE 2027 is a cybersecurity hackathon organised by the Department of Computer Science and Engineering, KLH University, Aziz Nagar Campus, on 23 January 2027. The event encourages students to innovate, compete and develop solutions in Cybersecurity, Networking and Artificial Intelligence. Wit…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/454/event.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 23 Jan 2027 – 24 Jan 2027</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> KL University Hyderabad Campus</li><li><b>💳 Fee:</b> ₹450</li></ul><p>UNHACKABLE 2027 is a cybersecurity hackathon organised by the Department of Computer Science and Engineering, KLH University, Aziz Nagar Campus, on 23 January 2027. The event encourages students to innovate, compete and develop solutions in Cybersecurity, Networking and Artificial Intelligence. With a prize pool of ₹30,000+, it provides a platform for participants to showcase their technical skills, creativity and problem-solving abilities.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/unhackable-2027">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/454/event.jpg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/454/event.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/454/event.jpg"/>
+</item>
 <item>
 <title>Evolvers Hyderabad Season 2</title>
 <link>https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148</link>

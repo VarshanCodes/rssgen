@@ -6,9 +6,23 @@
 <description>Upcoming events in Erode</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/erode.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:40:03 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>SENSONICS 2K27</title>
+<link>https://www.knowafest.com/event/sensonics-2k27</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/sensonics-2k27</guid>
+<pubDate>Sat, 26 Dec 2026 03:19:57 GMT</pubDate>
+<dc:creator><![CDATA[Kongu Engineering College]]></dc:creator>
+<category>Tech Fests &amp; Symposiums</category>
+<category>Erode</category>
+<category>Tamil Nadu</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/447/WhatsApp-Image-2026-12-23-at-10.09.11-AM.jpeg" alt="" style="max-width:100%;height:auto"><br>29 Jan 2027 · Erode, Tamil Nadu · Sensonics 2027 is a national-level technical symposium organized by the Department of Electronics and Instrumentation Engineering at Kongu Engineering College. It serves as a platform for students from various institutions to enhance their knowledge and showcase their skills across diverse events.…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/447/WhatsApp-Image-2026-12-23-at-10.09.11-AM.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 29 Jan 2027</li><li><b>📍 Where:</b> Erode, Tamil Nadu</li><li><b>🏷️ Category:</b> Tech Fests &amp; Symposiums</li><li><b>🏢 Organizer:</b> Kongu Engineering College</li></ul><p>Sensonics 2027 is a national-level technical symposium organized by the Department of Electronics and Instrumentation Engineering at Kongu Engineering College. It serves as a platform for students from various institutions to enhance their knowledge and showcase their skills across diverse events. The symposium features competitions such as paper presentations, a project expo, and coding challenges, allowing participants to demonstrate their technical expertise and creativity. Additionally, various non-technical events foster collaboration, creativity, and teamwork. Sensonics aims to promote innovation, facilitate knowledge exchange, and provide students with hands-on experiences in both technical and non-technical areas.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/sensonics-2k27">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/447/WhatsApp-Image-2026-12-23-at-10.09.11-AM.jpeg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/447/WhatsApp-Image-2026-12-23-at-10.09.11-AM.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/447/WhatsApp-Image-2026-12-23-at-10.09.11-AM.jpeg"/>
+</item>
 <item>
 <title>INNOVATIX’26 2.0</title>
 <link>https://www.knowafest.com/event/innovatix26-20-erode</link>

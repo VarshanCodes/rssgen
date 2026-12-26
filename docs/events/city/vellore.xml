@@ -6,9 +6,23 @@
 <description>Upcoming events in Vellore</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/vellore.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:40:03 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>One Day Workshop On Embedded Systems Architecture and ARM Processor – Hands on 2027</title>
+<link>https://www.knowafest.com/event/one-day-workshop-on-embedded-systems-architecture-and-arm-processor-hands-on</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/one-day-workshop-on-embedded-systems-architecture-and-arm-processor-hands-on</guid>
+<pubDate>Sat, 26 Dec 2026 03:21:31 GMT</pubDate>
+<dc:creator><![CDATA[Vellore Institute of Technology]]></dc:creator>
+<category>Workshops</category>
+<category>Vellore</category>
+<category>Tamil Nadu</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/442/back-imageonline.co-merged.png" alt="" style="max-width:100%;height:auto"><br>29 Jan 2027 · Vellore, Tamil Nadu · The uses of embedded systems are virtually limitless, because every day new products are introduced to the market that utilize embedded computers in novel ways. In recent years, hardware such as microprocessors, microcontrollers and FPGA chips have become much cheaper. So when implementing a new fo…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/442/back-imageonline.co-merged.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 29 Jan 2027</li><li><b>📍 Where:</b> Vellore, Tamil Nadu</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Vellore Institute of Technology</li></ul><p>The uses of embedded systems are virtually limitless, because every day new products are introduced to the market that utilize embedded computers in novel ways. In recent years, hardware such as microprocessors, microcontrollers and FPGA chips have become much cheaper. So when implementing a new form of control, it’s wiser to just buy the generic chip and write your own custom software for it. Producing a custom-made chip to handle a particular task or set of tasks costs far more time and money. Many embedded computers, even come with extensive libraries, so that “writing your own software” becomes a very trivial task indeed. The objective of this workshop is to present and discuss the embedded system architecture, to write the software for the processor, debug the software, to interface peripherals with the processor.(Hands on training will be provided)</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/one-day-workshop-on-embedded-systems-architecture-and-arm-processor-hands-on">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/442/back-imageonline.co-merged.png" length="0" type="image/png"/><media:content url="https://www.knowafest.com/storage/442/back-imageonline.co-merged.png" medium="image" type="image/png"/><media:thumbnail url="https://www.knowafest.com/storage/442/back-imageonline.co-merged.png"/>
+</item>
 <item>
 <title>SELECT Makeathon 2027</title>
 <link>https://unstop.com/competitions/select-makeathon-2027-vit-vellore-1854225</link>

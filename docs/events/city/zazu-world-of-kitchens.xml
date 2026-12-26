@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Zazu World Of Kitchens</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Zazu World Of Kitchens</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/zazu-world-of-kitchens.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:40:03 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Studio Session: Build &amp; Connect</title>
-<link>https://techsnap.in/events/studio-session-build-connect-9fe657c0</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/studio-session-build-connect-9fe657c0</guid>
-<pubDate>Fri, 25 Dec 2026 01:53:35 GMT</pubDate>
-<dc:creator><![CDATA[OpenAI Student Collective At Aditya University]]></dc:creator>
-<category>Other Events</category>
-<category>Zazu World Of Kitchens</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/829fda30-ef88-490a-ab0d-02b4feef8137.png" alt="" style="max-width:100%;height:auto"><br>25 Dec 2026 · Zazu World Of Kitchens · Studio Session: Build &amp; Connect is an in-person event. Find details and register through Techsnap.]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/829fda30-ef88-490a-ab0d-02b4feef8137.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 25 Dec 2026</li><li><b>📍 Where:</b> Zazu World Of Kitchens</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> OpenAI Student Collective At Aditya University</li></ul><p>Studio Session: Build &amp; Connect is an in-person event. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/studio-session-build-connect-9fe657c0">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/829fda30-ef88-490a-ab0d-02b4feef8137.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/829fda30-ef88-490a-ab0d-02b4feef8137.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ph/829fda30-ef88-490a-ab0d-02b4feef8137.png"/>
-</item>
+
 </channel>
 </rss>
