@@ -6,9 +6,22 @@
 <description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 10:40:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 17:51:52 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Data Engineering in the AI Era</title>
+<link>https://techsnap.in/events/data-engineering-in-the-ai-era-aa4707a1</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/data-engineering-in-the-ai-era-aa4707a1</guid>
+<pubDate>Sat, 26 Dec 2026 17:51:22 GMT</pubDate>
+<dc:creator><![CDATA[Indian Data Club]]></dc:creator>
+<category>Meetups</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/b/0/9/b/600_537705211.jpeg" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Online · AI runs on data, and someone has to build the pipelines behind it. This session looks at how the data engineer&#39;s role is changing as AI becomes part of everyday work. Speaker: Subhash B, Data and Product Analyst @ Codebasics https://www.linkedin.com/in/subhash-bala/ What we&#39;ll talk about: \- What A…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/b/0/9/b/600_537705211.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Indian Data Club</li></ul><p>AI runs on data, and someone has to build the pipelines behind it. This session looks at how the data engineer&#39;s role is changing as AI becomes part of everyday work. Speaker: Subhash B, Data and Product Analyst @ Codebasics https://www.linkedin.com/in/subhash-bala/ What we&#39;ll talk about: \- What AI changes for data engineers \- What stays the same \- Skills worth learning now How to join: RSVP here on Meetup and use the online event link on this page.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/data-engineering-in-the-ai-era-aa4707a1">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/b/0/9/b/600_537705211.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/b/0/9/b/600_537705211.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/b/0/9/b/600_537705211.jpeg"/>
+</item>
 <item>
 <title>Notion Cafe: Christmas Cowork Sessions</title>
 <link>https://techsnap.in/events/notion-cafe-christmas-cowork-sessions-feb727ae</link>
