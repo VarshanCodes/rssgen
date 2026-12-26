@@ -1,7 +1,187 @@
 {
- "updated": "2026-12-25T19:03:09.142Z",
- "count": 952,
+ "updated": "2026-12-26T01:49:19.328Z",
+ "count": 957,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/we4tech-6-5-3bc3e066",
+   "source": "TechSnap",
+   "title": "We4Tech 6.5",
+   "link": "https://techsnap.in/hackathons/we4tech-6-5-3bc3e066",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b1cfe60884f5_we4tech-65.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T18:29:00.000Z",
+   "end": "2027-02-12T12:30:00.000Z",
+   "organizer": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "We4Tech 6.5 is a hybrid event organised by S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool) in Mumbai. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/aws-builder-center-introduction-to-ai-b6a1ee66",
+   "source": "TechSnap",
+   "title": "AWS Builder Center & Introduction to AI",
+   "link": "https://techsnap.in/events/aws-builder-center-introduction-to-ai-b6a1ee66",
+   "image": "https://secure.meetupstatic.com/photos/event/3/7/6/c/600_537614188.jpeg",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T17:30:00.000Z",
+   "end": "2026-12-26T19:30:00.000Z",
+   "organizer": "AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Join the AWS Student Builder Group at Ratan Tata Maharashtra State Skills University for a session on cloud computing and building with AWS. Whether you're just getting started or already working on projects, come learn, ask questions and meet fellow student builders. What to expect - An introduction to AWS and core cloud concepts - A look at how students can build real projects on AWS - Guidance on learning resources and career paths in cloud - Open Q&A and networking Who should attend: Students, beginners and anyone curious about cloud technology. No prior AWS experience is needed."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/notion-cafe-christmas-cowork-sessions-feb727ae",
+   "source": "TechSnap",
+   "title": "Notion Cafe: Christmas Cowork Sessions",
+   "link": "https://techsnap.in/events/notion-cafe-christmas-cowork-sessions-feb727ae",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/q0/8808b4a7-68ea-45f5-8ec8-40c061e00753.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T07:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "Join us for the 2026's last edition of Notion Cafe, a small coworking meetup for people building in Notion, trying out new workflows, or using it to organize work and ideas. Bring whatever you are working on, a dashboard, system, second brain, client workspace, content planner, or even a half-finished setup you want to improve, and spend the time making progress alongside others who are doing the same."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/echai-startup-demo-day-pune-37285382",
+   "source": "TechSnap",
+   "title": "eChai Startup Demo Day Pune",
+   "link": "https://techsnap.in/events/echai-startup-demo-day-pune-37285382",
+   "image": "https://secure.meetupstatic.com/photos/event/1/3/e/6/600_514445094.jpeg",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T10:30:00.000Z",
+   "end": null,
+   "organizer": "eChai Pune Startup Network",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "eChai Ventures will be hosting the December 2026 edition of \"eChai Startup Demo Day in Pune\" on 26th December, Saturday from 4 pm to 6 pm w/ Ideas to Impacts Hub, Baner. Register for Free, Open to All. eChai Demo Days are held every last Saturday of the month in Pune. It is a platform for promising startups from the community to present their ventures, get early feedback and engage with investors, enablers & the community. Join us to pitch your startup in front of our community and panel along with networking, and an open community house, and more..."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/startup-conclave-2026-global-accelerator-vision-summit-gavs-53334efd",
+   "source": "TechSnap",
+   "title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
+   "link": "https://techsnap.in/events/startup-conclave-2026-global-accelerator-vision-summit-gavs-53334efd",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hf/27a05cd5-6faa-4f47-b12a-659a3f0b09ed.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T04:30:00.000Z",
+   "end": "2026-12-27T13:30:00.000Z",
+   "organizer": "",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "conference"
+   ],
+   "fee": "",
+   "description": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT GAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and new possibilities. The conclave invites startups and founders from across India to walk in and experience insightful panel discussions, keynote addresses and speaker sessions featuring experienced entrepreneurs, investors, business leaders and policymakers."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/gavs-invitation-to-startups-join-meet-connect-share-16d0bfc9",
+   "source": "TechSnap",
+   "title": "GAVS Invitation to Startups: Join - Meet - Connect - Share",
+   "link": "https://techsnap.in/events/gavs-invitation-to-startups-join-meet-connect-share-16d0bfc9",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hj/093aff1b-ae6e-43d9-b3fb-a674d1a978d9.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T04:30:00.000Z",
+   "end": "2026-12-27T12:30:00.000Z",
+   "organizer": "",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "conference"
+   ],
+   "fee": "",
+   "description": "Present. Connect. Collaborate. Grow. Are you building an innovative business with the potential to make a difference? Here is an opportunity to take your startup to a larger platform, connect with influential decision-makers, and explore new avenues for growth. The Global Accelerators & Vision Summit (GAVS) 2026, a national entrepreneurship movement initiated by the Karnataka Arya Vysya Mahasabha (KAVM), invites startups and founders from across India to be part of an influential gathering of entrepreneurs, investors, policymakers, industry leaders, institutions, and young innovators."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/echai-startup-demo-day-in-bengaluru-hsr-edition-2cad2ff4",
+   "source": "TechSnap",
+   "title": "eChai Startup Demo Day in Bengaluru : HSR Edition",
+   "link": "https://techsnap.in/events/echai-startup-demo-day-in-bengaluru-hsr-edition-2cad2ff4",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/yc/224ee426-fefa-423d-88c1-62ccafc3584e.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T12:30:00.000Z",
+   "end": null,
+   "organizer": "eChai Ventures",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Agenda eChai Ventures is hosting the next eChai Startup Demo Day in Bengaluru, HSR edition, for early-stage founders. We start with quick introductions so everyone knows who is here. Then a few selected founders present one at a time, with their website or live product on screen. Each founder gets a few minutes, followed by questions and feedback from the group. How many founders present depends on the turnout and how the conversation flows. It is relaxed, open and free to attend. There is also a Koramangala edition on the same day at Founder Startup House, with separate registration."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/echai-startup-demo-day-in-bengaluru-koramangala-edition-c6b3d7dd",
+   "source": "TechSnap",
+   "title": "eChai Startup Demo Day in Bengaluru : Koramangala Edition",
+   "link": "https://techsnap.in/events/echai-startup-demo-day-in-bengaluru-koramangala-edition-c6b3d7dd",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/vi/8782a22e-b24d-40fb-9d9c-c0ec7f3931b2.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T12:30:00.000Z",
+   "end": null,
+   "organizer": "eChai Ventures",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Where founders show what they're building. There are two eChai Startup Demo Days in Bengaluru on Saturday, 26 December, both from 6 pm to 8 pm: one at Founder Startup House Koramangala and one at Urban Vault 477 HSR Layout. Each has its own registration, so pick the venue that suits you. eChai Startup Demo Days happen every month, bringing together early-stage founders who are actively building. We usually start with quick introductions so everyone knows who's around."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/newspace-india-entrepreneurship-meet-up-e5c3cb78",
+   "source": "TechSnap",
+   "title": "NewSpace India Entrepreneurship Meet-Up",
+   "link": "https://techsnap.in/events/newspace-india-entrepreneurship-meet-up-e5c3cb78",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hm/70a7eb0f-7474-4ac0-9bf9-6371fff1483f.png",
+   "posted": "2026-12-26T01:49:19.328Z",
+   "start": "2026-12-26T10:00:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry. Join us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector."
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/merry-hacks-indore-962cdd92",
    "source": "TechSnap",
@@ -430,7 +610,7 @@
    "source": "Unstop",
    "title": "BIDZPLAN",
    "link": "https://unstop.com/competitions/bidzplan-satyawati-college-sc-university-of-delhi-1887400",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e72938dd41_1571229058phpkeV6nu.jpg",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ecb0c03e4b_enac.jpeg",
    "posted": "2026-12-25T13:41:45.000Z",
    "start": "2026-12-25T12:30:00.000Z",
    "end": "2027-02-21T18:29:00.000Z",
@@ -4020,27 +4200,6 @@
    "description": "CAMPUSX PRESENTSMARKATHON 2026 12-HOUR GO-TO-MARKET CHALLENGEYou Built It. Now Take It to the Market.A high-energy, real-world startup challenge designed for idea-stage innovators, prototype builders, and early-stage startups to validate their ideas, reach real customers, and make their first sales.ABOUT THE EVENTMarkathon 2026 is not another hackathon. It is a market-driven startup challenge where participants move beyond building products and focus on selling them.In this challenge, participants will turn their ideas into marketable offers, identify their target customers, interact with real users, promote their startups, and work towards generating their first sales.Whether you have just an idea, a working prototype, an MVP, or an early-stage product, Markathon gives you an opportunity to test your startup in the real world.WHAT WILL YOU DO?Build Your Offer: Turn your idea or product into something customers want to buy.Identify Your Customers: Define your target audience and ideal customer profile.Talk to Real Users: Understand customer needs, pain points, and feedback.Market Your Startup: Promote your product and experiment with marketing strategies.Make Your First Sales: Con…"
   },
   {
-   "id": "techsnap:https://techsnap.in/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-a5342f28",
-   "source": "TechSnap",
-   "title": "YSecCyber Beginner CTF — 20 Challenges, One Night",
-   "link": "https://techsnap.in/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-a5342f28",
-   "image": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797860927.png",
-   "posted": "2026-12-22T19:39:45.574Z",
-   "start": "2026-12-24T12:30:00.000Z",
-   "end": "2026-12-24T20:30:00.000Z",
-   "organizer": "",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon",
-    "coding-contest"
-   ],
-   "fee": "",
-   "description": "YSecCyber Beginner CTF — 20 Challenges, One Night is an online event. Find details and register through Techsnap."
-  },
-  {
    "id": "techsnap:https://techsnap.in/hackathons/openverse-26-ca428cf6",
    "source": "TechSnap",
    "title": "OpenVerse '26",
@@ -7597,28 +7756,6 @@
    "description": "Got an eye for brands? Bring it to Brand Storm Ahemdabad Zonals, a flagship design competition of HiRes'27, IIT Roorkee, presented by Menthra AI. HiRes is the annual student-run design convergence held at IIT Roorkee, organised by Design Studio, bringing together designers, creators and students from colleges across India. Brand Storm challenges teams to build a complete brand from a live brief: name, logo, visual identity and a launch campaign that brings the brand to life. The Ahemdabad edition, hosted at GLS University, Ahemdabad, gives student designers the opportunity to present their work before design professionals and judges. Top-performing teams will earn direct entry to the Grand Finale of Brand Storm at HiRes'27, held at IIT Roorkee from 29–31 January 2027. Why Participate? Direct qualification for the Grand Finale of Brand Storm at IIT Roorkee Present your work before design professionals and industry experts Feedback and networking with the design community Share of a ₹70,000 prize pool, certificates and goodies Competition Structure: Round 1: Registration Register through Unstop. Open to undergraduate and postgraduate students from any college and any stream. Team si…"
   },
   {
-   "id": "unstop:1874481",
-   "source": "Unstop",
-   "title": "My 2027: Make It Happen Night | AI-Powered Vision & Creativity Experience ",
-   "link": "https://unstop.com/competitions/my-2027-make-it-happen-night-ai-powered-vision-creativity-experience-allenhouse-business-school-abs-kanpur-1874481",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2689f883ca2_google_student_ambassador_make_it_happen_night.jpg",
-   "posted": "2026-12-19T15:51:32.000Z",
-   "start": "2026-12-20T00:30:00.000Z",
-   "end": "2026-12-25T00:30:00.000Z",
-   "deadline": "2026-12-25T00:30:00.000Z",
-   "organizer": "Allenhouse Business School (ABS), Kanpur",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "My 2027: Make It Happen Night Turn Your 2027 Goals Into Reality! What if you could plan your future, visualise your dreams and bring them to life using AI? Get ready for an exciting AI-powered experience under the Google Student Ambassador Program, featuring Google's creative AI tools! What Will You Explore? Gemini – Plan your 2027 goals and turn ideas into actionable plans. Google Docs – Organise your thoughts and structure your vision. Nano Banana – Create your personalised AI-powered Vision Board. Lyria – Generate your own original motivational track. What Will You Create? By the end of this experience, you'll have: A Google Doc outlining your 2027 vision. A creative, personalised 2027 Vision Board. An original 15–30 second motivational track. Exciting Rewards Chance to win a Google Pixel Phone. Winner's Certificate. Participation Certificate for every participant. Event Details: Event: My 2027: Make It Happen Night ️Date: 26 December 2026 Time: 7:00 PM IST Mode: Online Platform: Google Meet Registration: Free Don't Just Make Resolutions. Turn Your Imagination Into Action!"
-  },
-  {
    "id": "unstop:1851375",
    "source": "Unstop",
    "title": "HACKMoR 2027",
@@ -8805,28 +8942,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "National Bio-Innovation Challenge 2026 Team BGI collaboration with Fakir Mohan University, Balasore, Odisha. Theme:- From Bio-Concepts to Real-World Impact: Innovating for a Sustainable Future BioSens Groups of Innovation (BGI) presents the National Bio-Innovation Challenge 2026, a free, online national-level innovation challenge designed to encourage student creativity, biological and sustainable problem-solving, and cross-disciplinary collaboration with Fakir Mohan University. Event Details: Event Dates: [14 - 15 January 2027] Mode: Online Participation Fee: Free Eligible Participants: Open For All Daily Time Window: Between 5:00 PM and 8.00 PM IST] (exact session and pitch timings will be announced later) Key Highlights: Expert-led ses/sions and interactive discussions in bio-innovation, life sciences, and sustainable technology. Opportunities to learn directly from educators, researchers, scientists, and industry innovators. National Bio-Innovation Idea Challenge focusing on impactful solutions in healthcare, agriculture, environment, and bio-inspired tech. Two-Stage Evaluation: PPT or PDF-based idea submissions in Round 1, followed by the selection of the Top 20% finalists fo…"
-  },
-  {
-   "id": "unstop:1871110",
-   "source": "Unstop",
-   "title": "Anime Quiz",
-   "link": "https://unstop.com/quiz/anime-quiz-elan-nvision-2027-iit-hyderabad-1871110",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b24414a9c0cc_vertical_black.png",
-   "posted": "2026-12-18T05:55:49.000Z",
-   "start": "2026-12-16T20:03:33.000Z",
-   "end": "2026-12-24T20:03:33.000Z",
-   "deadline": "2026-12-24T20:03:33.000Z",
-   "organizer": "Indian Institute of Technology (IIT), Hyderabad",
-   "city": "Sangareddi",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "prize": "₹10,000",
-   "team": "1–5 members",
-   "description": "Welcome to the Anime Quiz - by Indian Institute of Technology (IIT), Hyderabad! Step into a quiz experience in Quizzes & Treasure Hunt, hosted by IIT Hyderabad. About the Opportunity: Anime Quiz is an offline quiz opportunity by Indian Institute of Technology (IIT), Hyderabad, in the Quizzes & Treasure Hunt category. Take part with a team and put your anime knowledge to the test. Bring your team to IIT Hyderabad for the Anime Quiz, where you can compete for prizes. It’s a chance to enjoy a shared quiz experience and see how your team performs. Competition Structure: Anime Quiz: Come to IIT Hyderabad to participate in the quiz and compete for exciting prizes. Rewards and Prizes: Gather your team and take the next step toward the Anime Quiz at IIT Hyderabad! Note to Participants: Some competition details are currently undergoing minor updates. Please check back soon for the revised schedule and guidelines. Thank you for your patience!"
   },
   {
    "id": "unstop:1871146",
@@ -14746,28 +14861,6 @@
    "prize": "",
    "team": "1–3 members",
    "description": "Ideathon – 24 Hour Innovation Challenge Ideathon is a 24-hour brainstorming challenge where participants aim to develop the best possible solution to a real-world problem statement related to a business plan or product. Teams will utilize their problem-solving skills, creativity, and teamwork to devise smart and practical solutions for real-life business or product-related challenges. Flow of the Event On-the-Spot Problem Statement The challenge kicks off with the revelation of a unique and thought-provoking problem statement, setting the stage for 24 hours of intense brainstorming. Collaborative Environment Teams will analyze the problem, ideate, and develop a compelling solution, which they will present to a panel of esteemed judges. Rules Each participant can register in only one team. Registered teams are required to be physically present at IIT Jodhpur for the event. The challenge will span 24 hours, during which the problem statement will be addressed, and the final presentation must be submitted before the deadline. NOTE - Based on the initial evaluation, the top 25 teams will be shortlisted and invited to present their solutions before the judging panel. Solutions will be…"
-  },
-  {
-   "id": "unstop:1849632",
-   "source": "Unstop",
-   "title": "We4Tech 6.5",
-   "link": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a682d0a2b8_copy_of_logos_20261208_110812_0000.png",
-   "posted": "2026-12-10T11:03:52.000Z",
-   "start": "2026-12-11T18:30:00.000Z",
-   "end": "2027-02-12T12:30:00.000Z",
-   "deadline": "2026-12-26T18:29:00.000Z",
-   "organizer": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
-   "city": "Mumbai",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "hackathon"
-   ],
-   "prize": "₹1,60,000",
-   "team": "3–6 members",
-   "description": "We4Tech 6.5 – From Ideas to Impact Are you ready to turn your ideas into impactful technological solutions? We4Tech 6.5 is a problem-solving hackathon that brings together creative minds, aspiring innovators and technology enthusiasts to tackle real-world challenges through technology. Organised as part of WeBiz 2027, this hackathon invites undergraduate and postgraduate students from diverse academic backgrounds to collaborate, innovate and develop solutions that address practical challenges. Participants will have the opportunity to identify meaningful problems, propose innovative solutions, develop working prototypes or demonstrable proofs of concept, and present their ideas before an expert jury. Suggested Innovation Tracks Participants can explore challenges across the following domains: Artificial Intelligence & Machine Learning: Intelligent systems, automation and data-driven solutions. Sustainability: Technology-driven solutions for environmental and social sustainability. FinTech: Innovative solutions for financial inclusion, digital finance and financial accessibility. HealthTech: Technology-enabled approaches to healthcare challenges. EdTech: Solutions that improve lear…"
   },
   {
    "id": "unstop:1854064",

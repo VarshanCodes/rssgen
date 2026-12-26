@@ -6,9 +6,23 @@
 <description>Upcoming events in Pune</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/pune.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 25 Dec 2026 19:03:58 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>eChai Startup Demo Day Pune</title>
+<link>https://techsnap.in/events/echai-startup-demo-day-pune-37285382</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/echai-startup-demo-day-pune-37285382</guid>
+<pubDate>Sat, 26 Dec 2026 01:49:19 GMT</pubDate>
+<dc:creator><![CDATA[eChai Pune Startup Network]]></dc:creator>
+<category>Competitions</category>
+<category>Pune</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/1/3/e/6/600_514445094.jpeg" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Pune, Maharashtra · eChai Ventures will be hosting the December 2026 edition of &quot;eChai Startup Demo Day in Pune&quot; on 26th December, Saturday from 4 pm to 6 pm w/ Ideas to Impacts Hub, Baner. Register for Free, Open to All. eChai Demo Days are held every last Saturday of the month in Pune. It is a platform for promising…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/1/3/e/6/600_514445094.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Pune, Maharashtra</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> eChai Pune Startup Network</li></ul><p>eChai Ventures will be hosting the December 2026 edition of &quot;eChai Startup Demo Day in Pune&quot; on 26th December, Saturday from 4 pm to 6 pm w/ Ideas to Impacts Hub, Baner. Register for Free, Open to All. eChai Demo Days are held every last Saturday of the month in Pune. It is a platform for promising startups from the community to present their ventures, get early feedback and engage with investors, enablers &amp; the community. Join us to pitch your startup in front of our community and panel along with networking, and an open community house, and more...</p><p>Source: TechSnap · <a href="https://techsnap.in/events/echai-startup-demo-day-pune-37285382">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/1/3/e/6/600_514445094.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/1/3/e/6/600_514445094.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/1/3/e/6/600_514445094.jpeg"/>
+</item>
 <item>
 <title>Smart Mobility Innovation Challenge 2026</title>
 <link>https://techsnap.in/hackathons/smart-mobility-innovation-challenge-2026-83c0945e</link>

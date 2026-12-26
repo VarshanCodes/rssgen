@@ -6,9 +6,23 @@
 <description>Upcoming events in Nagpur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/nagpur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 25 Dec 2026 19:03:58 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:50:08 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>AWS Builder Center &amp; Introduction to AI</title>
+<link>https://techsnap.in/events/aws-builder-center-introduction-to-ai-b6a1ee66</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/aws-builder-center-introduction-to-ai-b6a1ee66</guid>
+<pubDate>Sat, 26 Dec 2026 01:49:19 GMT</pubDate>
+<dc:creator><![CDATA[AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur]]></dc:creator>
+<category>Other Events</category>
+<category>Nagpur</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/3/7/6/c/600_537614188.jpeg" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 – 27 Dec 2026 · Nagpur, Maharashtra · Join the AWS Student Builder Group at Ratan Tata Maharashtra State Skills University for a session on cloud computing and building with AWS. Whether you&#39;re just getting started or already working on projects, come learn, ask questions and meet fellow student builders. What to expect - An introducti…]]></description>
+<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/3/7/6/c/600_537614188.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026 – 27 Dec 2026</li><li><b>📍 Where:</b> Nagpur, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur</li></ul><p>Join the AWS Student Builder Group at Ratan Tata Maharashtra State Skills University for a session on cloud computing and building with AWS. Whether you&#39;re just getting started or already working on projects, come learn, ask questions and meet fellow student builders. What to expect - An introduction to AWS and core cloud concepts - A look at how students can build real projects on AWS - Guidance on learning resources and career paths in cloud - Open Q&amp;A and networking Who should attend: Students, beginners and anyone curious about cloud technology. No prior AWS experience is needed.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/aws-builder-center-introduction-to-ai-b6a1ee66">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://secure.meetupstatic.com/photos/event/3/7/6/c/600_537614188.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/3/7/6/c/600_537614188.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/3/7/6/c/600_537614188.jpeg"/>
+</item>
 <item>
 <title>Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity</title>
 <link>https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657</link>
