@@ -1,7 +1,952 @@
 {
- "updated": "2026-12-26T17:51:22.306Z",
- "count": 1010,
+ "updated": "2026-12-26T22:27:42.074Z",
+ "count": 1041,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/gavs-hackathon-ffb5bc5a",
+   "source": "TechSnap",
+   "title": "GAVS Hackathon",
+   "link": "https://techsnap.in/hackathons/gavs-hackathon-ffb5bc5a",
+   "image": "https://hackcultureplatform.blob.core.windows.net/event-assets/hackathons/6abe7b377df522bb370647b4/upload_1792062147181_ecvea9.webp",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T03:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "Tech4Bharath. Join GAVS Hackathon by An Initiative of Karnataka Arya Vysya Mahasabha on HackCulture. Register now for this hackathon!"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/codeofduty-hackathon-09b52db0",
+   "source": "TechSnap",
+   "title": "CodeOfDuty Hackathon",
+   "link": "https://techsnap.in/hackathons/codeofduty-hackathon-09b52db0",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b228330d0545_codeofduty-hackathon.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:30:56.000Z",
+   "end": "2027-01-06T04:30:45.000Z",
+   "organizer": "WeCodeCoders",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "CodeOfDuty Hackathon is a hackathon organised by WeCodeCoders, listed on Unstop. Applications close on 26 Dec 2026."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/hacksmith-got-builders-vol-1-1938bf7a",
+   "source": "TechSnap",
+   "title": "Hacksmith Got Builders ! VOL 1",
+   "link": "https://techsnap.in/hackathons/hacksmith-got-builders-vol-1-1938bf7a",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7k/3fc96480-c122-4519-8fbe-6584feecb18f.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:30:00.000Z",
+   "end": null,
+   "organizer": "HACKSMITH INDIA",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "Learn it. Build it. Demo it. All in one day at IIT Patna. Hacksmith Got Builders Vol 1 is a one-day solo buildathon and workshop for students, developers, designers and first-time founders. Come with an idea or find one in the room, build it yourself with ChatGPT Plus, and leave with something that works. ₹9 lakh+ in credits and perks is up for grabs across the event.* 🛠️ WHAT YOU'LL BUILD One working project that solves a real problem, built by you on 27th December."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/nextgen-stem-hackathon-2f850406",
+   "source": "TechSnap",
+   "title": "NextGen STEM Hackathon",
+   "link": "https://techsnap.in/hackathons/nextgen-stem-hackathon-2f850406",
+   "image": "https://dash.hackathons.hackclub.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjI2MCwicHVyIjoiYmxvYl9pZCJ9fQ==--85673f23905b88b1abfc397d3dfcf0aff0769979/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fbGltaXQiOlsxOTIwLDEwODBdfSwicHVyIjoidmFyaWF0aW9uIn19--0cb308658042f2d6b36d86bf03f4df0c63838d0b/Screenshot%202026-11-08%20192100.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-26T23:59:00.000Z",
+   "end": "2027-01-02T23:59:00.000Z",
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "NextGen STEM Hackathon is an online hackathon, listed on Hack Club's hackathon directory (hackathons for high-school and early college students)."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/call-for-volunteers-merry-hacks-15c2d7e6",
+   "source": "TechSnap",
+   "title": "Call For Volunteers (Merry Hacks)",
+   "link": "https://techsnap.in/hackathons/call-for-volunteers-merry-hacks-15c2d7e6",
+   "image": "https://images.lumacdn.com/uploads/og/39e505bb-b1dd-4686-84c2-64025d44af8f.jpg",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:30:00.000Z",
+   "end": null,
+   "organizer": "Shubhi Mathur",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "Merry Hacks🎄 is looking for volunteers to help make this festive hackathon a great experience for everyone. Join Stripe Indore Community and Nerds Room at Indore and be part of the team bringing the event to life, from helping Participants to keeping things running smoothly throughout the day. Ready to join, and add some extra cheer to Merry Hacks? Sign up to volunteer and help make it a memorable event. 📅 Date :27 December 2026 📍Location: Walkover, Indore What you'll get? Certificate of volunteering Goodies for best volunteer of the day Networking benefits and a lot more....🎊"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/texus-2027-b7416708",
+   "source": "TechSnap",
+   "title": "Texus 2027",
+   "link": "https://techsnap.in/hackathons/texus-2027-b7416708",
+   "image": "https://assets.devfolio.co/hackathons/4470b13a397a413ca598d4413820eee5/assets/cover/812.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-26T19:45:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "# Hackverse\"27 – 24 Hours. Build What's Next. Hackverse\"27 is a national-level, 24-hour hackathon organised by the **Department of Computer Science and Engineering, SRM Institute of Science and Technology, Ramapuram, Chennai**. It brings together student developers, engineers, designers and innovators from colleges and universities across India. The hackathon gives young builders a space to turn bold ideas into working technology by taking on real-world challenges through innovation, creativity and teamwork."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/dataforge-e-summit-27-6bfb4391",
+   "source": "TechSnap",
+   "title": "DATAFORGE || E-Summit'27",
+   "link": "https://techsnap.in/hackathons/dataforge-e-summit-27-6bfb4391",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b2a89e4e9a66_dataforge-e-summit27.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-26T18:30:00.000Z",
+   "end": "2027-01-30T18:30:00.000Z",
+   "organizer": "Indian Institute of Technology Roorkee",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon",
+    "conference"
+   ],
+   "fee": "",
+   "description": "DATAFORGE || E-Summit'27 is a hybrid hackathon organised by Indian Institute of Technology Roorkee in Roorkee. Teams can have 2 to 5 members. Open to: Undergraduate, Postgraduate, Engineering Students, Management, Arts, Commerce, Sciences & Others, Law. Cash prizes total ₹80,000. Applications close on 26 December 2026. Topics: AI/ML, GenAI, Computer Vision, NLP."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/codepulse-48-national-hackathon-cdd7d1ef",
+   "source": "TechSnap",
+   "title": "CodePulse 48 - National Hackathon",
+   "link": "https://techsnap.in/hackathons/codepulse-48-national-hackathon-cdd7d1ef",
+   "image": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795614843.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:30:51.000Z",
+   "end": "2027-01-06T04:31:00.000Z",
+   "organizer": "WeCodeCoders",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "CodePulse 48 - National Hackathon is a hackathon organised by WeCodeCoders, listed on Unstop. Applications close on 25 Dec 2026."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/ship-night-at-hackyard-house-ship-it-or-sell-it-before-midnight-aac8750b",
+   "source": "TechSnap",
+   "title": "Ship Night at Hackyard House: Ship It or Sell It Before Midnight",
+   "link": "https://techsnap.in/hackathons/ship-night-at-hackyard-house-ship-it-or-sell-it-before-midnight-aac8750b",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ug/5b7aba24-8b7d-4eca-a020-8a4d0dcf004b.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-28T14:30:00.000Z",
+   "end": "2026-12-28T20:30:00.000Z",
+   "organizer": "Hackyard",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "Ship it or sell it before midnight. Ship Night is a casual all-night build-and-sell night at Hackyard House in Bengaluru, hosted by the founders living in the house. Bring your laptop and your product, and spend the evening building with us. Two tracks Ship: get a feature live tonight. Sell: close a paying user tonight. How it runs Every rupee earned during the night goes up on the Revenue Wall, live. At midnight it's Demo or Die: 90 seconds each to show what you shipped or sold. No prizes and no judges, just the Demo or Die feeling. Free drinks and snacks all night."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/national-hackathon-on-innovation-to-enterprise-nhi2e-fb1ca8be",
+   "source": "TechSnap",
+   "title": "National Hackathon on Innovation to Enterprise (NHI2E)",
+   "link": "https://techsnap.in/hackathons/national-hackathon-on-innovation-to-enterprise-nhi2e-fb1ca8be",
+   "image": "https://internshala-competitions.s3.ap-south-1.amazonaws.com/competitions/wp-content/uploads/2026/12/04120457/Innovation-to-Enterprise-Hackathon-2026-1.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-28T04:30:00.000Z",
+   "end": "2026-12-29T11:00:00.000Z",
+   "organizer": "Erode Sengunthar Engineering College",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "Participate in NHI2E 2026, a national innovation hackathon at Erode Sengunthar Engineering College. Develop prototypes and explore startup opportunities."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/dsa-challenge-2026-673504da",
+   "source": "TechSnap",
+   "title": "DSA CHALLENGE 2026",
+   "link": "https://techsnap.in/events/dsa-challenge-2026-673504da",
+   "image": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797684096.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-26T18:30:00.000Z",
+   "end": null,
+   "organizer": "Sri Venkateswara College of Engineering",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "fee": "",
+   "description": "DSA CHALLENGE 2026 is an online event organised by Sri Venkateswara College of Engineering. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/from-prompt-to-3d-lucknow-edition-d690f847",
+   "source": "TechSnap",
+   "title": "From Prompt to 3D – Lucknow Edition",
+   "link": "https://techsnap.in/events/from-prompt-to-3d-lucknow-edition-d690f847",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uj/579e1680-2f1b-4127-830f-6246cfdcdc49.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T06:30:00.000Z",
+   "end": null,
+   "organizer": "EtriqAI Developers",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "From Prompt to 3D – Lucknow Edition Join the WhatsApp community: [contact on the official page] ​What if you could turn a simple text prompt into a 3D creation? Join us for From Prompt to 3D, an interactive, hands-on meetup powered by Tripo AI, where creativity meets artificial intelligence. Explore how AI is transforming the world of 3D modelling and digital content creation, making it easier to turn ideas and imagination into 3D assets. This meetup is designed for developers, designers, creators, AI enthusiasts, and anyone curious about the future of AI-powered 3D creation."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/batch-orientation-roadmap-to-high-paying-tech-careers-in-the-ai-era-ds-66ccce6f",
+   "source": "TechSnap",
+   "title": "Batch Orientation: Roadmap to High-Paying Tech Careers in the AI Era | DSA, System Design & AI Skills | Mayank Jha, Master on Codeforces",
+   "link": "https://techsnap.in/events/batch-orientation-roadmap-to-high-paying-tech-careers-in-the-ai-era-ds-66ccce6f",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y5/196963ce-0b12-40e3-8961-c6497198c4ec.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T11:30:00.000Z",
+   "end": null,
+   "organizer": "Coding Blocks - Noida Center",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Batch Orientation: Roadmap to High-Paying Tech Careers in the AI Era | DSA, System Design & AI-Native Skills | Ft. Mayank Jha, Master on Codeforces 🚀 AI is transforming how companies build products, develop software and hire engineers. However, strong problem-solving abilities, Data Structures & Algorithms, System Design and core computer science fundamentals remain essential for cracking technical interviews at top product-based companies."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/cloud-native-ralamandal-trek-f4e4500e",
+   "source": "TechSnap",
+   "title": "Cloud Native Ralamandal Trek",
+   "link": "https://techsnap.in/events/cloud-native-ralamandal-trek-f4e4500e",
+   "image": "https://images.lumacdn.com/uploads/wr/ac2b01c1-2d2d-49f1-8696-5f0b810f7789.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T03:30:00.000Z",
+   "end": null,
+   "organizer": "Cloud Native Indore",
+   "city": "Ralamandal",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Cloud Native Ralamandal Trek A Morning of Nature, Adventure & Community! Join us for an exciting morning trek to Ralamandal, Indore, where technology enthusiasts, cloud-native learners, and adventure lovers come together beyond their screens! Let's take a break from our daily routines, explore nature, connect with like-minded people, and build meaningful connections in the fresh air."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/future-of-mobility-a-speculative-design-workshop-c4a97b3f",
+   "source": "TechSnap",
+   "title": "Future of Mobility: A Speculative Design Workshop",
+   "link": "https://techsnap.in/events/future-of-mobility-a-speculative-design-workshop-c4a97b3f",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9o/1c914cfb-a715-46cf-a0cc-661554c94d48.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T09:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "fee": "",
+   "description": "Future of Mobility A Speculative Design Fiction Workshop The way we move is changing. Electric vehicles, autonomous systems, flying taxis, drones, AI-powered mobility, shared transportation, and new forms of urban infrastructure are already challenging our assumptions about how people and things move. At the same time, cities are grappling with congestion, climate, accessibility, safety, and how we use public space."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/gaming-chill-delhi-a-relaxed-year-end-gamers-meetup-with-no-rankings-41ba19f7",
+   "source": "TechSnap",
+   "title": "Gaming & Chill Delhi: A Relaxed Year-End Gamers Meetup With No Rankings",
+   "link": "https://techsnap.in/events/gaming-chill-delhi-a-relaxed-year-end-gamers-meetup-with-no-rankings-41ba19f7",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/uo/6eb50aae-e944-4d9a-accd-5b43e79cf333.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T06:30:00.000Z",
+   "end": null,
+   "organizer": "Anooj Gupta (community gaming host)",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "Free, no-pressure year-end gamers meetup with casual multiplayer games and icebreakers, Delhi, Sun 27 Dec 2026, 12–5:30 pm IST. Approval required; venue TBA."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/codegram-round-1-964d3c4f",
+   "source": "TechSnap",
+   "title": "CODEGRAM Round 1",
+   "link": "https://techsnap.in/events/codegram-round-1-964d3c4f",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_2eyQAws",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T18:20:50.000Z",
+   "end": "2026-12-27T19:20:50.000Z",
+   "organizer": "GDG on Campus Inderprastha Engineering College - Ghaziabad, India",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "coding-contest"
+   ],
+   "fee": "",
+   "description": "About this event Welcome to Codegram Round 1 — a competitive programming contest built to challenge your problem-solving skills. Organized by Codegram in collaboration with Google Developer Groups (GDG-IPEC), Codegram Round 1 brings together competitive programmers and developer communities for an individual, timed contest hosted on Codeforces. Whether you're getting started with algorithms or already participate in competitive programming contests, this is an opportunity to test your skills against fellow programmers."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/atlassian-team-26-europe-key-highlights-icc-in-jsm-074a463f",
+   "source": "TechSnap",
+   "title": "Atlassian Team ’26 Europe: Key Highlights & ICC in JSM",
+   "link": "https://techsnap.in/events/atlassian-team-26-europe-key-highlights-icc-in-jsm-074a463f",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_1080,q_100,w_1080/v1/gcs/platform-data-atlassian/event_banners/CommunityThumb_IoQIup3.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T05:00:00.000Z",
+   "end": null,
+   "organizer": "Atlassian Community Events",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "conference"
+   ],
+   "fee": "",
+   "description": "Join us for an engaging session on the latest updates from Atlassian's Team ’26 Europe conference. Discover key insights..."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/virtual-event-for-new-members-and-discuss-where-and-when-we-can-meet-adfc7129",
+   "source": "TechSnap",
+   "title": "Virtual Event for new members and discuss where and when we can meet",
+   "link": "https://techsnap.in/events/virtual-event-for-new-members-and-discuss-where-and-when-we-can-meet-adfc7129",
+   "image": "https://secure.meetupstatic.com/photos/event/9/d/c/1/600_481420385.jpeg",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T13:30:00.000Z",
+   "end": null,
+   "organizer": "India MongoDB and NoSql Group",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "I am making this meeting so that people interested in MogoDB and NoSQL techniques in Bangalore can join this group and later we can decide where we can meet and discuss things further"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/inside-a-crashing-startup-live-60-min-builder-room-impactx-global-3d5bffcc",
+   "source": "TechSnap",
+   "title": "Inside a Crashing Startup — Live 60-Min Builder Room (ImpactX Global)",
+   "link": "https://techsnap.in/events/inside-a-crashing-startup-live-60-min-builder-room-impactx-global-3d5bffcc",
+   "image": "https://techsnap-beta.b-cdn.net/events/submission_banners/32470acd56734542bcf3c0cd77f83952.jpeg",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T13:30:00.000Z",
+   "end": "2026-12-27T13:30:00.000Z",
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Inside a Crashing Startup — Live 60-Min Builder Room (ImpactX Global) is an online event. Free to attend. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/munnurai-wrap-up-26-founder-meetup-85409d10",
+   "source": "TechSnap",
+   "title": "MUNNURAI WRAP UP'26 - FOUNDER MEETUP",
+   "link": "https://techsnap.in/events/munnurai-wrap-up-26-founder-meetup-85409d10",
+   "image": "https://images.lumacdn.com/uploads/xd/7c6554be-1932-4e26-b136-905024450986.jpg",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T11:30:00.000Z",
+   "end": null,
+   "organizer": "JAIJITHRAJA",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "Close out 2026 with an evening of founder stories, fresh ideas, and good conversations at MUNNURAI WRAP UP’26. Join fellow founders to swap lessons from the year, celebrate the wins, and talk about what’s next. Come ready to connect, share a few laughs, and raise a glass to the year ahead. We’ll meet on December 27."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/devfest-jammu-2026-5dfd15d5",
+   "source": "TechSnap",
+   "title": "Devfest Jammu 2026",
+   "link": "https://techsnap.in/events/devfest-jammu-2026-5dfd15d5",
+   "image": "https://media.konfhub.com/event_poster/2026/November/01/1793541984951-bcfc2d82-cd86-4b54-9512-adca8cd18d41.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:30:00.000Z",
+   "end": null,
+   "organizer": "Atul Sharma",
+   "city": "Iim Jammu, Jagti",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon",
+    "meetup"
+   ],
+   "fee": "",
+   "description": "ABOUT EVENT GDG DevFest Jammu brings together world-class experts in AI, Web, Cloud, and Mobile technologies to Jammu for an exciting day full of insightful sessions, interactive workshops, and tech showcases. Described by many as one of the premier community-driven conferences—for developers, by developers. Inspired by and uniquely tailored to the needs of the region's vibrant tech ecosystem, this year's theme focuses on accelerating the growth of the local developer community across diverse technical domains."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/beyond-ai-coding-from-project-planning-to-production-adc-meetup-b9d0071e",
+   "source": "TechSnap",
+   "title": "Beyond AI Coding: From Project Planning to Production | ADC Meetup",
+   "link": "https://techsnap.in/events/beyond-ai-coding-from-project-planning-to-production-adc-meetup-b9d0071e",
+   "image": "https://images.lumacdn.com/uploads/s0/1f6affb1-8348-4332-bebd-d580bec4a63a.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:30:00.000Z",
+   "end": null,
+   "organizer": "Ahmedabad Developer Club",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "AI is changing how developers build software, but writing code faster does not automatically mean building better software. This session looks at how developers can use AI-powered tools and open-source workflows to speed up development while keeping sound engineering practices in place. The session starts before the first line of code. We will cover what to prepare before beginning an AI-assisted project: requirements gathering, project architecture, documentation, technology selection, and how to give AI tools the right context to work with."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/deadlift-community-event-7a11f7e5",
+   "source": "TechSnap",
+   "title": "Deadlift Community Event",
+   "link": "https://techsnap.in/events/deadlift-community-event-7a11f7e5",
+   "image": "https://images.lumacdn.com/uploads/o3/81df461b-2ffd-4266-9d7e-a6a1dce951f0.png",
+   "posted": "2026-12-26T22:27:42.074Z",
+   "start": "2026-12-27T04:00:00.000Z",
+   "end": null,
+   "organizer": "The Thirties Club",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "NO EGO. NO LIMITS. JUST LIFT. 🏋️ THRYVE CLUB × VAULT bring you a Deadlift Community Event a morning dedicated to strength, performance and community. 📅 27 December, Sunday⏰ 9:30 AM📍 VAULT By Virat Kohli (Rohini Sector 10) Whether you're an experienced lifter or passionate about strength training, this is your chance to be part of the community. Please note: This is an invite-only event. Submitting the registration form does not guarantee entry. Selected participants will be contacted by our team."
+  },
+  {
+   "id": "unstop:1892683",
+   "source": "Unstop",
+   "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+   "link": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2f9daab0e5a_organisation_image-nIbtjq87z01670799074P392eNWTMy.png",
+   "posted": "2026-12-26T19:57:10.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-09T18:30:00.000Z",
+   "deadline": "2027-01-09T18:30:00.000Z",
+   "organizer": "E-Cell, IIT Bombay",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–4 members",
+   "description": "Overview: A 3-week national AI challenge by FirstCheq and E-Cell, IIT Bombay—free to enter, and you keep full IP rights to what you build. Go beyond a demo to a real problem, a working AI solution, proof of demand, and an investor-ready case. Top 10 finalists pitch live at E-Summit, IIT Bombay (24 Jan 2027). Tracks: Health; Learning & Skills; Money; Farming & Food; Work; Commerce & Creators; Climate & Energy; Open. Timeline: Registrations close: 3 Jan 2027 (extended) Checkpoint (company details + 5–7 slide deck): 4–7 Jan 2027 Round 1 submission (improved deck, 2-min working demo video, notes from 5+ user conversations, 10 matched investors/programmes): 10 Jan 2027, 23:59 IST Top 10 announced: 14 Jan 2027 | Build sprint & office hours: 15–22 Jan 2027 Live Finale (5-min pitch/demo + 5-min Q&A): 24 Jan 2027 Prizes & Investment: ₹3,00,000 cash pool across 10 awards (Winner ₹1,00,000; Runner-up ₹50,000; Best Student Team, Best Idea for Bharat, Best Live Demo, Most Real Traction, Best Women-Led Team, People's Choice, etc. at ₹25,000 each). Selected winners may be considered for ₹1–5 Cr investment offers from FirstCheq and partners after due diligence. Eligibility & Rules: 18+, living in…"
+  },
+  {
+   "id": "unstop:1892751",
+   "source": "Unstop",
+   "title": "Campus Ambassador Program",
+   "link": "https://unstop.com/competitions/campus-ambassador-program-plinth-2027-lnm-institute-of-information-technology-lnmiit-jaipur-1892751",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2fe7403f03a_unnamed.png",
+   "posted": "2026-12-26T19:51:23.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-20T18:30:00.000Z",
+   "deadline": "2027-01-20T18:30:00.000Z",
+   "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "All that you need to know about Campus Ambassador Program The PLINTH 2027 Tech Fest Campus Ambassador Program recognizes students who demonstrate a passion for technology, innovation, and campus engagement. This scholarship is awarded to students who show strong ambassador potential — individuals who can inspire peers, promote participation in tech-driven events, and represent their campus within a national innovation ecosystem. Selected students will be honored as PLINTH Tech Ambassadors and will receive exclusive recognition during the festival. Scholarship Benefits Official PLINTH Tech Ambassador Scholarship Certificate PLINTH Ambassador Badge and Festival Merchandise Free accommodation during PLINTH 2027 VIP access to flagship events and Pronites Letter of Recommendation from the PLINTH Organizing Committee Access to select sessions, speaker interactions, and tech networking meetups Opportunity to connect with innovators, founders, and student leaders across India Special recognition for top-performing student ambassadors Scholarship Objective This scholarship supports students who encourage innovation, learning, and participation in tech-driven events on campus. It recognizes…"
+  },
+  {
+   "id": "unstop:1893686",
+   "source": "Unstop",
+   "title": "Beyond Coding: How to Become a High-Impact Software Engineer in the Real World",
+   "link": "https://unstop.com/workshops-webinars/beyond-coding-how-to-become-a-high-impact-software-engineer-in-the-real-world-techbairn-1893686",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b09bcc556313_download.jpeg",
+   "posted": "2026-12-26T19:48:56.000Z",
+   "start": "2026-12-26T16:34:31.000Z",
+   "end": "2027-01-04T16:36:05.000Z",
+   "deadline": "2027-01-11T16:35:31.000Z",
+   "organizer": "TechBairn",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "workshop"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "Beyond Coding: How To Become A High-Impact Software Engineer In The Real World Is knowing how to code enough to become a successful software engineer? Not quite! The real world demands much more than writing clean code. From solving complex problems to making technical decisions and collaborating with teams, becoming a high-impact engineer requires the right combination of technical expertise and professional skills. Speaker: Avinash Singh Date: 26th December What You'll Explore: What separates an average developer from a high-impact software engineer. Essential skills required to succeed in real-world engineering environments. How to approach complex problems beyond just writing code. The importance of system thinking, ownership, and decision-making. Building effective collaboration and communication skills. How to grow professionally and create meaningful impact in engineering teams. Join the session to discover what the software industry truly expects from engineers and learn how to move beyond coding to become a developer who builds solutions, takes ownership, and makes a difference."
+  },
+  {
+   "id": "unstop:1879484",
+   "source": "Unstop",
+   "title": "QUESTCON CTF 27",
+   "link": "https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b294675d27bc_neon_cyberpunk_questcon_logo.png",
+   "posted": "2026-12-26T19:42:12.000Z",
+   "start": "2026-12-20T18:30:00.000Z",
+   "end": "2027-01-15T18:30:00.000Z",
+   "deadline": "2027-01-15T18:30:00.000Z",
+   "organizer": "OWASP Student Chapter PCCoE",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "coding-contest",
+    "competition"
+   ],
+   "prize": "₹45,000",
+   "team": "1–5 members",
+   "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER. QUESTCON CTF 2027 is a Jeopardy-style Capture The Flag (CTF) competition organized by the OWASP PCCOE Student Chapter, Department of Computer Engineering, Pimpri Chinchwad College of Engineering, Pune, and supported by State Street and IITB Trust Lab. The competition provides cybersecurity enthusiasts with an opportunity to solve technical challenges, discover hidden flags and demonstrate their cybersecurity and problem-solving skills. Event Details Date: 23 January 2027 Reporting Time: 8:30 AM IST Competition Time: 9:00 AM – 6:00 PM IST Duration: 9 hours Mode: Offline Venue: PCCOE Campus, Akurdi, Pune Format: Jeopardy-style CTF Team Size: 1–5 members Registration Fee: ₹100 per team Registration Deadline: 22 January 2027 Challenge Domains Web Security Cryptography Digital Forensics Reverse Engineering Binary Exploitation Open-Source Intelligence (OSINT) Steganography AI Security Miscellaneous (MISC) Eligibility and Team Formation Beginners and experienced cybersecurity enthusiasts are welcome. Individual and team participation is allowed. Inter-college and inter-specialization teams are allowed. Each participant can register as part of…"
+  },
+  {
+   "id": "unstop:1872848",
+   "source": "Unstop",
+   "title": "Walchand Imagine Cup 2027",
+   "link": "https://unstop.com/competitions/walchand-imagine-cup-2027-wic-walchand-imagine-cup-wce-mlscmicrosoft-learn-students-club-1872848",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b25426f25477_whatsapp_image_2026-12-18_at_3_43_28_pm.jpeg",
+   "posted": "2026-12-26T19:41:22.000Z",
+   "start": "2026-12-18T15:30:00.000Z",
+   "end": "2027-01-28T11:30:00.000Z",
+   "deadline": "2027-01-12T18:29:00.000Z",
+   "organizer": "WCE MLSC(Microsoft Learn Students' Club)",
+   "city": "Sangli",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹1,30,000",
+   "team": "1–4 members",
+   "description": "Walchand Imagine Cup 2027 (WIC 2027) is the second edition of an innovation-driven startup fest organized by the Microsoft Learn Students' Club (MLSC), Walchand College of Engineering, Sangli, in collaboration with the Walchand Engineering and Innovation Council (WEIC). The event aims to provide students from colleges across India with a platform to transform innovative ideas into practical and viable startup solutions. It focuses on both technical feasibility and business viability, encouraging participants to think beyond conventional hackathons. The competition consists of three stages: Round 1 – Ideation: Teams identify a real-world problem and propose an innovative solution through a PowerPoint presentation. Round 2 – MVP Development & Improvement: Shortlisted teams develop a Minimum Viable Product (MVP), refine their solutions and strengthen their business models. Final Round – Investor Pitch Days: Selected teams participate in offline mentoring sessions and present their solutions before a panel of judges, entrepreneurs and investors. The event is open to students from all colleges across India, with teams of 1–4 members. Participants can explore domains such as Health-Tech…"
+  },
+  {
+   "id": "unstop:1868282",
+   "source": "Unstop",
+   "title": "Deep Learning Workshop",
+   "link": "https://unstop.com/workshops-webinars/deep-learning-workshop-shaastra-2027-iit-madras-1868282",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2288d28ff84_shaastra_2027_black.png",
+   "posted": "2026-12-26T19:38:53.000Z",
+   "start": "2026-12-15T18:30:00.000Z",
+   "end": "2027-01-04T11:30:00.000Z",
+   "deadline": "2027-01-03T16:30:00.000Z",
+   "organizer": "Indian Institute of Technology (IIT), Madras",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants. Most of them have qualified grueling selection procedures of Research Programmes and elite companies and would be able to give you an overview of the topics from a career perspective as well. Stand out from the crowd in job applications by flaunting your certificate from Shaastra, IIT Madras! Gear up to be a champion in competitions by building strong fundamentals! Learn from the masters of the trade who have proved their mettle. For more information go through this Deep Learning Content Doc Schedule: Date : 4th Jan 2027 Session 1: 9 am to 12 pm Session 2: 2 pm to 5 pm Details: A Shaastra passport is MANDATORY for attending the workshop. Individuals must apply for a passport on the Shaastra Sales Portal. A workshop certificate will be provided by Shaastra IITM. Those who are unable to do so can apply for a passport at the IIT Madras campus. Refunds are not applicable. Participants attending workshops are eligib…"
+  },
+  {
+   "id": "unstop:1868399",
+   "source": "Unstop",
+   "title": "Investing in AI Era Workshop",
+   "link": "https://unstop.com/workshops-webinars/investing-in-ai-era-workshop-shaastra-2027-iit-madras-1868399",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b22935c76c13_shaastra_2027_black.png",
+   "posted": "2026-12-26T19:37:53.000Z",
+   "start": "2026-12-15T18:30:00.000Z",
+   "end": "2027-01-06T11:30:00.000Z",
+   "deadline": "2027-01-05T16:30:00.000Z",
+   "organizer": "Indian Institute of Technology (IIT), Madras",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "workshop"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants. Most of them have qualified grueling selection procedures of Research Programmes and elite companies and would be able to give you an overview of the topics from a career perspective as well. Stand out from the crowd in job applications by flaunting your certificate from Shaastra, IIT Madras! Gear up to be a champion in competitions by building strong fundamentals! Learn from the masters of the trade who have proved their mettle. Join this interactive workshop to enhance your financial literacy, explore AI’s role in investing, and make informed financial decisions for a secure future! For more information go through this Investing in AI Era content doc Schedule: Date : 6th Jan 2027 Session 1: 9 am to 12 pm Session 2: 2 pm to 5 pm Details: A Shaastra passport is MANDATORY for attending the workshop. Individuals must apply for a passport on the Shaastra Sales Portal. A workshop certificate will be provided by Sha…"
+  },
+  {
+   "id": "unstop:1893683",
+   "source": "Unstop",
+   "title": "Chaos Captain - Campus Ambassador Program 2027",
+   "link": "https://unstop.com/competitions/chaos-captain-campus-ambassador-program-2027-iim-bangalore-1893683",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ff147bc096_955638826_18054206012820025_7515583458153950480_n.jpg",
+   "posted": "2026-12-26T19:04:42.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-01T18:30:00.000Z",
+   "deadline": "2027-01-01T18:30:00.000Z",
+   "organizer": "IIM Bangalore",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "The Mission The Chaos Captains Program aims to build a strong network of student representatives across colleges to drive registrations, generate excitement, and amplify the reach of Unmaad 2027. As a Chaos Captain, your primary responsibility is to bring participants to Unmaad. Every registration counts, every promotion builds momentum, and every ticket brings us closer to the madness! Selection & Onboarding Upon selection, every Chaos Captain will receive: Unique Chaos Captain ID: A personalized referral code to track registrations generated by each Captain. Dedicated WhatsApp Group: A common communication channel for announcements, campaign updates, tasks, and coordination. Captain's Playbook: Guidelines, promotional creatives, registration links, and other resources to help drive engagementHow Will Your Points Be Verified? All activities are subject to verification by the Unmaad Core Team. Please submit clear and complete evidence. A Event Registrations Referral code: All registrations must be made using the Captain's unique referral code. Tracking: Registrations will be tracked through the Unstop backend. Eligibility: Points will be credited based on the completion status of…"
+  },
+  {
+   "id": "unstop:1893403",
+   "source": "Unstop",
+   "title": "FORE Got LIT | Genesis 2027",
+   "link": "https://unstop.com/competitions/fore-got-lit-genesis-2027-fore-school-of-management-new-delhi-1893403",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2fdf8469865_fls_logo.jpeg",
+   "posted": "2026-12-26T19:04:03.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-09T12:30:00.000Z",
+   "deadline": "2027-01-01T18:29:00.000Z",
+   "organizer": "FORE School of Management (FSM), New Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "2–4 members",
+   "description": "FORE Got LIT A Three-Round Literary Competition by FORE Literary Society, FORE School of Management, New Delhi | Genesis Think you can recognise a story from a single clue, reimagine the ending of a book, and improvise when the plot takes an unexpected turn? FORE Got LIT takes teams from book trivia to a few days of reading and creative writing, and finally to live storytelling on campus. Eligibility Open to all college students (UG and PG). Team size: Minimum 2 and maximum 4 members. Solo participation is not allowed. Inter-college teams are allowed. Inter-specialization teams are allowed. The same members must participate in all rounds. Changes are not allowed after registration without the organising committee's approval. Format Round 1: The Plot Thickens (Online Quiz on Unstop) | Open from registration until 1 January 2027 Teams can attempt the quiz any time after registering, until 1 January 2027, 11:59 PM. A timed literary quiz of 20 questions in 20 minutes. Identify books, authors, characters and famous lines from clues. +1 mark for each correct answer. No negative marking. One attempt per team, made by the team leader. Ties are broken by completion time. Up to 15 teams qua…"
+  },
+  {
+   "id": "unstop:1868324",
+   "source": "Unstop",
+   "title": "The Simulation Challenge",
+   "link": "https://unstop.com/competitions/the-simulation-challenge-iim-kashipur-1868324",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26bc954d849_tsc_logo.png",
+   "posted": "2026-12-26T19:01:35.000Z",
+   "start": "2026-12-20T04:30:58.000Z",
+   "end": "2027-01-13T18:29:41.000Z",
+   "deadline": "2026-12-27T18:29:58.000Z",
+   "organizer": "Indian Institute of Management (IIM), Kashipur",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹30,000",
+   "team": "1–1 members",
+   "description": "About: The Finance Club of IIM Kashipur brings to you The Simulation Challenge - An online trading simulation game where participants can use their trading strategies and maximize the returns of their virtual portfolio. In two online rounds, you'll be put to the test of your financial knowledge, trading skills, and investment understanding. Eligibility: The competition is open to all full-time students of any undergraduate, degree, or post-graduation courses, PAN India Individual participation Entry to this competition is free Round 1: The Simulation Round The first round will be a virtual trading round, where the participants will be provided with a sum of virtual money, which they will have to use to execute trades on real stocks during market hours for 5 trading days. The round will be held through an online platform - Neostox. Rules: The link to the Neostox platform for The Simulation Challenge will be provided, where the participants will have to register themselves. After registration, the participants will be provided with a sum of virtual money, which the participants will have to use to execute trades on the real stocks. Other rules will be stated on the platform page its…"
+  },
+  {
+   "id": "unstop:1888605",
+   "source": "Unstop",
+   "title": "Interview Fear Quiz – Test Your Interview Readiness with Kenowl",
+   "link": "https://unstop.com/quiz/interview-fear-quiz-test-your-interview-readiness-with-kenowl-kenowl-1888605",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ffcb834ea0_organisation_image-0vqmGPLlnL1322683929zyLv3Ph6HW.png",
+   "posted": "2026-12-26T18:52:47.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-17T13:30:00.000Z",
+   "deadline": "2027-01-13T18:29:00.000Z",
+   "organizer": "Kenowl",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹10,000",
+   "team": "1–1 members",
+   "description": "The Interview Fear Quiz by Kenowl 12 real interview moments. What would you say? Entries are open now and close on 13 January. Pick a track by the job you want, not by your degree. Tech: software, data, testing, electronics and other engineering roles Non-tech: sales, marketing, HR, finance, operations and support roles Round 1: quiz (online, open now until 13 January) 15 questions in 15 minutes. 12 are scored: 5 are the same for everyone and 7 are from your track. The last 3 ask how you prepare. If scores tie, the faster time wins. Each track has its own quiz. Open only the one for the track you picked, because only that one counts. The top 5 in each track go through. Round 2: interview (online, 16 and 17 January) All 10 finalists get a 15-minute mock interview with Kenowl's founding team on Google Meet, with feedback at the end. We score it out of 100: clear structure 30, real examples 30, thinking out loud 25, easy to follow 15. Your accent isn't scored. This is the last round, and it alone decides the ranks and prizes. Want to work with us? Tell us which role at the end of your interview. It doesn't affect your score, and it isn't a job offer. Prizes 1st: Rs 5,000 + Kenowl mer…"
+  },
+  {
+   "id": "unstop:1836331",
+   "source": "Unstop",
+   "title": "Kenowl Sales Challenge 2027 – Can You Sell What You Just Learned?",
+   "link": "https://unstop.com/competitions/kenowl-sales-challenge-2027-can-you-sell-what-you-just-learned-kenowl-1836331",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ffcd244d20_organisation_image-0vqmGPLlnL1322683929zyLv3Ph6HW.png",
+   "posted": "2026-12-26T18:52:26.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-22T13:30:00.000Z",
+   "deadline": "2027-01-17T18:29:00.000Z",
+   "organizer": "Kenowl",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "Kenowl Sales Challenge 2027 Can you sell a product you met last week? Up to 2 finalists get a paid sales internship. Entries are open now and close on 17 January. Round 1: sales situations (online, open now until 17 January) 10 real sales situations in 15 minutes. If scores tie, the faster time wins. The top 10 go through. Round 2: interview, the last round (online, 21 and 22 January) A 15-minute mock sales call with Kenowl's founding team on Google Meet. You can try Kenowl first in the live demo on kenowl.com. We score it out of 100: questions before the pitch 35, handling \"no\" 40, a clear next step 25. This round alone decides the ranks and prizes. We choose our interns from the 10 finalists, using Round 1 and this interview together. That decision isn't published on Unstop. We'll reply to each finalist personally by 30 January. Rewards Top 3: Kenowl merchandise + the Kenowl Pro plan 4th to 10th: the Kenowl Pro plan Up to 2 of the 10 finalists: a sales internship, online, 3 months, Rs 15,000 a month + incentives Any finalist can be chosen for the internship, whatever their rank. We may choose fewer than 2. The Pro plan is valid for a year. Interns who do well may be offered a fu…"
+  },
+  {
+   "id": "unstop:1893767",
+   "source": "Unstop",
+   "title": "The Impact Investor",
+   "link": "https://unstop.com/competitions/the-impact-investor-saarang-2027-sibm-pune-1893767",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ff74353d46_SIBMlogo.png",
+   "posted": "2026-12-26T18:47:41.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-23T10:30:00.000Z",
+   "deadline": "2027-01-08T18:29:00.000Z",
+   "organizer": "Symbiosis Institute of Business Management (SIBM), Pune",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹12,000",
+   "team": "1–3 members",
+   "description": "Many companies now describe themselves as green, ethical or good for society. Some of them mean it, and some of them are mostly telling a good story. The Impact Investor 2027: Good Company or Good Story? asks participants to act as analysts for an impact investor who wants to back only genuine companies. In each round, participants compare what a company says about itself with what its own numbers show. They spot the claims that do not hold up, give credit to the claims that do, and reach a clear verdict: invest or do not invest. The competition is organised by Caf-Fin, the Finance Club of SIBM Pune, as part of Saarang 2027, SIBM Pune’s social fiesta. Rules and Guidelines: A team shall consist of 1-3 members, with one designated team leader All rounds of the competition will be conducted online All team members must be from the same institute Participants should be pursuing an Undergraduate or above Degree in any domain There is no restriction on the number of teams from a single institute One student cannot be a part of more than one team No changes in team structure are permitted after the team is registered"
+  },
+  {
+   "id": "unstop:1881632",
+   "source": "Unstop",
+   "title": "HDL'HURDLE – INSTRONOVA 2K27",
+   "link": "https://unstop.com/competitions/hdlhurdle-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881632",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b300ba164c09_Jadavpur_university_logo.png",
+   "posted": "2026-12-26T18:47:21.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-16T18:29:00.000Z",
+   "deadline": "2027-01-16T18:29:00.000Z",
+   "organizer": "Jadavpur University (JU), Kolkata",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "2–4 members",
+   "description": "HDL'HURDLE – INSTRONOVA 2K27 Trace the Signal. Crack the Vault. HDL'HURDLE is a four-round technical competition designed to challenge participants in Digital Electronics, Verilog HDL, RTL design, debugging and logical circuit analysis. INSTRONOVA 2K27, the annual technical fest of the Department of Instrumentation and Electronics Engineering, Jadavpur University, invites you to HDL'HURDLE, a four-stage quest through Digital Electronics, Verilog HDL and RTL design. Assemble your crew, choose your moves wisely and level up as the vault grows harder to breach. The Quest Prologue (Online Quiz) Prove your grasp of digital electronics, Verilog and RTL basics through an online preliminary quiz. Level 1 · Tape Out (On Campus) Forge your circuits in Verilog, where every constraint is a lock and clever design is the key. Level 2 · Metastable (On Campus) The system flickers between truth and error. Hunt down the bugs in faulty designs and testbenches, and restore order. Level 3 · Black Box (On Campus) No labels. No blueprints. Only inputs, outputs and your power of deduction. Decode the hidden circuit and claim the vault. Team Requirements Party size: 2–4 participants. Teams will compete ac…"
+  },
+  {
+   "id": "unstop:1891447",
+   "source": "Unstop",
+   "title": "Chanakya's Boardroom: The King's Dilemma",
+   "link": "https://unstop.com/competitions/chanakyas-boardroom-the-kings-dilemma-fore-school-of-management-new-delhi-1891447",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb922f3b6e_1000121919.jpg",
+   "posted": "2026-12-26T18:42:16.000Z",
+   "start": "2026-12-26T18:30:00.000Z",
+   "end": "2027-01-09T18:29:00.000Z",
+   "deadline": "2027-01-04T18:29:00.000Z",
+   "organizer": "FORE School of Management (FSM), New Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹14,000",
+   "team": "3–4 members",
+   "description": "Genesis Inter-College Case Competition, Step into the emergency board of a struggling quick-delivery startup. Decide how to save it, re-examine your decision through three Chanakya-inspired lenses, and defend your strategy on a hand-made chart paper. No PPTs, no quiz, just decisions. Organised by Unmesh, Center for Indian Knowledge Systems, FORE School of Management. Step into the emergency board of a struggling quick-delivery startup. Decide how to save it, re-examine your decision through three Chanakya-inspired lenses, and defend your strategy on a hand-made chart paper. No PPTs, no quiz, just decisions. Eligibility Open to PGDM/MBA students from participating colleges. Team size: 3 to 4 members. Inter-college teams: Allowed. Inter-specialisation teams: Allowed. Team slots: Maximum 16 Format Inter-college case simulation with chart-paper presentation and jury evaluation. Rules The chart must be hand-made. A1 sheets, markers and sketch pens will be provided. Printed material and laptops are not allowed while making the chart. Phones and calculators may be used for calculations. The fund allocation must follow the conditions given in the Case Pack. The presentation must cover the…"
+  },
+  {
+   "id": "unstop:1893783",
+   "source": "Unstop",
+   "title": "Consultium",
+   "link": "https://unstop.com/competitions/consultium-bash-90-business-associates-special-hours-iit-bhu-1893783",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3009fe6fc74_IIT_BHU_logo.jpg",
+   "posted": "2026-12-26T18:41:26.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-10T11:30:00.000Z",
+   "deadline": "2027-01-03T04:30:00.000Z",
+   "organizer": "Indian Institute of Technology, Banaras Hindu University (IIT - BHU)",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–4 members",
+   "description": "Consultium, is an esteemed consulting case competition that challenges participants to tackle real-world business challenges and devise innovative solutions in a high-pressure, fast-paced environment. The competition format is designed to simulate the rigor and demands of a consulting career, requiring participants to work collaboratively in teams to present their solutions effectively to a panel of expert judges. To excel in Consultium, contestants must demonstrate exceptional analytical and critical thinking skills, as well as proficiency in communication and research. Don't miss this opportunity to test your abilities and showcase your talents in the field of consulting - register for Consultium today! Rules: Participants can participate in teams of 1-4. Participants' devices must have a speaker, mic, and camera in proper working conditions. There must not be technical issues from the participants' side. The organizing committee shall not be held responsible for any such issues. No disrespect shall be shown towards the judges. Strict actions will be taken against those who break the discipline of the competition. No entries will be entertained after the decided time limit. The…"
+  },
+  {
+   "id": "unstop:1881640",
+   "source": "Unstop",
+   "title": "BYTEBLITZ – INSTRONOVA 2K27",
+   "link": "https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30047eaaad9_Jadavpur_university_logo.png",
+   "posted": "2026-12-26T18:16:46.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-16T18:29:00.000Z",
+   "deadline": "2027-01-16T18:29:00.000Z",
+   "organizer": "Jadavpur University (JU), Kolkata",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–3 members",
+   "description": "BYTEBLITZ – INSTRONOVA 2K27 A two-round competitive programming contest by the Department of Instrumentation & Electronics Engineering, Jadavpur University. Both rounds are held offline on campus, on a single day. ELIGIBILITY & TEAMS Team size: 1–3 members Division 1 (Open Category): all years Division 2 (Junior Category): 1st and 2nd year teams only ROUND 1 Platform: HackerRank Problems: 7 Ranking: problems solved; ties broken by lowest penalty time Incorrect submissions incur a time penalty Top teams advance based on category-wise cutoffs announced by the organisers ROUND 2 Platform: Codeforces Problems: 6 per division One registered Codeforces handle per team Standard Codeforces point and penalty system Ranking: total points, then penalty time, separately for each division PRIZES & CERTIFICATES Prizes for the top teams in each division Certificates of Participation for all participants Certificates of Merit for all Round 2 finalists RULES Each team must bring at least one laptop Plagiarism, code sharing between teams or external assistance leads to immediate disqualification Decisions of the judges and organising committee are final"
+  },
+  {
+   "id": "unstop:1881634",
+   "source": "Unstop",
+   "title": "GRIDPULSE – INSTRONOVA 2K27",
+   "link": "https://unstop.com/competitions/gridpulse-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881634",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b300448a700a_Jadavpur_university_logo.png",
+   "posted": "2026-12-26T18:16:01.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-24T12:30:00.000Z",
+   "deadline": "2027-01-16T18:29:00.000Z",
+   "organizer": "Jadavpur University (JU), Kolkata",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "2–4 members",
+   "description": "GRIDPULSE – The Data Guesstimate Challenge | INSTRONOVA 2K27 Analysts are often asked for a number nobody has measured—and they still have to give one. GridPulse tests that skill. Organised by the Department of Instrumentation and Electronics Engineering, Jadavpur University as part of INSTRONOVA 2K27, GridPulse challenges teams to cut through ambiguity, reason from first principles, and back their estimates with structured logic and data. Competition Format Round 1 | Online Prelims: Aptitude Test An online elimination round testing quantitative aptitude, data interpretation, logical reasoning, and number sense. Top-scoring teams qualify for the offline finale. Round 2 | Offline Final: Guesstimates Format: 4 questions | 1 hour | Held in person (on campus). Each team receives a data pack and rough sheets to work out and submit their solutions. Judging Criteria: Problem breakdown and approach, quality of assumptions, effective use of provided data, and proximity to reality. Eligibility & Team Guidelines Team Size: 2–4 members Open to: Undergraduate students across all colleges and departments (mixed-branch teams are encouraged) Prizes 1st Place: INR 4,000 2nd Place: INR 2,000 3rd Pl…"
+  },
+  {
+   "id": "unstop:1881547",
+   "source": "Unstop",
+   "title": "NODE RUNNER – INSTRONOVA 2K27",
+   "link": "https://unstop.com/competitions/node-runner-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881547",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a5ae4d4c8d_logo.png",
+   "posted": "2026-12-26T18:14:34.000Z",
+   "start": "2026-12-24T18:30:00.000Z",
+   "end": "2027-01-24T06:30:00.000Z",
+   "deadline": "2027-01-16T18:29:00.000Z",
+   "organizer": "Jadavpur University (JU), Kolkata",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "country": "India",
+   "mode": "hybrid",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "2–4 members",
+   "description": "NODE RUNNER – INSTRONOVA 2K27 Follow the Current. Outsmart the Competition. NODE RUNNER is a high-stakes, four-round technical competition designed exclusively around Analog Electronics, testing participants' foundational knowledge, analytical rigor, circuit-debugging instincts, and circuit-design skills. Organised as part of INSTRONOVA 2K27, the inaugural departmental technical fest of the Department of Instrumentation and Electronics Engineering, Jadavpur University, this competition challenges participants to think like circuit engineers, collaborate under pressure, and solve progressively demanding analog circuit problems. Competition Structure The competition consists of four progressive rounds: Round 0 – Preliminary Quiz (Online): Open-registration timed online MCQ round testing core Electronics fundamentals. Shortlisting is based on score, with ties broken by submission time. Round 1 – Analytical Quiz (Offline – JU Salt Lake Campus): Exclusive to teams shortlisted from Round 0. A timed pen-and-paper assessment focused on Analog Circuit Analysis. Top teams advance to Round 2, with ties broken by accuracy in higher-weighted questions. Round 2 – Leanwire (Offline): Exclusive t…"
+  },
+  {
+   "id": "unstop:1893761",
+   "source": "Unstop",
+   "title": "Ranneeti",
+   "link": "https://unstop.com/competitions/ranneeti--1893761",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ff5fb12130_220px-Indian_Institute_of_Management_Raipur_logo.png",
+   "posted": "2026-12-26T18:03:01.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-02T18:00:00.000Z",
+   "deadline": "2026-12-31T18:30:00.000Z",
+   "organizer": "Indian Institute of Management (IIM), Raipur",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹5,000",
+   "team": "1–1 members",
+   "description": "Rewards & Recognition: Winner: ₹3,000 + Certificate of Excellence Runner-up: ₹2,000 + Certificate of Excellence Guidelines: This is an individual-only competition. The simulation will test real-time strategic thinking and analytical proficiency. All decisions regarding eligibility and final judgment rest with the Consulere team. Ensure you have a stable internet connection throughout the simulation event."
+  },
+  {
+   "id": "unstop:1893545",
+   "source": "Unstop",
+   "title": "Unboxing Chaos",
+   "link": "https://unstop.com/competitions/unboxing-chaos-fore-school-of-management-new-delhi-1893545",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ff85d82649_",
+   "posted": "2026-12-26T18:00:47.000Z",
+   "start": "2026-12-25T18:30:00.000Z",
+   "end": "2027-01-08T17:51:00.000Z",
+   "deadline": "2027-01-02T17:29:00.000Z",
+   "organizer": "FORE School of Management (FSM), New Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹10,000",
+   "team": "3–4 members",
+   "description": "Get a boring product. Make it iconic. Sell it through the chaos. Unboxing Chaos is a marketing and rebranding competition at Genesis 2027, and this is its very first edition. This challenge takes one line to explain: pick up the most boring product in the house and make people want it. Think of a pressure cooker or a comb, the kind of thing nobody has ever bragged about owning. Teams begin with an online brand quiz, then rebuild one such product with a new name, logo, tagline and reel. The six strongest teams pitch it live at FORE, where a chaos card changes the brief in front of the jury. Note: Round 3 will be held offline at FORE School of Management, New Delhi campus on 8 January 2027. All six finalist teams will pitch in person and will be evaluated by the jury on the same day. The 15 products are allotted through a live draw after Round 1, and the chaos cards stay sealed until the finale. Think you can make people queue up for a comb? Build your team, register and get ready for the chaos. Guidelines: • Eligibility: Undergraduate and postgraduate students from any college can participate. Registration is free. • Teams: Cross-functional teams are encouraged. Seniors and juniors…"
+  },
   {
    "id": "techsnap:https://techsnap.in/events/data-engineering-in-the-ai-era-aa4707a1",
    "source": "TechSnap",
@@ -109,6 +1054,28 @@
    "description": "An online contest in which you compare what an AI wrote with the source and find the mistake. Eligibility: Anyone aged 18 or over, from any country, degree or profession. Dates: 4 to 31 January 2027. Take the test once, at any time in this period. How to enter: Register and start right away at https://iapqb.org/en/challenge/ Format: 15 multiple-choice questions, 20 minutes. Web search and AI tools such as ChatGPT may be used. Language: English. The questions can also be shown in Arabic, Bengali, Chinese, French, Hindi, Indonesian, Japanese, Portuguese, Spanish, Turkish or Vietnamese. Entry fee: None Prizes: First, second and third prize (1 each): certificate and exam fee waiver. Merit award (top 10%): certificate. Results: Score and rank as soon as you submit. Winners: 5 February 2027, on the contest page and by email. Organiser: IAPQB (International AI Practice Qualification Board), Republic of Korea Contact: [email on event page] The fee waiver covers one IAPQBCertifiedAppliedAI Foundation exam (₹1,500 in India, GST included; KRW 44,000 elsewhere, VAT included), to be registered within 90 days of the announcement. IAPQBCertifiedAppliedAI is a private qualification registered und…"
   },
   {
+   "id": "unstop:1892674",
+   "source": "Unstop",
+   "title": "Startupshala Ideation Challenge",
+   "link": "https://unstop.com/competitions/startupshala-ideation-challenge-startupshala-1892674",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2f9ab72e638_startupshala_logo.png",
+   "posted": "2026-12-26T14:56:22.000Z",
+   "start": "2026-12-26T18:30:00.000Z",
+   "end": "2027-02-07T12:30:00.000Z",
+   "deadline": "2027-01-16T18:30:00.000Z",
+   "organizer": "StartUpShala",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹25,000",
+   "team": "1–3 members",
+   "description": "Have a startup idea? Tell us who it helps, how it works, and what you’d test first. The Startupshala Ideation Challenge is a free, online competition for students, recent graduates, and early-stage founders. Enter with a short idea brief. Shortlisted teams will develop a pitch deck, and finalists will pitch live to a jury. The competition offers an overall prize pool of ₹1,00,000 in total with ₹25,000 cash prizes, internship interviews, Startupshala certificates for the winning team, access to venture program and free idea publishing for the top 20 teams in the Startupshala Ideas Showcase. Eligibility and Team Formation Who can apply — Undergraduate and postgraduate students, recent graduates, and early-stage founders. Team size — Apply individually or in a team of up to four members. Inter-college teams — Allowed. Team members may come from different colleges or universities. Inter-specialisation teams — Allowed. Team members may come from different disciplines, programmes, or years of study. Idea stage — Concept, customer validation, and early prototype ideas are welcome. A registered company, working prototype, and revenue are optional. Sector — Open to all sectors. Choose a pr…"
+  },
+  {
    "id": "unstop:1882531",
    "source": "Unstop",
    "title": "HACKWARTS: THE 24-HOUR HACKATHON",
@@ -183,7 +1150,7 @@
    "posted": "2026-12-26T14:45:49.000Z",
    "start": "2026-12-25T18:30:00.000Z",
    "end": "2027-01-29T18:30:00.000Z",
-   "deadline": "2027-01-29T18:30:00.000Z",
+   "deadline": "2027-01-02T20:51:30.000Z",
    "organizer": "Mangalmay Institute of Management and Technology",
    "city": "",
    "state": "",
@@ -558,7 +1525,7 @@
    "posted": "2026-12-26T12:10:43.000Z",
    "start": "2026-12-16T18:30:00.000Z",
    "end": "2027-02-03T16:30:00.000Z",
-   "deadline": "2026-12-29T18:30:00.000Z",
+   "deadline": "2026-12-30T18:29:00.000Z",
    "organizer": "Manipal Institute of Technology,Manipal",
    "city": "Manipal",
    "state": "Karnataka",
@@ -646,7 +1613,7 @@
    "posted": "2026-12-26T11:27:19.000Z",
    "start": "2026-12-25T18:30:00.000Z",
    "end": "2027-01-10T11:30:00.000Z",
-   "deadline": "2026-12-30T18:31:00.000Z",
+   "deadline": "2027-01-03T04:30:00.000Z",
    "organizer": "Indian Institute of Technology, Banaras Hindu University (IIT - BHU)",
    "city": "",
    "state": "",
@@ -1053,6 +2020,28 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Studios love a familiar name. A sequel arrives with awareness already paid for, an audience already built and a fan base already waiting. But for every franchise that grows, another collapses under its own weight. This quiz covers sequels, prequels, reboots, legacy sequels, spin-offs, cinematic universes, cliffhangers, post-credit teasers and the delicate art of selling nostalgia without ruining it. Do you know why a sequel hides its number? Can you tell a reboot from a remake? Some stories are best left alone. Others, apparently, are not. Format Time Duration: 7 minutes Number of Questions: 20 Event Type: Individual Participation Scoring 1 point for each correct answer. No negative marking. Tie-breakers will be decided by the organizers."
+  },
+  {
+   "id": "unstop:1891724",
+   "source": "Unstop",
+   "title": "Lights, Camera, Action : Quiz 7: Sneaky Stunts & Viral Vibes",
+   "link": "https://unstop.com/quiz/lights-camera-action-quiz-7-sneaky-stunts-viral-vibes-iim-rohtak-1891724",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6981e594c0497_logo.png",
+   "posted": "2026-12-26T04:19:40.000Z",
+   "start": "2026-12-26T18:30:50.000Z",
+   "end": "2026-12-28T18:29:14.000Z",
+   "deadline": "2026-12-28T18:29:14.000Z",
+   "organizer": "Indian Institute of Management (IIM), Rohtak",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "competition"
+   ],
+   "prize": "",
+   "team": "1–1 members",
+   "description": "When posters and trailers are everywhere, the campaigns that get remembered are the ones that surprise. A fake missing-persons website. A city-wide puzzle. A meme that takes over a weekend. These stunts turn audiences into participants. This quiz covers guerrilla marketing, alternate reality games, flash mobs, meme culture, controversy marketing, user-generated content, the K-factor and the line between clever and dangerous. Do you know how a fake website launched a horror phenomenon? Can you tell viral from vanity? Buckle up. This one gets sneaky. Format Time Duration: 7 minutes Number of Questions: 20 Event Type: Individual Participation Scoring 1 point for each correct answer. No negative marking. Tie-breakers will be decided by the organizers."
   },
   {
    "id": "knowafest:https://www.knowafest.com/event/national-entrepreneurship-conclave-50-national-level-pitching-competition",
@@ -1615,26 +2604,6 @@
    ],
    "fee": "",
    "description": "🚀 Merry Hacks: Indore Build. Collaborate. Win. Join hundreds of passionate builders for an exciting day of AI, innovation, networking, and hands-on problem-solving! 📅 Date: 26 Dec 2026🕚 Time: 11:00 AM – 3:00 PM📍 Venue: Indore ✨ WHAT TO EXPECT? 💻 Hands-on AI Building Sessions🏆 Exciting Prizes & Exclusive Goodies🤝 Network with Developers, Founders & Creators💡 Solve Real-World Challenges🎓 Learn from Experienced Mentors📜 Digital Certificate for Every Participant 🔥 JOIN THE OFFICIAL COMMUNITY 👉 https://t.me/nerdsroom Get early access to registrations, venue announcements, event"
-  },
-  {
-   "id": "techsnap:https://techsnap.in/hackathons/scetathon-2-0-6513c8cd",
-   "source": "TechSnap",
-   "title": "Scetathon 2.0",
-   "link": "https://techsnap.in/hackathons/scetathon-2-0-6513c8cd",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b0fc400d3de7_scetathon-20.png",
-   "posted": "2026-12-25T19:03:09.142Z",
-   "start": "2026-12-25T18:30:00.000Z",
-   "end": null,
-   "organizer": "Sarvajanik College of Engineering and Technology (SCET), Surat",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "hybrid",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "Scetathon 2.0 is a hybrid hackathon organised by Sarvajanik College of Engineering and Technology (SCET), Surat in Surat. Teams can have 3 to 5 members. Open to: Arts, Commerce, Sciences & Others, Undergraduate, Postgraduate, Engineering Students. Cash prizes total ₹30,000. Applications close on 26 December 2026. Topics: Startups, Product Management."
   },
   {
    "id": "techsnap:https://techsnap.in/hackathons/navutkarsh-x-leo-hackathon-2026-innovate-build-solve-real-world-proble-76b3ad77",
@@ -2596,7 +3565,7 @@
    "link": "https://techsnap.in/events/kickoff-workshop-building-your-first-web-app-using-ai-studio-f3f22f2d",
    "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_LevyzyW",
    "posted": "2026-12-24T19:16:11.677Z",
-   "start": "2026-12-26T09:30:00.000Z",
+   "start": "2026-12-27T09:30:00.000Z",
    "end": null,
    "organizer": "GDG on Campus Lovely Professional University - Phagwara, India",
    "city": "Phagwara",
@@ -2805,8 +3774,8 @@
    "country": "",
    "mode": "online",
    "categories": [
-    "coding-contest",
-    "competition"
+    "hackathon",
+    "coding-contest"
    ],
    "prize": "₹3,000",
    "team": "1–2 members",
@@ -2850,7 +3819,7 @@
    "country": "",
    "mode": "online",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "₹3,00,000",
    "team": "3–4 members",
@@ -2894,7 +3863,7 @@
    "country": "",
    "mode": "online",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "₹10,000",
    "team": "1–3 members",
@@ -3537,28 +4506,6 @@
    "prize": "₹30,000",
    "team": "2–6 members",
    "description": "About Hack4Insights Hack4Insights is the flagship data hackathon of the ITM DataMinds Club, the academic club of ITM Skills University led by the Business Analytics Department. Teams get a real-world data challenge, 24 hours to turn raw data into insights and decisions, and a chance to pitch their solution to an expert jury. Decode. Design. Decide. Event timeline 21 Jan 2027, 9:00 AM (Day 1, Kickoff): the challenge pack is released and the 24-hour clock starts.(Online) 22 Jan 2027, 9:00 AM (Day 2, Build & Submit): the upload window closes. Submit your solution, documentation and pitch deck.(Online) 23 Jan 2027, 9:00 AM (Day 3, Finale): the Presentation Battle. Teams pitch their solutions to the judges. Prizes: ₹30,000 prize pool Winner: ₹15,000 1st Runner-up: ₹10,000 2nd Runner-up: ₹5,000 Eligibility Open to undergraduate and postgraduate students from any stream. Inter-college teams are allowed. Cross-department and mixed-discipline teams are allowed. A participant can be part of only one team. Participants must carry a valid college ID. Team & fee 2 to 6 members per team. Entry fee: ₹250 per team. Rules All ideas, code and prototypes must be created during the hackathon. Plagiar…"
-  },
-  {
-   "id": "unstop:1887709",
-   "source": "Unstop",
-   "title": "Lights, Camera, Action : Quiz 4: One Line, Big Bang",
-   "link": "https://unstop.com/quiz/lights-camera-action-quiz-4-one-line-big-bang-iim-rohtak-1887709",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6981e594c0497_logo.png",
-   "posted": "2026-12-24T13:13:41.000Z",
-   "start": "2026-12-24T11:12:18.000Z",
-   "end": "2026-12-25T18:29:42.000Z",
-   "deadline": "2026-12-25T18:29:42.000Z",
-   "organizer": "Indian Institute of Management (IIM), Rohtak",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "A film's story might take two hours, but its marketing has about three seconds. In that window, one line has to do the work of an entire script: promise the story, set the tone and make someone want more. This quiz covers loglines, taglines, hooks, high-concept premises, curiosity gaps, transcreation and the discipline of headline testing. Can you tell a tagline from a logline? Do you know why translating a punchline word for word is a trap? One line. Big bang. Format Time Duration: 7 minutes Number of Questions: 20 Event Type: Individual Participation Scoring 1 point for each correct answer. No negative marking. Tie-breakers will be decided by the organizers."
   },
   {
    "id": "unstop:1883353",
@@ -5729,28 +6676,6 @@
    "description": "Where would you stand if GATE were today? Take a free, full-length mock built on the GATE DA (Data Science and Artificial Intelligence) pattern and see your rank among all participants. Eligibility: Open to all GATE DA 2027 aspirants: students of any year, graduates and working professionals, from any college or branch. Individual participation only, so inter-college and inter-specialisation teams don't apply. Entry is free. Format: One online round on the MastersUp website. 65 questions, 100 marks, 180 minutes. General Aptitude: 10 questions, 15 marks. Data Science and AI: 55 questions, 85 marks. MCQ, MSQ and NAT questions, based on the GATE 2027 syllabus. Process: Register on Unstop by 22 January, 11:59 PM. Receive your test link by email. Take the mock on Sunday, 24 January, 9:30 AM to 12:30 PM IST. Get your rank and solutions on 26 January. Rules: One attempt and one account per person. The test closes at 12:30 PM, so late starters get less time. MCQs carry negative marking: ⅓ mark for 1-mark and ⅔ mark for 2-mark questions. MSQ and NAT have none, and MSQs have no partial marks. No outside help, AI tools or sharing of questions. Violations lead to disqualification. Only an on-…"
   },
   {
-   "id": "unstop:1882093",
-   "source": "Unstop",
-   "title": "DATAXSCAPE 2.0",
-   "link": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1882093",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a833857d0c_dataxscape_2_0_logo.jpg",
-   "posted": "2026-12-22T14:22:41.000Z",
-   "start": "2026-12-21T18:30:00.000Z",
-   "end": "2026-12-25T18:29:00.000Z",
-   "deadline": "2026-12-25T18:29:00.000Z",
-   "organizer": "Panimalar Engineering College (PEC), Chennai",
-   "city": "Tiruvallur",
-   "state": "Tamil Nadu",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "3–4 members",
-   "description": "Eligibility: Open to all UG/PG students in engineering disciplines Team size: 3–4 members Inter-college teams: Allowed Inter-specialization teams: Allowed Internet access: Permitted Judging Parameters: Data cleaning accuracy Analytical creativity Quality of insights Dashboard visualization Problem-solving & consistency Machine learning Deep learning Computer vision Data transformation Rules: Each participant can join only one team. Plagiarism or code/dashboard copying is prohibited. Only permitted tools/software may be used. All submissions must respect deadlines. Jury's decision is final and binding. Offline presence at the venue is mandatory. Format: 24-hour datathon with multiple missions. Each mission provides a dataset + real-world challenge. Tasks include cleaning, analysis, visualization, ML, CV, DL and transformations. No eliminations: all teams play till the end. Live leaderboard tracks team progress. Cash prize for overall winners (first 3 prizes) + special categories. Cash Prizes: ₹1,00,000+ Prize Pool Event Timeline: Registration Deadline: December 25, 2026 Preliminary Round: December 26, 2026 Grand Event: January 23 & 24, 2027"
-  },
-  {
    "id": "unstop:1881830",
    "source": "Unstop",
    "title": "Global Equity Valuation Competition (Season 4)",
@@ -6320,28 +7245,6 @@
    "prize": "",
    "team": "1–2 members",
    "description": "DATA-TALES The 5-Slide Data Intelligence Challenge Discover the Hidden. Decode the Numbers. Present the Extraordinary. Data is more than just numbers. Hidden within datasets are patterns, trends and insights waiting to be discovered. DATA-TALES challenges you to explore real-world data, uncover meaningful findings and present your analysis in a maximum of 5 slides. Choose a domain, investigate a public dataset, discover something interesting and convince the evaluator with evidence, originality and creativity. No coding is required. Excel or Google Sheets is enough. What matters is how you think, analyse and present. Problem Domains Choose any ONE domain: Money & Economy: UPI transactions, banking, inflation, GDP, agriculture, unemployment and trade. Sports & Performance: Cricket, football, players, tournaments, fights and sporting statistics. Energy & Environment: Power capacity, renewable energy, rainfall, water, forests, wildlife, soil and rocks. Competition Format Online submission-based competition. One round, no quizzes or live sessions. Individual or pair participation (maximum 2 members). One submission per participant. Submit a PDF containing a maximum of 5 slides. Requir…"
-  },
-  {
-   "id": "unstop:1874777",
-   "source": "Unstop",
-   "title": "Beat the Market Odds: The Weekly Forecasting Challenge",
-   "link": "https://unstop.com/competitions/beat-the-market-odds-the-weekly-forecasting-challenge-indiastox-1874777",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1e9121ed79f_indiastox_new_logo_white.png",
-   "posted": "2026-12-22T10:34:59.000Z",
-   "start": "2026-12-19T15:49:25.000Z",
-   "end": "2026-12-25T18:33:25.000Z",
-   "deadline": "2026-12-25T18:33:25.000Z",
-   "organizer": "Indiastox",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Markets don't move in separate boxes. A weak rupee makes oil dearer. Dearer oil pushes up inflation. Inflation moves bond yields. Yields move gold and silver. The sharpest market minds are the ones who see the links. Every week, everyone gets the same five numbers that shape India's economy. Each day, participants predict the direction of each one and indicate how confident they are. No capital, no portfolio, and no essay. Just your judgment, on the record. This Week's Five (December 21- 25, 2026) USD/INR: Will the rupee be weaker or stronger against the US dollar? Gold (₹ per 10g): Higher or lower? Brent Crude ($ per barrel): Higher or lower? India 10-Year Bond Yield: Will the government's borrowing rate be higher or lower? Silver (₹ per kg): Higher or lower? Five calls a day for five days. That's 25 calls. What You Can Win Rank 1 1:1 mentorship with VC founders. Internship pathway. Ambassador program. Top 3 Achievement certificate. Internship pathway. A reputation boost on your profile. Everyone Who Votes on All Trading Days Participation certificate. IS Coins for showing up. Every Participant A verified SignalScore on your profile. The more accurate your predictions, the more p…"
   },
   {
    "id": "unstop:1877276",
@@ -8339,28 +9242,6 @@
    "description": "TECHNOVA 2027 | 24-Hour Inter-College Hackathon TechNova returns to Xavier Institute of Engineering, Mahim, bringing together developers, innovators and creators for an exciting 24-hour inter-college hackathon. This year, TechNova introduces a brand-new Hardware Dimension alongside its flagship Software Hackathon, giving participants an opportunity to develop software solutions or build physical hardware prototypes on campus. Tracks & Team Capacity Total Capacity: 110 Teams 1. Software Development Track | 90 Teams Build and deploy innovative software solutions across three domains: - AI / ML: 30 Teams - Web / App Development: 30 Teams - Cybersecurity: 30 Teams Slots are limited and allocated on a first-come, first-served basis within each domain. 2. Hardware Dimension | 20 Teams New for TechNova 2027! An Open-innovation track where teams can choose any problem statement or theme and build a working hardware prototype during the 24-hour hackathon. Suggested areas include IoT, Robotics, Embedded Systems, Automation and Electronics. Teams will be required to submit a project PPT and explanation video for preliminary evaluation. The top 20 teams will be selected based on jury evaluati…"
   },
   {
-   "id": "unstop:1866547",
-   "source": "Unstop",
-   "title": "TechXplore – Technical Workshop Series",
-   "link": "https://unstop.com/workshops-webinars/techxplore-technical-workshop-series-smt-kashibai-navale-college-of-engineering-sknce-pune-1866547",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b217d6d18eea_techxplore_black_1.png",
-   "posted": "2026-12-20T13:29:58.000Z",
-   "start": "2026-12-14T18:30:00.000Z",
-   "end": "2026-12-25T18:29:00.000Z",
-   "deadline": "2026-12-25T18:29:00.000Z",
-   "organizer": "Smt Kashibai Navale College of Engineering (SKNCE), Pune",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "TechXplore is a three-day interactive workshop series organized by SKN IEEE Student Branch, designed to provide students with practical knowledge, industry-oriented insights and valuable professional skills. The event features three different workshops conducted over three consecutive days, focusing on soft skills, Agentic AI and data analysis. Participants will get the opportunity to enhance their communication skills, explore emerging AI technologies, develop analytical thinking and gain practical knowledge through interactive sessions and demonstrations. Event Details: Event name: TechXplore 2026 Dates: 23, 24 & 25 December 2026 Time: 11:00 AM – 1:00 PM IST Duration per workshop: 2 hours Total duration: 6 hours Mode: Online via Google Meet Participation: Individual Eligibility: Open to students from all colleges, branches and academic years. Registration deadline: 22 December 2026 Workshop Schedule: Day 1 – 23 December 2026: Domain: Soft skills Topic: From ideas to impact: The power of storytelling in technology Speaker: Krishna Rathod Workshop Overview: Discover how effective communication and storytelling can transform complex technical ideas into clear, engaging and impactfu…"
-  },
-  {
    "id": "unstop:1876112",
    "source": "Unstop",
    "title": "Skillumni Medical Coding Assesment",
@@ -8745,26 +9626,6 @@
    ],
    "fee": "",
    "description": "Greetings! Join us for an interactive online training session focused on analyzing and interpreting FTIR spectra for natural fiber polymer matrix composites.• Speaker: Dr. E. R. Duraisamy• Date: 02.01.2027• Time: 7:00 PM• Platform: Google Meet• Registration Fee: ₹149/-• Target Audience: Early Researchers, PhD Scholars, and PG StudentsHow to join: Scan the QR code on the flyer to register.More info:• Instagram: @e2researchhubtry• Website: sites.google.com/view/e2rcee/home"
-  },
-  {
-   "id": "knowafest:https://www.knowafest.com/event/dsa-challenge-2026",
-   "source": "KnowAFest",
-   "title": "DSA CHALLENGE 2026",
-   "link": "https://www.knowafest.com/event/dsa-challenge-2026",
-   "image": "https://www.knowafest.com/storage/413/DSA-Challenge.jpeg",
-   "posted": "2026-12-20T02:56:06.000Z",
-   "start": "2026-12-27T04:30:00.000Z",
-   "end": "2026-12-27T12:30:00.000Z",
-   "organizer": "Sri Venkateswara College of Engineering Sriperumbudur",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "fee": "",
-   "description": "CyberHub Club, SVCE, is organizing an exciting online Data Structures and Algorithms Challenge 2026.💡 Think you are good at problem-solving? Here's an opportunity to showcase your coding skills and logical thinking!🏆 What do you get?▪️Certificates for participants.▪️Recognition for outstanding problem solvers.💻 Topics:* Arrays and Strings* Searching and Sorting* Linked Lists* Stack and Queue* Basic Problem Solving📅 Registration Opens: 19 December⏳ Last Date: 24 December🗓️ Event Date: 27 December🌐 Mode: Online👥 Open to all interested students.📌 Gform 🔗:https://forms.gle/22mpFeLhZ2CqCQ1J9📞 Contact for Queries:AJAY : +918925323250 Muthuveeran : [phone on event page]🔥 Challenge yourself. Test your logic. Prove your coding skills!"
   },
   {
    "id": "knowafest:https://www.knowafest.com/event/protothon-2k26",
@@ -9442,29 +10303,6 @@
    "description": "Participants develop a differentiated, commercially viable business model that addresses an unmet customer need or creates new demand, using the principles of Blue Ocean Strategy. The competition assesses entrepreneurial thinking, market understanding, strategic creativity and practical execution. Guidelines: Eligibility / team size: 1–4 members per team; individual participation permitted. Inter-college team members: TBC Inter-specialization team members: TBC Format: 3 elimination rounds. Round 1 is an online quiz on entrepreneurship, business strategy, innovation and business models. Round 2 is a pitch deck submission covering market gap, target customers, value proposition, competitive differentiation, revenue model and execution plan. Round 3 is a live final presentation followed by Q&A before a judging panel. Number of questions / problem statements: 1 case brief (shared with shortlisted teams on 07-01-2027). Quiz question count: TBC. Duration of rounds: Quiz duration: TBC. Round 2: case brief on 7 January, deck due 11 January (4 days). Final presentation and Q&A duration: TBC. Progression: About 20 teams advance from Round 1; about 5 teams reach the final. Timeline (tentativ…"
   },
   {
-   "id": "unstop:1873894",
-   "source": "Unstop",
-   "title": "Coding Contest",
-   "link": "https://unstop.com/quiz/coding-contest-centurion-university-of-technology-and-management-cutm-odisha-1873894",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b26172f9a5c2_",
-   "posted": "2026-12-19T05:35:19.000Z",
-   "start": "2026-12-18T18:30:00.000Z",
-   "end": "2026-12-25T18:29:00.000Z",
-   "deadline": "2026-12-24T18:31:00.000Z",
-   "organizer": "Centurion University of Technology and Management (CUTM), Odisha",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "coding-contest",
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Join Nexus Spring of Code (NSoC) and Cosmodex for an exciting online MCQ Battle built for developers, students, and tech enthusiasts. We will kick things off with a brief introduction session covering Nexus Spring of Code and Cosmodex so you know what we are building and how you can be part of it. Right after, jump into a 30 to 40 minute MCQ Battle where your speed and accuracy decide your rank on the leaderboard. After the event, participants will also get a chance to contribute directly to Extension Shield. Event Format: Session 1: Introduction Session A quick walkthrough of Nexus Spring of Code and Cosmodex, covering our communities, vision, and upcoming opportunities. Session 2: The MCQ Battle (30 to 40 Minutes) A timed online quiz testing your coding and tech knowledge. Winners will be selected based on the final leaderboard. Session 3: Extension Shield Contribution Post-battle, participants get an opportunity to contribute to Extension Shield and gain hands-on experience. Guidelines & Eligibility: Who can apply: Open to everyone (students, developers, and tech enthusiasts). Mode: Online Participation Type: Individual or team of up to 2 members (Inter-college and inter-specia…"
-  },
-  {
    "id": "unstop:1873616",
    "source": "Unstop",
    "title": "LinkedIn Launchpad: Build Your Professional Brand (Online Competition)",
@@ -9880,28 +10718,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Money management is an essential life skill—but most of us are never taught how to manage our first salary, build an emergency fund, choose investments, or plan for important financial goals. Kuberzo is conducting an interactive financial awareness workshop designed for college students, professionals, and early-career salaried individuals who want to build better financial habits. Online Workshop on 2nd Jan, 2027 ( 5PM - 6PM) - Webinar Link will be shared over mail What will you learn? Managing Your Income Building Financial Security Understanding Investments Goal-Based Financial Planning Common Investing Mistakes Who should attend? The workshop is suitable for: College students Freshers and young professionals Newly salaried individuals Anyone starting their investment journey Individuals who want to improve their financial awareness Format: The session will include practical examples, financial planning concepts, investing basics, and an interactive Q&A. No prior investment knowledge is required. The objective of this workshop is to help participants make more informed financial decisions and develop healthy money-management habits from an early stage."
-  },
-  {
-   "id": "unstop:1872276",
-   "source": "Unstop",
-   "title": "Walchand Imagine Cup 2027",
-   "link": "https://unstop.com/competitions/walchand-imagine-cup-2027-wic-walchand-imagine-cup-wce-mlscmicrosoft-learn-students-club-1872276",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2508a102fbf_whatsapp_image_2026-12-18_at_3_43_28_pm.jpeg",
-   "posted": "2026-12-18T12:30:03.000Z",
-   "start": "2026-12-18T12:30:00.000Z",
-   "end": "2027-01-28T11:30:00.000Z",
-   "deadline": "2027-01-12T18:29:00.000Z",
-   "organizer": "WCE MLSC(Microsoft Learn Students' Club)",
-   "city": "Sangli",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "competition"
-   ],
-   "prize": "₹1,30,000",
-   "team": "1–4 members",
-   "description": "Walchand Imagine Cup 2027 (WIC 2027) is the second edition of an innovation-driven startup fest organized by the Microsoft Learn Students' Club (MLSC), Walchand College of Engineering, Sangli, in collaboration with the Walchand Engineering and Innovation Council (WEIC). The event aims to provide students from colleges across India with a platform to transform innovative ideas into practical and viable startup solutions. It focuses on both technical feasibility and business viability, encouraging participants to think beyond conventional hackathons. The competition consists of three stages: Round 1 – Ideation: Teams identify a real-world problem and propose an innovative solution through a PowerPoint presentation. Round 2 – MVP Development & Improvement: Shortlisted teams develop a Minimum Viable Product (MVP), refine their solutions and strengthen their business models. Final Round – Investor Pitch Days: Selected teams participate in offline mentoring sessions and present their solutions before a panel of judges, entrepreneurs and investors. The event is open to students from all colleges across India, with teams of 1–4 members. Participants can explore domains such as Health-Tech…"
   },
   {
    "id": "unstop:1854225",
@@ -13398,28 +14214,6 @@
    "description": "PRATHIYOGITHA VOLUME 3 – DOOM IS HERE!, presented by the IEEE Communications Society, Kongu Engineering College, is a national-level technical symposium bringing together aspiring engineers, innovators, researchers, and technology enthusiasts from colleges across India. Featuring seven exciting technical events, the symposium offers a competitive platform for participants to demonstrate their technical expertise, creativity, analytical thinking, and problem-solving abilities. From presenting innovative projects and research ideas to tackling AI-powered challenges, electronics competitions, and programming battles, PRATHIYOGITHA provides an opportunity to explore, compete, and excel. Technical Events: Project Presentation A Platform for Innovators to Showcase Their Engineering Projects, Demonstrate Working Prototypes, and Explain how Their Solutions Address Real-World Challenges. Event Workflow: Idea Screening: Teams Submit Their Project Ideas for Initial Evaluation and Shortlisting. Project Presentation: Shortlisted Teams Explain Their Projects Using Power Point Presentations and Prototypes. Pitch Round: Participants Highlight the Uniqueness, Usefulness, and Real-World Application…"
   },
   {
-   "id": "unstop:1862592",
-   "source": "Unstop",
-   "title": "Job Search & Interview Prep Workshop",
-   "link": "https://unstop.com/workshops-webinars/job-search-interview-prep-workshop-production-readiness-council-1862592",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1fa49ced5eb_logo-1_prc.jpg",
-   "posted": "2026-12-14T16:37:07.000Z",
-   "start": "2026-12-13T18:30:00.000Z",
-   "end": "2026-12-25T18:30:00.000Z",
-   "deadline": "2026-12-25T18:30:00.000Z",
-   "organizer": "Production Readiness  Council",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "The Production Readiness Council (PRC) presents a free, 90-minute online career workshop designed for students, fresh graduates, and early-career job seekers. Participants will learn practical techniques to navigate the job search process, tailor their résumés, communicate with recruiters, and prepare for their first interview. Bring a job opening you would like to apply for and learn how to make your application more effective through practical demonstrations and interactive discussions. What You'll Learn Where to find relevant job openings through referrals, job boards, and company career pages. How to use a job posting to tailor a résumé bullet and write a short recruiter message. How to prepare for an initial screening or interview. Speaker Details Speaker: Rajan Sharma Designation: Principal Architect Event Details Date: 26 December 2026 Time: 11:00 AM – 12:30 PM IST Duration: 90 minutes Mode: Online Registration Fee: Free Joining Link: Will be shared one day before the event. Event Schedule 11:00 AM: Welcome and introduction to PRC. 11:10 AM: From application to interview – hands-on walkthrough. 11:50 AM: Professional career advice. 12:10 PM: Live Q&A. 12:25 PM: Closing and…"
-  },
-  {
    "id": "unstop:1863180",
    "source": "Unstop",
    "title": "Hackers WriteUPS ",
@@ -14573,28 +15367,6 @@
    "description": "CFA Level 1 Fixed Income Live Mock Test by Poonji Vidhya is a free online mock for CFA Level 1 candidates. It has 100 exam-style questions on the full Fixed Income topic, so you can check your preparation before the real exam. Format 100 multiple-choice questions, 3 options each (A/B/C), like the real CFA exam 1 mark per correct answer, no negative marking Online, individual participation Topics covered Bond features, indentures and covenants Fixed income markets, issuance and funding Bond pricing, yields, spot and forward rates Yield spreads (G-spread, I-spread, Z-spread, OAS) and floating-rate notes Duration, convexity and interest rate risk Credit risk and credit analysis Securitization, ABS, MBS and CMOs Who can take it? CFA Level 1 candidates Finance, commerce and MBA students Anyone preparing for finance careers"
   },
   {
-   "id": "unstop:1858548",
-   "source": "Unstop",
-   "title": ".Net Assessment Portal 2026",
-   "link": "https://unstop.com/quiz/net-assessment-portal-2026-ramco-institute-of-technology-rit-tamil-nadu-1858548",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d2d4961fd1_screenshot_2026-12-12_164418.png",
-   "posted": "2026-12-12T11:40:23.000Z",
-   "start": "2026-12-11T18:30:00.000Z",
-   "end": "2026-12-25T18:30:00.000Z",
-   "deadline": "2026-12-25T18:30:00.000Z",
-   "organizer": "Ramco Institute of Technology (RIT), Tamil Nadu",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–2 members",
-   "description": ".NET TECHNOLOGY QUIZ & CODING CHALLENGE 2026 Organised by: Condcytthe.net Platform Partner: Unstop About the Event Condcytthe.net proudly presents the .NET Technology Quiz & Coding Challenge 2026, an exciting technical competition designed to evaluate participants' knowledge of Microsoft's .NET ecosystem, C# programming, application development, and problem-solving skills. This competition provides an opportunity for students and aspiring developers to demonstrate their technical knowledge, programming abilities, and understanding of modern .NET technologies. Topics Covered 1. C# Programming Introduction to C# and .NET Variables and Data Types Operators and Expressions Conditional Statements Loops and Iteration Arrays and Strings Methods and Parameters Exception Handling 2. Object-Oriented Programming (OOP) Classes and Objects Encapsulation Inheritance Polymorphism Abstraction Interfaces Constructors and Destructors 3. Advanced C# Concepts Collections and Generics Delegates and Events LINQ Lambda Expressions File Handling Asynchronous Programming Multithreading 4. .NET Framework and .NET Core Introduction to .NET .NET Architecture CLR and CTS JIT Compilation Managed and Unmanaged…"
-  },
-  {
    "id": "unstop:1858368",
    "source": "Unstop",
    "title": "EnCode 2027: Code To Innovate",
@@ -15536,28 +16308,6 @@
    "prize": "₹10,00,000",
    "team": "1–8 members",
    "description": "Where Ideas Make Millions. Have a groundbreaking idea? Building an emerging startup? Or running an established business ready to scale? Welcome to THE DEAL STREET – The Founder & Investor Showdown, the flagship startup pitching and investment competition at the National Entrepreneurship Summit (NES) 2027, organized by Entrepreneurship Cell, NIT Rourkela. Inspired by the high-stakes world of Wall Street and venture capital, THE DEAL STREET brings together ambitious founders, innovative startups, and established businesses to pitch their ventures before a distinguished panel of investors, industry experts, and successful entrepreneurs. This is your opportunity to enter the investor's room, showcase your business vision, demonstrate your market potential, defend your strategy, and make a compelling case for why your venture deserves investment. WHO CAN PARTICIPATE? THE DEAL STREET welcomes startups and businesses across ALL INDUSTRIES, DOMAINS, AND STAGES OF GROWTH. Whether you are just starting out or already building a scalable business, this platform is open to: Idea Stage: Entrepreneurs with innovative business ideas and a clear vision for execution. Pre-Seed Stage: Startups deve…"
-  },
-  {
-   "id": "unstop:1855147",
-   "source": "Unstop",
-   "title": "The Current Affairs Circuit",
-   "link": "https://unstop.com/quiz/the-current-affairs-circuit-project-elevate-1855147",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1b01798d45e_organisation_image-it2HJJNjQO1413479718tsxNddDngv.png",
-   "posted": "2026-12-10T19:46:20.000Z",
-   "start": "2026-12-09T18:30:00.000Z",
-   "end": "2026-12-25T18:30:00.000Z",
-   "deadline": "2026-12-25T18:30:00.000Z",
-   "organizer": "Project Elevate",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Current Affairs | General Knowledge | Geopolitics Eligibility Open to students currently enrolled in school from classes 5-12. Individual participation only. The competition will consist of one round: Round 1: Preliminary Quiz An online quiz consisting of 25 multiple-choice questions. Topics will include: National and international current affairs. Indian and global general knowledge. International relations and geopolitics. Duration: 30 minutes. Each question carries one mark. No negative marking. Participants must complete the quiz within the stipulated time. Rules and Regulations Participation is individual; team entries are not permitted. Participants must register using their correct name, college and contact details. Only one submission per participant will be accepted. Participants must not use external search engines, AI tools, reference materials or assistance from other individuals during the competition. The quiz must be completed within the prescribed time. The organisers reserve the right to disqualify participants found violating competition rules. The organisers' decision regarding evaluation, qualification and final results will be binding. Evaluation Criteria Accu…"
   },
   {
    "id": "unstop:1853902",
@@ -16571,6 +17321,26 @@
    "prize": "₹35,000",
    "team": "4–6 members",
    "description": "Organized by: Department of Computer and Communication Engineering (CCE), Sri Eshwar College of Engineering, Coimbatore. Join Whatsapp Group - https://chat.whatsapp.com/Fh9v5mUNMXAJvUOOxJkKgk About the Hackathon: CODEATHON '27 is an inter-college hackathon designed to bring together innovative thinkers, developers, designers, and problem-solvers to transform real-world challenges into impactful technological solutions. Organized as part of THIRAN '27, this hackathon provides a platform for students to showcase their technical expertise, creativity, teamwork, and problem-solving abilities. Whether you are passionate about artificial intelligence, blockchain, cybersecurity, FinTech, or sustainable technology, CODEATHON '27 gives you an opportunity to turn your ideas into working prototypes and present them before industry-oriented evaluators. Innovate. Build. Transform. Hackathon Themes: Participants can choose a problem statement or develop an innovative solution under any one of the following themes: AI & Intelligent Automation: Generative AI and large language models AI-powered automation and intelligent agents Machine learning and predictive analytics Natural language processing…"
+  },
+  {
+   "id": "knowafest:https://www.knowafest.com/event/dataxscape-20",
+   "source": "KnowAFest",
+   "title": "DATAXSCAPE 2.0 2027",
+   "link": "https://www.knowafest.com/event/dataxscape-20",
+   "image": "https://www.knowafest.com/storage/319/DATAXSCAPE-2.0-POSTER.jpeg",
+   "posted": "2026-12-09T15:21:00.000Z",
+   "start": "2027-01-09T02:30:00.000Z",
+   "end": "2027-01-10T04:30:00.000Z",
+   "organizer": "Panimalar Engineering College",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "tech-fest"
+   ],
+   "fee": "",
+   "description": "DataXscape 2.0 – 24-Hour DatathonDataxscape 2.0 is an exciting 24-hour inter-college datathon designed to bring together undergraduate and postgraduate engineering students to explore the power of data science, analytics, and emerging technologies. The event challenges participants to solve real-world problems through multiple missions involving data cleaning, data transformation, exploratory data analysis, dashboard development, machine learning, deep learning, and computer vision.Participants will work in teams of 3–4 members, with the flexibility to form inter-college and inter-specialization teams. Each mission presents a unique dataset and a practical challenge, encouraging teams to demonstrate analytical thinking, creativity, technical expertise, and effective problem-solving skills.With no elimination rounds, every team gets the opportunity to participate throughout the 24-hour challenge. A live leaderboard will track team performance and progress across missions, making the competition engaging and dynamic.Dataxscape 2.0 provides a platform for students to apply their technical knowledge, transform raw data into meaningful insights, and develop innovative, data-driven solu…"
   },
   {
    "id": "knowafest:https://www.knowafest.com/event/medenza27",
@@ -19286,28 +20056,6 @@
    "description": "REALMS 2.0 – NATIONAL XR HACKATHON Build Beyond Reality. Solve Real-World Problems. Organised by Team Vision, K.J. Somaiya School of Engineering, as part of the SIIF Festival, in collaboration with riidl ,Realms 2.0 is a national-level Extended Reality (XR) Hackathon that challenges students and innovators to transform ideas into functional Virtual Reality (VR) and Augmented Reality (AR) solutions. Participants will work on real-world problem statements across three domains: Industry & Training, Healthcare / MedTech, and Education / EdTech. The goal is to move beyond concepts and build working prototypes that demonstrate the practical impact of immersive technology. DOMAINS & PROBLEM STATEMENTS 1. Industry & Training XR-Based Industrial Machinery Diagnostics, Maintenance and Remote Assistance System. XR-Based Industrial Digital Twin for Predictive Maintenance and Process Optimization. Adaptive XR-Based Workforce Training and Competency Assessment System. 2. Healthcare / MedTech XR-Enabled Rehabilitation and Therapeutic Exercise System. XR-Based Collaborative Medical Imaging and Anatomical Planning System. XR-Based Emergency Triage and Collaborative Disaster Response Training. 3. E…"
   },
   {
-   "id": "unstop:1845013",
-   "source": "Unstop",
-   "title": "CodeOfDuty Hackathon",
-   "link": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1820bb374ac_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
-   "posted": "2026-12-05T15:27:28.000Z",
-   "start": "2026-12-04T13:00:07.000Z",
-   "end": "2027-01-06T04:30:45.000Z",
-   "deadline": "2026-12-25T23:00:28.000Z",
-   "organizer": "WeCodeCoders",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon"
-   ],
-   "prize": "",
-   "team": "1–4 members",
-   "description": "Join the group for more info: https://chat.whatsapp.com/Idb2dSR1pWG4gze6nuuR7A About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th January 2027 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate."
-  },
-  {
    "id": "unstop:1836056",
    "source": "Unstop",
    "title": "Mentorship Trifecta 2.0",
@@ -19703,28 +20451,6 @@
    "description": "Overview: RESOLVING IT is a case study analysis competition organized as part of the Young Economists' Student Meet (YESM), Jadavpur University. Designed to test participants' problem-solving abilities, the competition challenges students to analyse complex business dilemmas and real-world problems through logical reasoning, creativity, and strategic thinking. Participants will identify underlying challenges, develop innovative and practical solutions, and present their recommendations before an esteemed panel of judges. The competition provides a platform to showcase analytical thinking, strategic decision-making, teamwork, and presentation skills. Eligibility Criteria: Open to all undergraduate (UG) and postgraduate (PG) students from any discipline. Students from any college or university are eligible to participate. Teams must consist of a minimum of 2 and a maximum of 4 members. Inter-college, cross-specialisation, and cross-year teams are permitted. Each participant can register and participate in only one team. Participants must register through the Official Google Form to be eligible for the competition. Google Form Link: https://forms.gle/5j3P6ADGWxVZGHbe9 Competition For…"
   },
   {
-   "id": "unstop:1829178",
-   "source": "Unstop",
-   "title": "Idea to Empire – The Zocri Startup Challenge",
-   "link": "https://unstop.com/competitions/idea-to-empire-the-zocri-startup-challenge-nerfed-lab-pvt-ltd-1829178",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0d0af613214_zocri_logo_full.jpeg",
-   "posted": "2026-12-05T04:07:36.000Z",
-   "start": "2026-12-04T09:31:00.000Z",
-   "end": "2026-12-25T18:29:00.000Z",
-   "deadline": "2026-12-15T18:29:00.000Z",
-   "organizer": "Nerfed Lab Pvt Ltd",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "₹20,000",
-   "team": "1–3 members",
-   "description": "Idea to Empire – The Zocri Startup Challenge ₹20,000 Cash Prize Pool | PAN India | Free Registration | No Coding Required Have an idea that could become the next big thing? Don't just pitch it. Build it. Nerfed Lab presents a nationwide entrepreneurship challenge where participants turn innovative ideas into functional apps or websites using Zocri, an AI-powered platform for building and launching digital products without coding. Prizes & Rewards Winner: ₹12,000 First Runner-Up: ₹6,000 Second Runner-Up: ₹2,000 Certificates for everyone who successfully completes Round 1. Eligibility Open to everyone aged 18+ across India. Team size: 1–3 members. No academic, professional or technical restrictions. Entirely online competition. Important Dates (2026) 15 Dec: Registration closes 16–17 Dec: Build Challenge 18–25 Dec: Social Media Challenge 27 Dec: Grand Finale Round 1: Idea to Product Build a functional app or website from scratch using Zocri. Participants can choose any problem statement or industry. Submit your product name and product link or project ID. Round 2: Product to Market Publish an Instagram Reel demonstrating your product by 18 December, tag @usezocri and submit the Reel…"
-  },
-  {
    "id": "unstop:1844066",
    "source": "Unstop",
    "title": "Mocha Moonshot Creator Bounty Competition",
@@ -19899,29 +20625,6 @@
    "prize": "₹16,000",
    "team": "1–1 members",
    "description": "About the Opportunity: Gemini AI Hackathon 2026 is an online coding challenge organized by Anna University (AU), Chennai. It offers teams a shared opportunity to participate in a hackathon focused on coding. Bring your team together and put your coding skills into action in an online challenge. Take part in the Gemini AI Hackathon 2026 and make the most of this team opportunity. Ready to take on the Gemini AI Hackathon 2026? Gather your team and take the next step toward participating online."
-  },
-  {
-   "id": "unstop:1832285",
-   "source": "Unstop",
-   "title": "DataForge || E-Summit'27",
-   "link": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp",
-   "posted": "2026-12-02T16:46:44.000Z",
-   "start": "2026-12-03T18:30:00.000Z",
-   "end": "2027-01-31T18:29:00.000Z",
-   "deadline": "2026-12-26T18:29:00.000Z",
-   "organizer": "Indian Institute of Technology Roorkee",
-   "city": "Roorkee",
-   "state": "Uttarakhand",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "hackathon",
-    "conference"
-   ],
-   "prize": "₹80,000",
-   "team": "2–5 members",
-   "description": "DATAFORGE 2027 is IIT Roorkee’s flagship AI/ML innovation challenge under E-Summit 2027, designed to turn curious minds into intelligent-solution creators. From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI product development. DATAFORGE brings together coders, data scientists, ML engineers, and problem-solvers to push the limits of artificial intelligence. Across structured rounds—quiz, concept proposal, and an intense 24-hour on-ground finale—teams will tackle industry-grade challenges ranging from predictive analytics and generative AI to computer vision and NLP. With domain experts, mentorship, and the high-energy atmosphere of E-Summit’27, DATAFORGE is where India's brightest innovators gather to forge AI solutions that scale to real impact. Eligibility Criteria: Open to students from all colleges across India. Team size: 3-5 members. Participants from any discipline can join. Cross-college teams allowed. No prior AI/ML experience required — beginners welcome. One team leader must be designated. Rules: Each team must have 3-5 members with one registered team leader. Cross-discipline and…"
   },
   {
    "id": "unstop:1771399",
@@ -20709,28 +21412,6 @@
    "description": "Hackathon Edition | Powered By Unstop | In Collaboration with n8n The system is glitching, ideas are exploding, and innovation is calling! Get ready for an exciting hackathon where creativity meets technology. Bring your wildest ideas, build innovative solutions, collaborate with brilliant minds and turn real-world problems into real-world innovations. Innovation Tracks: 1. IoT – Internet of Things: Smart Cities, Automation, Smart Agriculture, Connected Devices and more. 2. AI/ML – Artificial Intelligence & Machine Learning: Generative AI, Predictive Analytics, Computer Vision and Intelligent Automation. 3. EdTech – Future of Education: AI Tutors, Gamified Learning, Smart Education Platforms and Personalised Learning. 4. HealthTech – Technology for Better Healthcare: Digital Healthcare, Remote Patient Monitoring, Health Analytics and Medical Innovation. 5. SpaceTech – Beyond Earth: Satellite Technology, Space Data Analytics, Earth Observation and Autonomous Space Systems. 6. Open Innovation – The Wildcard Track: FinTech, Cybersecurity, Sustainability, Web3, Smart Mobility and other innovative ideas. Hackathon Journey & Agenda: Phase 1: Idea Submission Register through the Unstop p…"
   },
   {
-   "id": "unstop:1827866",
-   "source": "Unstop",
-   "title": "CodePulse 48 - National Hackathon",
-   "link": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b06e969bd4bd_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
-   "posted": "2026-11-25T13:54:10.000Z",
-   "start": "2026-11-24T13:00:05.000Z",
-   "end": "2026-12-29T04:30:51.000Z",
-   "deadline": "2026-12-25T00:36:26.000Z",
-   "organizer": "WeCodeCoders",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "hackathon"
-   ],
-   "prize": "",
-   "team": "1–4 members",
-   "description": "Join the official group for information and updates: https://chat.whatsapp.com/Gaw6O6D9nH9BeFKXqAcUb9 About: Top three teams: Paid internship opportunities Top three teams: Incubation and product-development support Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary .xyz domain and .cv domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Every participant: Verifiable digital certificate Rewards: 100+ recipients across the hackathon Dates: 27th December 10 AM to 29th December 10 AM Mode: Completely online Team size: 1–4 members Registration fee: Absolutely free Tracks: Agentic AI, Full-Stack Product Engineering and Open Innovation Join the official WhatsApp group for participation details, announcements and important hackathon updates. A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate. Registration alone will not qualify a participant for a certificate."
-  },
-  {
    "id": "unstop:1827614",
    "source": "Unstop",
    "title": "Build With AI - Anybody Can Code",
@@ -21269,29 +21950,6 @@
    "description": "Join us for an exciting webinar on Biologically Inspired Robotics: Nature as an Engineer, organized by HEPELANCER!Discover how nature inspires modern robotics through human and animal skeletons, insect movements, and plant mechanisms. Learn how these natural designs influence the development of robot walkers, robotic grippers, and quadruped robots.Explore real-world ideas, understand nature-inspired engineering concepts, and gain insights into how robotics can become smarter by learning from nature.What You Will Learn:Human and Animal Skeletons in RoboticsInsect Movement for Smart RobotsPlant Mechanisms and Soft RoboticsRobot Walkers, Grippers and Quadruped DesignsEvent Details:Date: Sunday, 27 December 2026Time: 6:00 PM – 7:00 PM ISTMode: Online – Google MeetSpeaker: Sejal – Robotics EnthusiastRegistration Fee: Free🎓 Participants will receive an E-Certificate.Join us and discover how nature can inspire the next generation of intelligent robots!"
   },
   {
-   "id": "unstop:1815690",
-   "source": "Unstop",
-   "title": "Biologically Inspired Robotics Webinar – Nature as an Engineer",
-   "link": "https://unstop.com/workshops-webinars/biologically-inspired-robotics-webinar-nature-as-an-engineer-hepelancer-1815690",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6afc19cc6824d_organisation_image-vgpbuIki69577015084PYWyPqLrGF.png",
-   "posted": "2026-11-17T09:09:45.000Z",
-   "start": "2026-11-16T18:30:00.000Z",
-   "end": "2026-12-25T18:30:00.000Z",
-   "deadline": "2026-12-25T18:30:00.000Z",
-   "organizer": "Hepelancer",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "workshop",
-    "webinar"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Join HEPELANCER for a free webinar on Biologically Inspired Robotics – Nature as an Engineer! Discover how nature inspires modern robotics and engineering. Explore how human and animal skeletons, insect movements, and plant mechanisms influence the design of innovative robots. What You Will Explore: Human and animal skeletons in robotics Insect movements and robotic applications Plant mechanisms and soft robotics Robot walkers, robotic grippers, and quadruped robots Real-world applications of nature-inspired engineering Event Details: Date: 27 December 2026 (Sunday) Time: 6:00 PM – 7:00 PM IST Mode: Online – Google Meet Speaker: Sejal – Robotics Enthusiast Registration Fee: FREE An e-certificate of Participation will be provided. Join us and discover how nature can shape the future of robotics!"
-  },
-  {
    "id": "knowafest:https://www.knowafest.com/event/sustain-tech-2027-international-conference-on-sustainable-technologies",
    "source": "KnowAFest",
    "title": "SUSTAIN-TECH 2027 International Conference on Sustainable Technologies",
@@ -21524,28 +22182,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Overview Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants. Most of them have qualified grueling selection procedures for research programmes and elite companies and would be able to give you an overview of the topics from a career perspective as well. Stand out from the crowd in job applications by flaunting your certificate from Shaastra, IIT Madras! Gear up to be a champion in competitions by building strong fundamentals! Learn from the masters of the trade who have proved their mettle. “Join us for a two-session hands-on workshop on IoT Demonstration Using Arduino! Explore Arduino programming, sensors, circuit simulations, and cloud connectivity. Gain practical insights into building smart IoT applications like Smart Homes and Smart Farms.” For more information: content doc Schedule: Date : 5th Jan 2027 Session 1: 9 am to 12 pm Session 2: 2 pm to 5 pm Details: It is a beginner-to-advanced level workshop. A workshop certificate will be provided by Shaastra I…"
-  },
-  {
-   "id": "unstop:1764986",
-   "source": "Unstop",
-   "title": "Investing in AI Era Workshop",
-   "link": "https://unstop.com/workshops-webinars/investing-in-ai-era-workshop-iit-madras-1764986",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aee1b63386e9_1000109110.jpg",
-   "posted": "2026-10-24T17:23:50.000Z",
-   "start": "2026-10-01T18:30:00.000Z",
-   "end": "2027-01-06T11:30:00.000Z",
-   "deadline": "2027-01-05T16:30:00.000Z",
-   "organizer": "Indian Institute of Technology (IIT), Madras",
-   "city": "Chennai",
-   "state": "Tamil Nadu",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "Overview Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants. Most of them have qualified grueling selection procedures of Research Programmes and elite companies and would be able to give you an overview of the topics from a career perspective as well. Stand out from the crowd in job applications by flaunting your certificate from Shaastra, IIT Madras! Gear up to be a champion in competitions by building strong fundamentals! Learn from the masters of the trade who have proved their mettle. Join this interactive workshop to enhance your financial literacy, explore AI’s role in investing, and make informed financial decisions for a secure future! For more information go through this Investing in AI Era content doc Schedule: Date : 6th Jan 2027 Session 1: 9 am to 12 pm Session 2: 2 pm to 5 pm Details: A Shaastra passport is MANDATORY for attending the workshop. Individuals must apply for a passport on the Shaastra Sales Portal. A workshop certificate will be provid…"
   },
   {
    "id": "unstop:1765006",

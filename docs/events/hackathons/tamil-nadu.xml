@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Tamil Nadu</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/tamil-nadu.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 26 Dec 2026 17:51:53 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:29:11 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Texus 2027</title>
+<link>https://techsnap.in/hackathons/texus-2027-b7416708</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/texus-2027-b7416708</guid>
+<pubDate>Sat, 26 Dec 2026 22:27:42 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Hackathons</category>
+<category>Chennai</category>
+<category>Tamil Nadu</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://assets.devfolio.co/hackathons/4470b13a397a413ca598d4413820eee5/assets/cover/812.png" alt="" style="max-width:100%;height:auto"><br>27 Dec 2026 · Chennai, Tamil Nadu · # Hackverse&quot;27 – 24 Hours. Build What&#39;s Next. Hackverse&quot;27 is a national-level, 24-hour hackathon organised by the **Department of Computer Science and Engineering, SRM Institute of Science and Technology, Ramapuram, Chennai**. It brings together student developers, engineers, designers and innovat…]]></description>
+<content:encoded><![CDATA[<p><img src="https://assets.devfolio.co/hackathons/4470b13a397a413ca598d4413820eee5/assets/cover/812.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 27 Dec 2026</li><li><b>📍 Where:</b> Chennai, Tamil Nadu</li><li><b>🏷️ Category:</b> Hackathons</li></ul><p># Hackverse&quot;27 – 24 Hours. Build What&#39;s Next. Hackverse&quot;27 is a national-level, 24-hour hackathon organised by the **Department of Computer Science and Engineering, SRM Institute of Science and Technology, Ramapuram, Chennai**. It brings together student developers, engineers, designers and innovators from colleges and universities across India. The hackathon gives young builders a space to turn bold ideas into working technology by taking on real-world challenges through innovation, creativity and teamwork.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/texus-2027-b7416708">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://assets.devfolio.co/hackathons/4470b13a397a413ca598d4413820eee5/assets/cover/812.png" length="0" type="image/png"/><media:content url="https://assets.devfolio.co/hackathons/4470b13a397a413ca598d4413820eee5/assets/cover/812.png" medium="image" type="image/png"/><media:thumbnail url="https://assets.devfolio.co/hackathons/4470b13a397a413ca598d4413820eee5/assets/cover/812.png"/>
+</item>
 <item>
 <title>Harmonia 2027</title>
 <link>https://www.knowafest.com/event/harmonia-2027</link>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Iim Jammu, Jagti</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Iim Jammu, Jagti</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/iim-jammu-jagti.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sat, 26 Dec 2026 22:29:11 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Devfest Jammu 2026</title>
+<link>https://techsnap.in/events/devfest-jammu-2026-5dfd15d5</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/devfest-jammu-2026-5dfd15d5</guid>
+<pubDate>Sat, 26 Dec 2026 22:27:42 GMT</pubDate>
+<dc:creator><![CDATA[Atul Sharma]]></dc:creator>
+<category>Hackathons</category>
+<category>Meetups</category>
+<category>Iim Jammu, Jagti</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://media.konfhub.com/event_poster/2026/November/01/1793541984951-bcfc2d82-cd86-4b54-9512-adca8cd18d41.png" alt="" style="max-width:100%;height:auto"><br>27 Dec 2026 · Iim Jammu, Jagti · ABOUT EVENT GDG DevFest Jammu brings together world-class experts in AI, Web, Cloud, and Mobile technologies to Jammu for an exciting day full of insightful sessions, interactive workshops, and tech showcases. Described by many as one of the premier community-driven conferences—for developers, by d…]]></description>
+<content:encoded><![CDATA[<p><img src="https://media.konfhub.com/event_poster/2026/November/01/1793541984951-bcfc2d82-cd86-4b54-9512-adca8cd18d41.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 27 Dec 2026</li><li><b>📍 Where:</b> Iim Jammu, Jagti</li><li><b>🏷️ Category:</b> Hackathons, Meetups</li><li><b>🏢 Organizer:</b> Atul Sharma</li></ul><p>ABOUT EVENT GDG DevFest Jammu brings together world-class experts in AI, Web, Cloud, and Mobile technologies to Jammu for an exciting day full of insightful sessions, interactive workshops, and tech showcases. Described by many as one of the premier community-driven conferences—for developers, by developers. Inspired by and uniquely tailored to the needs of the region&#39;s vibrant tech ecosystem, this year&#39;s theme focuses on accelerating the growth of the local developer community across diverse technical domains.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/devfest-jammu-2026-5dfd15d5">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://media.konfhub.com/event_poster/2026/November/01/1793541984951-bcfc2d82-cd86-4b54-9512-adca8cd18d41.png" length="0" type="image/png"/><media:content url="https://media.konfhub.com/event_poster/2026/November/01/1793541984951-bcfc2d82-cd86-4b54-9512-adca8cd18d41.png" medium="image" type="image/png"/><media:thumbnail url="https://media.konfhub.com/event_poster/2026/November/01/1793541984951-bcfc2d82-cd86-4b54-9512-adca8cd18d41.png"/>
+</item>
+</channel>
+</rss>
