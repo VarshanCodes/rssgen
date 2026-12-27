@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 27 Dec 2026 14:02:05 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:08:22 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>AI Game Development Workshop</title>
+<link>https://techsnap.in/events/ai-game-development-workshop-57452aea</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ai-game-development-workshop-57452aea</guid>
+<pubDate>Sun, 27 Dec 2026 20:06:48 GMT</pubDate>
+<dc:creator><![CDATA[Zahabiya]]></dc:creator>
+<category>Workshops</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-18.png" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 · Ahmedabad, Gujarat · 🎮 Prompt to Play: AI Game Development Workshop Imagine a game. Describe it. Build it. Play it. Ever wondered how you could turn your creative ideas into playable games using AI? Join us for an exciting, hands-on workshop where you&#39;ll explore the power of ChatGPT and Codex to design, develop and br…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-18.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> Zahabiya</li></ul><p>🎮 Prompt to Play: AI Game Development Workshop Imagine a game. Describe it. Build it. Play it. Ever wondered how you could turn your creative ideas into playable games using AI? Join us for an exciting, hands-on workshop where you&#39;ll explore the power of ChatGPT and Codex to design, develop and bring your own games to life. What to expect: Introduction to AI-powered game development. Live demonstration of building a game from scratch. Hands-on development using ChatGPT and Codex. Opportunity to experiment with original game ideas. Showcase your creation and compete for the best game.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ai-game-development-workshop-57452aea">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-18.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-18.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-18.png"/>
+</item>
 <item>
 <title>Atlassian Team ’26 Europe: Key Highlights &amp; ICC in JSM</title>
 <link>https://techsnap.in/events/atlassian-team-26-europe-key-highlights-icc-in-jsm-074a463f</link>

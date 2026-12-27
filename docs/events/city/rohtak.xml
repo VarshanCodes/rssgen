@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Rohtak</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Rohtak</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/rohtak.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 27 Dec 2026 20:08:22 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>The Pulse of the Nation</title>
+<link>https://unstop.com/competitions/the-pulse-of-the-nation-infusion-2027-iim-rohtak-1893766</link>
+<guid isPermaLink="false">unstop:1893766</guid>
+<pubDate>Sun, 27 Dec 2026 18:25:47 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Management (IIM), Rohtak]]></dc:creator>
+<category>Competitions</category>
+<category>Rohtak</category>
+<category>Haryana</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b314e1157868_Indian_Institute_of_Management_Rohtak_logo.jpg" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 – 14 Jan 2027 · Rohtak, Haryana · The Pulse of the Nation How Closely Do You Follow the World? Organised by Team Infusion, IIM Rohtak, in collaboration with Swaniti, The Pulse of the Nation is an engaging game-based competition covering Indian politics, governance, public policy and international affairs. Participants will tackle q…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b314e1157868_Indian_Institute_of_Management_Rohtak_logo.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026 – 14 Jan 2027</li><li><b>📍 Where:</b> Rohtak, Haryana</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Indian Institute of Management (IIM), Rohtak</li><li><b>⏳ Register by:</b> 14 Jan 2027</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>The Pulse of the Nation How Closely Do You Follow the World? Organised by Team Infusion, IIM Rohtak, in collaboration with Swaniti, The Pulse of the Nation is an engaging game-based competition covering Indian politics, governance, public policy and international affairs. Participants will tackle quick-fire questions, news clues and realistic scenarios that test their awareness and reasoning. Rewards and Prizes First Prize: ₹2,500 Second Prize: ₹1,500 Third Prize: ₹1,000 Total Prize Pool: ₹5,000 Eligibility and Participation Open to students of IIM Rohtak and other colleges Teams of 2 to 4 members Free registration Offline The exact event schedule, venue, hint penalties and insider scoring rules will be communicated by the organising team.</p><p>Source: Unstop · <a href="https://unstop.com/competitions/the-pulse-of-the-nation-infusion-2027-iim-rohtak-1893766">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b314e1157868_Indian_Institute_of_Management_Rohtak_logo.jpg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b314e1157868_Indian_Institute_of_Management_Rohtak_logo.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b314e1157868_Indian_Institute_of_Management_Rohtak_logo.jpg"/>
+</item>
+</channel>
+</rss>
