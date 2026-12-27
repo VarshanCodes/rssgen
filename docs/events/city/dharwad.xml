@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Dharwad</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Dharwad</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/dharwad.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sun, 27 Dec 2026 06:38:17 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>Build a Bot 4.0</title>
+<link>https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443</link>
+<guid isPermaLink="false">unstop:1877443</guid>
+<pubDate>Sun, 27 Dec 2026 05:21:09 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology (IIT), Dharwad]]></dc:creator>
+<category>Competitions</category>
+<category>Dharwad</category>
+<category>Karnataka</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30a00d66ff7_Indian_Institute_of_Technology_Dharwad_Logo.svg.png" alt="" style="max-width:100%;height:auto"><br>25 Dec 2026 – 30 Jan 2027 · Dharwad, Karnataka (online + in person) · Get ready for the ultimate robotics showdown at IIT Dharwad! Build-a-Bot 4.0 is the 4th edition of our flagship robotics event, where teams design and build their own rope-climbing robots and take on increasingly challenging tasks. Organised by the Robotics Club, it is open to newcomers and seasone…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30a00d66ff7_Indian_Institute_of_Technology_Dharwad_Logo.svg.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 25 Dec 2026 – 30 Jan 2027</li><li><b>📍 Where:</b> Dharwad, Karnataka (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Indian Institute of Technology (IIT), Dharwad</li><li><b>⏳ Register by:</b> 11 Jan 2027</li><li><b>🏆 Prizes:</b> ₹45,000</li><li><b>👥 Team:</b> 3–4 members</li></ul><p>Get ready for the ultimate robotics showdown at IIT Dharwad! Build-a-Bot 4.0 is the 4th edition of our flagship robotics event, where teams design and build their own rope-climbing robots and take on increasingly challenging tasks. Organised by the Robotics Club, it is open to newcomers and seasoned builders alike. Round 1: Online Qualifier: Register and submit your approach online between 12 and 14 January 2027. Submissions will be reviewed for a clear idea, a realistic plan and evidence of a physical build. Shortlisted teams will be announced by 16 January 2027. Round 2: Onsite Final: Shortlisted teams will bring their own robots to IIT Dharwad on 29–30 January 2027. Teams will complete the given tasks through live demonstrations. Each team will give a short presentation, followed by questions from the judges. Judging Criteria: Tasks completed Mechanism and creativity Control approach and autonomy Safety and originality of design Whether you&#39;re a robotics rookie or a seasoned techie, Build-a-Bot 4.0 promises adrenaline, creativity and an unforgettable experience!</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30a00d66ff7_Indian_Institute_of_Technology_Dharwad_Logo.svg.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30a00d66ff7_Indian_Institute_of_Technology_Dharwad_Logo.svg.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30a00d66ff7_Indian_Institute_of_Technology_Dharwad_Logo.svg.png"/>
+</item>
+</channel>
+</rss>
