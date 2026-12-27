@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Hackathons &amp; Events in Tiruvallur</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming events in Tiruvallur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/tiruvallur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 27 Dec 2026 06:38:17 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:02:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>XPLOITX 2.0 – International Cybersecurity Capture The Flag (CTF) 2027</title>
+<link>https://unstop.com/competitions/xploitx-20-international-cybersecurity-capture-the-flag-ctf-2027-xploitx-20-international-ctf-2027-prathyus-1843499</link>
+<guid isPermaLink="false">unstop:1843499</guid>
+<pubDate>Sun, 27 Dec 2026 12:13:42 GMT</pubDate>
+<dc:creator><![CDATA[PRATHYUSHA ENGINEERING COLLEGE]]></dc:creator>
+<category>Coding Contests</category>
+<category>Competitions</category>
+<category>Tiruvallur</category>
+<category>Tamil Nadu</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b128666ea5f1_untitled_design_11.png" alt="" style="max-width:100%;height:auto"><br>3 Dec 2026 – 5 Feb 2027 · Tiruvallur, Tamil Nadu (online + in person) · XPLOITX 2.0 is an international-level, 24-hour hybrid Cybersecurity Capture The Flag (CTF) competition organized by the Department of Cyber Security, Prathyusha Engineering College, India. The competition aims to bring together cybersecurity enthusiasts, students, ethical hackers, security research…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b128666ea5f1_untitled_design_11.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 3 Dec 2026 – 5 Feb 2027</li><li><b>📍 Where:</b> Tiruvallur, Tamil Nadu (online + in person)</li><li><b>🏷️ Category:</b> Coding Contests, Competitions</li><li><b>🏢 Organizer:</b> PRATHYUSHA ENGINEERING COLLEGE</li><li><b>⏳ Register by:</b> 5 Feb 2027</li><li><b>🏆 Prizes:</b> ₹50,000</li><li><b>👥 Team:</b> 1–4 members</li></ul><p>XPLOITX 2.0 is an international-level, 24-hour hybrid Cybersecurity Capture The Flag (CTF) competition organized by the Department of Cyber Security, Prathyusha Engineering College, India. The competition aims to bring together cybersecurity enthusiasts, students, ethical hackers, security researchers, and professionals to demonstrate their technical abilities through practical, problem-solving-based cybersecurity challenges. The event follows the Jeopardy-style CTF format, where participants solve challenges from different cybersecurity domains to capture flags and earn points. The competition will feature two parallel categories: National CTF: Dedicated competition for national participants. International CTF: Dedicated competition for international participants. Both categories will have separate scoreboards, rankings, judging, and winners. Event Details Event Name: XPLOITX 2.0 – International Cybersecurity CTF 2027 Competition Type: Jeopardy-style Capture The Flag Date: February 10–11, 2027 Duration: 24 continuous hours Mode: Hybrid – On-site and Online Venue: Prathyusha Engineering College, Chennai, India Organizer: Department of Cyber Security. Eligibility Criteria Open to c…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/xploitx-20-international-cybersecurity-capture-the-flag-ctf-2027-xploitx-20-international-ctf-2027-prathyus-1843499">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b128666ea5f1_untitled_design_11.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b128666ea5f1_untitled_design_11.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b128666ea5f1_untitled_design_11.png"/>
+</item>
 </channel>
 </rss>

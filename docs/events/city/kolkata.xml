@@ -6,9 +6,23 @@
 <description>Upcoming events in Kolkata</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/kolkata.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 27 Dec 2026 06:38:17 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:02:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>COIL-N-CONTACT – INSTRONOVA 2K27</title>
+<link>https://unstop.com/competitions/coil-n-contact-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881637</link>
+<guid isPermaLink="false">unstop:1881637</guid>
+<pubDate>Sun, 27 Dec 2026 12:22:10 GMT</pubDate>
+<dc:creator><![CDATA[Jadavpur University (JU), Kolkata]]></dc:creator>
+<category>Competitions</category>
+<category>Kolkata</category>
+<category>West Bengal</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3102b04bf38_Jadavpur_university_logo.png" alt="" style="max-width:100%;height:auto"><br>25 Dec 2026 – 16 Jan 2027 · Kolkata, West Bengal (online + in person) · COIL-N-CONTACT is a hands-on technical competition centred around Programmable Logic Controllers (PLCs), industrial automation, ladder logic programming and troubleshooting. Organised as part of INSTRONOVA 2K27, the annual departmental technical fest of the Department of Instrumentation and Electro…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3102b04bf38_Jadavpur_university_logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 25 Dec 2026 – 16 Jan 2027</li><li><b>📍 Where:</b> Kolkata, West Bengal (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Jadavpur University (JU), Kolkata</li><li><b>⏳ Register by:</b> 16 Jan 2027</li><li><b>👥 Team:</b> 2–3 members</li></ul><p>COIL-N-CONTACT is a hands-on technical competition centred around Programmable Logic Controllers (PLCs), industrial automation, ladder logic programming and troubleshooting. Organised as part of INSTRONOVA 2K27, the annual departmental technical fest of the Department of Instrumentation and Electronics Engineering, Jadavpur University, this competition challenges participants to demonstrate their understanding of industrial control systems through practical automation problems. Competition Highlights: Participants will be challenged in areas including: PLC programming and industrial automation. Ladder logic development. Control logic implementation. Fault identification and debugging. Troubleshooting and problem-solving. The competition will test participants&#39; ability to understand automation requirements, develop logical control solutions and troubleshoot industrial control systems. Team Requirements: Team size: 2–3 participants. Participants must collaborate to solve the assigned challenges. What to Expect: Practical PLC-based challenges. Ladder logic programming. Industrial automation scenarios. Debugging and troubleshooting tasks. Competitive problem-solving. About INSTRONOVA…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/coil-n-contact-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881637">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3102b04bf38_Jadavpur_university_logo.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3102b04bf38_Jadavpur_university_logo.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3102b04bf38_Jadavpur_university_logo.png"/>
+</item>
 <item>
 <title>HDL&#39;HURDLE – INSTRONOVA 2K27</title>
 <link>https://unstop.com/competitions/hdlhurdle-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881632</link>

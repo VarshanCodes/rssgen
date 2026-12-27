@@ -6,9 +6,23 @@
 <description>Upcoming events in Delhi</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/delhi.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sun, 27 Dec 2026 06:38:17 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:02:05 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>DSA (Java) Class 5 - BinarySearch</title>
+<link>https://techsnap.in/events/dsa-java-class-5-binarysearch-efa7dc6e</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/dsa-java-class-5-binarysearch-efa7dc6e</guid>
+<pubDate>Sun, 27 Dec 2026 14:01:28 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India]]></dc:creator>
+<category>Other Events</category>
+<category>Delhi</category>
+<category>Delhi</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"><br>27 Dec 2026 · Delhi, Delhi · The class will cover the fundamentals of Binary Search, including its working, implementation, and time complexity. It will also explore common variations and applications of Binary Search in problem-solving.]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 27 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India</li></ul><p>The class will cover the fundamentals of Binary Search, including its working, implementation, and time complexity. It will also explore common variations and applications of Binary Search in problem-solving.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/dsa-java-class-5-binarysearch-efa7dc6e">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" length="0" type="image/png"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" medium="image" type="image/png"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png"/>
+</item>
 <item>
 <title>Build with Codex – Noida</title>
 <link>https://techsnap.in/events/build-with-codex-noida-1bd13be9</link>
@@ -207,34 +221,6 @@
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b281fdf7f859_global_frugal_crift_1.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b281fdf7f859_global_frugal_crift_1.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b281fdf7f859_global_frugal_crift_1.png"/>
 </item>
 <item>
-<title>Notion Cafe: Christmas Cowork Sessions</title>
-<link>https://techsnap.in/events/notion-cafe-christmas-cowork-sessions-feb727ae</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/notion-cafe-christmas-cowork-sessions-feb727ae</guid>
-<pubDate>Sat, 26 Dec 2026 01:49:19 GMT</pubDate>
-<dc:creator><![CDATA[TechSnap]]></dc:creator>
-<category>Meetups</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/q0/8808b4a7-68ea-45f5-8ec8-40c061e00753.png" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Delhi, Delhi · Join us for the 2026&#39;s last edition of Notion Cafe, a small coworking meetup for people building in Notion, trying out new workflows, or using it to organize work and ideas. Bring whatever you are working on, a dashboard, system, second brain, client workspace, content planner, or even a half-finis…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/q0/8808b4a7-68ea-45f5-8ec8-40c061e00753.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>Join us for the 2026&#39;s last edition of Notion Cafe, a small coworking meetup for people building in Notion, trying out new workflows, or using it to organize work and ideas. Bring whatever you are working on, a dashboard, system, second brain, client workspace, content planner, or even a half-finished setup you want to improve, and spend the time making progress alongside others who are doing the same.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/notion-cafe-christmas-cowork-sessions-feb727ae">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/q0/8808b4a7-68ea-45f5-8ec8-40c061e00753.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/q0/8808b4a7-68ea-45f5-8ec8-40c061e00753.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/q0/8808b4a7-68ea-45f5-8ec8-40c061e00753.png"/>
-</item>
-<item>
-<title>The Year-End Founder Table – Wins, Wounds &amp; What&#39;s Next</title>
-<link>https://techsnap.in/events/the-year-end-founder-table-wins-wounds-what-s-next-11e085e7</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/the-year-end-founder-table-wins-wounds-what-s-next-11e085e7</guid>
-<pubDate>Fri, 25 Dec 2026 19:03:09 GMT</pubDate>
-<dc:creator><![CDATA[Shubhangi Gupta]]></dc:creator>
-<category>Other Events</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/gallery-images/image-gen/invites/campsite-2026-11-09-invite-14.png" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Delhi, Delhi · The Year-End Founder Table – Wins, Wounds &amp; What&#39;s Next is an in-person event organised by Shubhangi Gupta in Delhi NCR. Free to attend. Find details and register through Techsnap.]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/gallery-images/image-gen/invites/campsite-2026-11-09-invite-14.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Shubhangi Gupta</li></ul><p>The Year-End Founder Table – Wins, Wounds &amp; What&#39;s Next is an in-person event organised by Shubhangi Gupta in Delhi NCR. Free to attend. Find details and register through Techsnap.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/the-year-end-founder-table-wins-wounds-what-s-next-11e085e7">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/gallery-images/image-gen/invites/campsite-2026-11-09-invite-14.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/gallery-images/image-gen/invites/campsite-2026-11-09-invite-14.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/gallery-images/image-gen/invites/campsite-2026-11-09-invite-14.png"/>
-</item>
-<item>
 <title>Model United Planets</title>
 <link>https://unstop.com/competitions/model-united-planets-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1889665</link>
 <guid isPermaLink="false">unstop:1889665</guid>
@@ -289,20 +275,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e713e539a7_" alt="" style="max-width:100%;height:auto"><br>24 Dec 2026 – 8 Jan 2027 · Delhi, Delhi (online + in person) · Don&#39;t Just Hire Talent. Learn How to Win, Keep &amp; Empower It! What if your next big HR decision could make or break an employee&#39;s journey? A candidate wants a better salary. A Gen Z employee is ready to quit. Your workforce demands flexibility, growth and a workplace that actually listens. What woul…]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e713e539a7_" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 24 Dec 2026 – 8 Jan 2027</li><li><b>📍 Where:</b> Delhi, Delhi (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> FORE School of Management (FSM), New Delhi</li><li><b>⏳ Register by:</b> 7 Jan 2027</li><li><b>🏆 Prizes:</b> ₹15,000</li><li><b>👥 Team:</b> 2–3 members</li></ul><p>Don&#39;t Just Hire Talent. Learn How to Win, Keep &amp; Empower It! What if your next big HR decision could make or break an employee&#39;s journey? A candidate wants a better salary. A Gen Z employee is ready to quit. Your workforce demands flexibility, growth and a workplace that actually listens. What would YOU do? Welcome to The Hiring Lifecycle Challenge, an inter-college HR competition organised by SIG-HR, FORE School of Management, where you step into the shoes of tomorrow&#39;s HR leaders and tackle the realities of the modern workplace. This isn&#39;t just about knowing HR theories. It&#39;s about making tough calls, thinking on your feet and finding solutions that work for both people and businesses. The Challenge: 3 Rounds. 1 HR Mindset. Round 1: Counter-Offer Calls – Negotiate to Win! The Candidate Has Expectations. Hr Has a Budget. Can You Strike the Perfect Balance? Navigate Real-World Salary Negotiations Through a Fast-Paced, Scenario-Based Quiz and Prove Your Decision-Making Skills. Round 2: The Exit Interview Case – Why Did They Leave? You Hired the Talent. You Trained Them. but Now They&#39;re Quitting. What Went Wrong? Decode a Gen Z Employee&#39;s Exit Interview, Uncover the Reasons Behind T…</p><p>Source: Unstop · <a href="https://unstop.com/quiz/the-hiring-lifecycle-challenge-fore-school-of-management-new-delhi-1888488">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e713e539a7_" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e713e539a7_" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e713e539a7_"/>
-</item>
-<item>
-<title>Pitch Perfect Circle By Bizowl</title>
-<link>https://techsnap.in/events/pitch-perfect-circle-by-bizowl-c034f6a5</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/pitch-perfect-circle-by-bizowl-c034f6a5</guid>
-<pubDate>Thu, 24 Dec 2026 19:16:11 GMT</pubDate>
-<dc:creator><![CDATA[Bizowl]]></dc:creator>
-<category>Competitions</category>
-<category>Delhi</category>
-<category>Delhi</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nc/0aa1bc94-552d-4d66-b225-9136e6286555.png" alt="" style="max-width:100%;height:auto"><br>26 Dec 2026 · Delhi, Delhi · Perfect Pitch Circle By Bizowl In Partnership with CEDAT | Venue Partner: Ofis SquareLink to submit your pitch - https://app.youform.com/forms/k1mkuomw Every founder thinks their idea is the one. But thinking it and knowing it are two very different things. Perfect Pitch Circle- is a curated pitch…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nc/0aa1bc94-552d-4d66-b225-9136e6286555.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 26 Dec 2026</li><li><b>📍 Where:</b> Delhi, Delhi</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Bizowl</li></ul><p>Perfect Pitch Circle By Bizowl In Partnership with CEDAT | Venue Partner: Ofis SquareLink to submit your pitch - https://app.youform.com/forms/k1mkuomw Every founder thinks their idea is the one. But thinking it and knowing it are two very different things. Perfect Pitch Circle- is a curated pitch and feedback session for early-stage founders who want a real answer — not validation, not applause. If you think your idea is fundable, come pitch it. If you&#39;re not ready to pitch yet, come listen, observe, and give feedback to the founders who are.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/pitch-perfect-circle-by-bizowl-c034f6a5">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nc/0aa1bc94-552d-4d66-b225-9136e6286555.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nc/0aa1bc94-552d-4d66-b225-9136e6286555.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nc/0aa1bc94-552d-4d66-b225-9136e6286555.png"/>
 </item>
 <item>
 <title>SkillUp Jams 2026 | GDG on Campus IGDTUW</title>
