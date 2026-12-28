@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Salem</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Salem</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/salem.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Mon, 28 Dec 2026 12:32:24 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>CODE-A-THON 2.0</title>
+<link>https://www.knowafest.com/event/code-a-thon-20</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/code-a-thon-20</guid>
+<pubDate>Mon, 28 Dec 2026 05:57:02 GMT</pubDate>
+<dc:creator><![CDATA[Knowledge Institute of Technology]]></dc:creator>
+<category>Tech Fests &amp; Symposiums</category>
+<category>Salem</category>
+<category>Tamil Nadu</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/466/WhatsApp-Image-2026-12-26-at-11%2C09%2C15-AM-Picsart-AiImageEnhancer-%282%29.jpeg" alt="" style="max-width:100%;height:auto"><br>7 Jan 2027 · Salem, Tamil Nadu · The Department of Computer Science and Engineering, Knowledge Institute of Technology (KIOT), Salem, proudly presents CODE-A-THON 2.0, a National-Level 8-Hour Coding Competition.This offline individual coding competition brings together engineering and technology students from various institutions…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/466/WhatsApp-Image-2026-12-26-at-11%2C09%2C15-AM-Picsart-AiImageEnhancer-%282%29.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 7 Jan 2027</li><li><b>📍 Where:</b> Salem, Tamil Nadu</li><li><b>🏷️ Category:</b> Tech Fests &amp; Symposiums</li><li><b>🏢 Organizer:</b> Knowledge Institute of Technology</li><li><b>💳 Fee:</b> ₹300</li></ul><p>The Department of Computer Science and Engineering, Knowledge Institute of Technology (KIOT), Salem, proudly presents CODE-A-THON 2.0, a National-Level 8-Hour Coding Competition.This offline individual coding competition brings together engineering and technology students from various institutions to showcase their programming skills, logical thinking, and problem-solving abilities.The competition consists of four rounds:Round 1: Quick MCQ ChallengeRound 2: Problem-Solving PhaseRound 3: Surprise RoundRound 4: Final Hack PhaseParticipants will have the opportunity to demonstrate their coding abilities, compete with talented students, and receive exciting awards and recognition.Join us for a day of coding, creativity, and competition!</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/code-a-thon-20">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/466/WhatsApp-Image-2026-12-26-at-11%2C09%2C15-AM-Picsart-AiImageEnhancer-%282%29.jpeg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/466/WhatsApp-Image-2026-12-26-at-11%2C09%2C15-AM-Picsart-AiImageEnhancer-%282%29.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/466/WhatsApp-Image-2026-12-26-at-11%2C09%2C15-AM-Picsart-AiImageEnhancer-%282%29.jpeg"/>
+</item>
+</channel>
+</rss>

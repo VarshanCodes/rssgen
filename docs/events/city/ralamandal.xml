@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Ralamandal</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Ralamandal</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/ralamandal.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 28 Dec 2026 01:44:12 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:32:24 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Cloud Native Ralamandal Trek</title>
-<link>https://techsnap.in/events/cloud-native-ralamandal-trek-f4e4500e</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/cloud-native-ralamandal-trek-f4e4500e</guid>
-<pubDate>Sat, 26 Dec 2026 22:27:42 GMT</pubDate>
-<dc:creator><![CDATA[Cloud Native Indore]]></dc:creator>
-<category>Other Events</category>
-<category>Ralamandal</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/wr/ac2b01c1-2d2d-49f1-8696-5f0b810f7789.png" alt="" style="max-width:100%;height:auto"><br>27 Dec 2026 · Ralamandal · Cloud Native Ralamandal Trek A Morning of Nature, Adventure &amp; Community! Join us for an exciting morning trek to Ralamandal, Indore, where technology enthusiasts, cloud-native learners, and adventure lovers come together beyond their screens! Let&#39;s take a break from our daily routines, explore natu…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/wr/ac2b01c1-2d2d-49f1-8696-5f0b810f7789.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 27 Dec 2026</li><li><b>📍 Where:</b> Ralamandal</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Cloud Native Indore</li></ul><p>Cloud Native Ralamandal Trek A Morning of Nature, Adventure &amp; Community! Join us for an exciting morning trek to Ralamandal, Indore, where technology enthusiasts, cloud-native learners, and adventure lovers come together beyond their screens! Let&#39;s take a break from our daily routines, explore nature, connect with like-minded people, and build meaningful connections in the fresh air.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cloud-native-ralamandal-trek-f4e4500e">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/wr/ac2b01c1-2d2d-49f1-8696-5f0b810f7789.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/wr/ac2b01c1-2d2d-49f1-8696-5f0b810f7789.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/wr/ac2b01c1-2d2d-49f1-8696-5f0b810f7789.png"/>
-</item>
+
 </channel>
 </rss>
