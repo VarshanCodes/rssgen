@@ -1,7 +1,107 @@
 {
- "updated": "2026-12-27T20:06:48.637Z",
- "count": 1074,
+ "updated": "2026-12-28T01:43:32.746Z",
+ "count": 1076,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/hack-mas-f1cb5588",
+   "source": "TechSnap",
+   "title": "hack-mas",
+   "link": "https://techsnap.in/hackathons/hack-mas-f1cb5588",
+   "image": "https://assets.devfolio.co/hackathons/a95b624399c14eb8b4d51b2f5f716569/assets/cover/275.png",
+   "posted": "2026-12-28T01:43:32.746Z",
+   "start": "2026-12-30T03:30:00.000Z",
+   "end": "2026-12-31T15:30:00.000Z",
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon for students bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions. Scheduled for **30-31 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/cs-unplugged-a5b406e7",
+   "source": "TechSnap",
+   "title": "CS UNPLUGGED",
+   "link": "https://techsnap.in/events/cs-unplugged-a5b406e7",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/r0/5212bda0-ca7b-4494-8df3-ccbaebbf4628.png",
+   "posted": "2026-12-28T01:43:32.746Z",
+   "start": "2026-12-28T09:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "CS UNPLUGGED is an in-person event. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/aditya-university-campus-showcase-openai-student-collective-92d240ac",
+   "source": "TechSnap",
+   "title": "Aditya University Campus Showcase - OpenAI Student Collective",
+   "link": "https://techsnap.in/events/aditya-university-campus-showcase-openai-student-collective-92d240ac",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ya/f5c0dea2-c053-4c6e-8974-5ef4b4107e41.png",
+   "posted": "2026-12-28T01:43:32.746Z",
+   "start": "2026-12-28T08:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "Aditya University Campus Showcase - OpenAI Student Collective is an in-person event. Find details and register through Techsnap."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/skillup-jams-2026-session-03-your-gateway-to-the-world-of-open-source-2edf86be",
+   "source": "TechSnap",
+   "title": "SkillUp Jams 2026 | Session 03: Your Gateway to the World of Open Source ft. Asish Kumar",
+   "link": "https://techsnap.in/events/skillup-jams-2026-session-03-your-gateway-to-the-world-of-open-source-2edf86be",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_eNvsGM1",
+   "posted": "2026-12-28T01:43:32.746Z",
+   "start": "2026-12-28T12:30:00.000Z",
+   "end": null,
+   "organizer": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
+   "city": "Delhi",
+   "state": "Delhi",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "🚀 SkillUp Jams 2026 | Session 03 \"Your Gateway to the World of Open Source\" We're excited to bring you an insightful session on Open Source, featuring Asish Kumar! 🎙️ Meet Our Speaker – Asish Kumar 💻 AI Backend Engineer at Deccan AI ☀️ 2× Google Summer of Code Contributor 🐧 Linux Foundation (LFX) Contributor 🏆 ICPC Regionalist | Kubernetes, Go & Java Whether you're curious about open source or looking to make your first meaningful contribution, this session will help you understand how to get started, navigate major programs like GSoC and LFX, and build impactful projects in the"
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/skillup-jams-2026-session-03-building-multi-agent-systems-ft-kanishk-t-2554a57b",
+   "source": "TechSnap",
+   "title": "SkillUp Jams 2026 | Session 03: Building Multi-Agent Systems ft. Kanishk Tyagi",
+   "link": "https://techsnap.in/events/skillup-jams-2026-session-03-building-multi-agent-systems-ft-kanishk-t-2554a57b",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_1080,q_100,w_1080/v1/gcs/platform-data-goog/events/blob_AHRkhRt",
+   "posted": "2026-12-28T01:43:32.746Z",
+   "start": "2026-12-29T06:30:00.000Z",
+   "end": null,
+   "organizer": "",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "other"
+   ],
+   "fee": "",
+   "description": "SkillUp Jams 2026 | Session 03: Building Multi-Agent Systems ft. Kanishk Tyagi is an online event. Find details and register through Techsnap."
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/gemini-4-sprints-hyderabad-edition-41beb59e",
    "source": "TechSnap",
@@ -421,26 +521,6 @@
    ],
    "fee": "",
    "description": "The Professional Agile Leadership™ – Evidence-Based Management (PAL-EBM) course, created by Ken Schwaber and Scrum.org, gives leaders a practical, empirical framework to set better goals, measure what actually matters, and adapt investments based on evidence instead of opinions. This is the official Scrum.org class, taught live by a Professional Scrum Trainer, with the globally recognized PAL-EBM certification included."
-  },
-  {
-   "id": "techsnap:https://techsnap.in/events/skillup-jams-2026-session-03-building-multi-agent-systems-ft-kanishk-t-8b97a740",
-   "source": "TechSnap",
-   "title": "SkillUp Jams 2026 | Session 03: Building Multi-Agent Systems ft. Kanishk Tyagi",
-   "link": "https://techsnap.in/events/skillup-jams-2026-session-03-building-multi-agent-systems-ft-kanishk-t-8b97a740",
-   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_AHRkhRt",
-   "posted": "2026-12-27T20:06:48.637Z",
-   "start": "2026-12-29T06:30:00.000Z",
-   "end": null,
-   "organizer": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
-   "city": "Delhi",
-   "state": "Delhi",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "🚀 SkillUp Jams 2026 | Session 03 \"From One Agent to a Team: Building Multi-Agent Systems with Google ADK, A2A and MCP\" We're excited to bring you an insightful session on Building Multi-Agent Systems, featuring Kanishk Tyagi! 🎙️ Meet Our Speaker – Kanishk Tyagi 💻 Senior CSA at Prodege 🤖 AI Product Builder & Agentic AI Speaker 🏆 Hackathon Judge & Mentor 🌐 Developer Community & Growth Lead at TheCodingShef Whether you're curious about Agentic AI or looking to explore advanced AI development, this session will help you understand how AI agents collaborate, explore multi-agent"
   },
   {
    "id": "techsnap:https://techsnap.in/events/codex-community-night-new-delhi-astra-gpt-6-3-e590f0ab",
@@ -1397,7 +1477,7 @@
    "country": "India",
    "mode": "offline",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "₹10,000",
    "team": "1–1 members",
@@ -1551,7 +1631,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "1–4 members",
@@ -1573,7 +1653,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "1–4 members",
@@ -1595,7 +1675,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "1–4 members",
@@ -1639,7 +1719,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "1–4 members",
@@ -1661,7 +1741,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "3–5 members",
@@ -1683,7 +1763,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "",
    "team": "1–5 members",
@@ -2049,7 +2129,7 @@
    "country": "India",
    "mode": "hybrid",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "₹45,000",
    "team": "3–4 members",
@@ -4984,26 +5064,6 @@
    "description": "NAYASA HackFest '26 is an online event. Free to attend. Find details and register through Techsnap."
   },
   {
-   "id": "techsnap:https://techsnap.in/hackathons/jarvislabs-x-tamilpreneur-buildathon-8badc824",
-   "source": "TechSnap",
-   "title": "JarvisLabs X Tamilpreneur Buildathon",
-   "link": "https://techsnap.in/hackathons/jarvislabs-x-tamilpreneur-buildathon-8badc824",
-   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/19/85446472-bd1e-4782-94ab-5776468e7f80.png",
-   "posted": "2026-12-24T19:16:11.677Z",
-   "start": "2026-12-26T18:00:00.000Z",
-   "end": "2026-12-26T22:00:00.000Z",
-   "organizer": "",
-   "city": "Chennai",
-   "state": "Tamil Nadu",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "IImportant Notes: The mentioned date and time deadline are only for registration. Once registrations close, we will share further updates regarding the selection process and next steps with registered participants. This is an online-based hackathon. Participants can build and present their projects remotely.Jarvis Labs AI Buildathon Build real AI products with Token Factory — open-source models through one API. Win up to ₹5 Lakh in credits."
-  },
-  {
    "id": "techsnap:https://techsnap.in/hackathons/ai-agent-hackathon-2026-2921a4c6",
    "source": "TechSnap",
    "title": "AI AGENT HACKATHON 2026",
@@ -6336,26 +6396,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "A free live session with Divyanshu Kapila, a Thapar engineer and Gold Medalist, former JP Morgan investment banker, former Cipla strategy professional, and currently an MBA student at The Wharton School. Does This Sound Like You? \"Everyone around me is doing DSA. I just cannot get into coding.\" \"If coding is not for me, what will I do with my B.Tech?\" \"I have heard of an MBA abroad, but I have no idea how it works.\" \"Nobody in my college talks about anything other than tech placements.\" If you nodded at even one of these, this session is for you. Coding is one path for an engineer. It is not the only one. Date, Time & Mode Date: Sunday, 24 January 2027 Time: 11 AM IST Duration: Approximately 60 minutes Mode: Live Online Registration Fee: Free Meet Your Mentor: Divyanshu Kapila Thapar engineer and Gold Medalist. Former Investment Banker at JP Morgan. Former Strategy Professional at Cipla. Currently an MBA student at The Wharton School. Divyanshu studied engineering just like you and then chose a different road. Hear it from someone who has actually done it: how he moved from engineering to investment banking, then to strategy, and now to one of the world's top business schools. Why…"
-  },
-  {
-   "id": "techsnap:https://techsnap.in/hackathons/ethchiangmai-longevity-hackathon-2026-72e7a1c7",
-   "source": "TechSnap",
-   "title": "ETHChiangmai & Longevity Hackathon 2026",
-   "link": "https://techsnap.in/hackathons/ethchiangmai-longevity-hackathon-2026-72e7a1c7",
-   "image": "https://assets.devfolio.co/hackathons/cf5fb5645ec44de88ee455be936825da/assets/cover/807.png",
-   "posted": "2026-12-24T01:57:19.678Z",
-   "start": "2026-12-26T01:00:00.000Z",
-   "end": "2026-12-27T01:00:00.000Z",
-   "organizer": "",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "hybrid",
-   "categories": [
-    "hackathon"
-   ],
-   "fee": "",
-   "description": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments."
   },
   {
    "id": "unstop:1880162",
@@ -14465,6 +14505,28 @@
    "description": "See how websites actually get hacked — live, in a lab built for it. Then learn how to stop it. In 60 minutes, Ritu Yadav (Security Analyst, YSecCyber Institute) will show you a real website hacking demo: real lab attack and defence, and the tools hackers actually use. You will understand what a penetration tester actually does, and get your questions answered live. Beginner to advanced level. No tools to install. Just watch, learn, and ask. Date and time: Sunday, 27 Dec 2026, 6:00-7:00pm IST. Mode: Online, Google Meet. Fee: Free (no ticket price). Who can join: Students, beginners, and anyone curious about cyber security — BCA, BSc IT, BTech, or any background. What you will learn: How websites get hacked, shown live in our lab; Real attack and defence, step by step; Tools hackers actually use; What a penetration tester delivers in real work. Speaker: Ritu Yadav, Security Analyst, YSecCyber Institute. Website: https://yseccyber.in WhatsApp: [phone on event page] Register free here on Unstop, and also fill our registration form: https://docs.google.com/forms/d/10DUptO6ReaTRvKrcQpRUSUO5o_IMaOn7ormhk6l7uAk/viewform Registration deadline: 27 Dec 2026, 5:00pm IST"
   },
   {
+   "id": "unstop:1865987",
+   "source": "Unstop",
+   "title": "GIT.COMMIT.PUSH HACKATHON",
+   "link": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b21694e4ba18_organisation_image-jGJ05NI9Ag317508115H6UYAemBjA.png",
+   "posted": "2026-12-15T15:59:37.000Z",
+   "start": "2026-12-27T18:30:00.000Z",
+   "end": "2027-01-19T03:46:00.000Z",
+   "deadline": "2027-01-14T18:30:00.000Z",
+   "organizer": "Swiftscale Software ",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "hackathon"
+   ],
+   "prize": "₹1,00,000",
+   "team": "3–5 members",
+   "description": "GIT.COMMIT.PUSH Organized by ARQON Vectors & SwiftScale Software About the Hackathon GIT.COMMIT.PUSH is a two-round national innovation hackathon designed for builders who want to solve real, unsolved engineering problems instead of building generic wrappers. Start online from anywhere in India in Round 1, and earn your seat at the 24-hour offline final round hosted at a partner college campus in Pune, Maharashtra. Entry Fee: Free (₹0) ELIGIBILITY CRITERIA • Team Size: Minimum 3, Maximum 5 members per team. (Solo entries and teams of fewer than 3 members are not eligible.) • Individual Registration Sync: Every team member must register individually on Unstop under the same Team ID before Round 1 submissions close. • Cross-College & Cross-City Teams: Allowed, provided shortlisted members can attend Round 2 in person in Pune HACKATHON PROCESS & STAGES Round 1 — Online Screening (git init) • Format: Online PPT/PDF + Pitch Video submission on Unstop. • Problem Lock: Each team selects exactly 1 of the 11 official problem statements. Once submitted, the problem statement cannot be changed in Round 2. • No Working Code Required in Round 1: Round 1 evaluates clarity of thinking, architect…"
+  },
+  {
    "id": "unstop:1854921",
    "source": "Unstop",
    "title": "CodeStorm",
@@ -15476,28 +15538,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "What You Will Learn: Fundamentals of Neural Networks and Computer Vision Representing images as pixel arrays, grayscale intensity, and exploring the MNIST dataset Data preparation: normalization, one-hot encoding, and dataset splitting Neural network architecture: neurons, weights, biases, layers, and activation functions (ReLU, Sigmoid, Softmax) Forward propagation, cross-entropy loss functions, backpropagation, and gradient descent optimization Model training (mini-batches, epochs) and evaluation (accuracy, confusion matrices, precision, recall, and error analysis) Key Takeaways: Hands-on experience building a handwritten-digit recognition model from scratch using Python and NumPy on Google Colab Practical understanding of the complete machine learning workflow without relying on high-level abstractions Exposure to applied AI and algorithmic thinking hosted by RIVAL-CAP, the student-led AI and competitive programming society of IIST Strong foundational knowledge in deep learning and computer vision for future research and internships Eligibility: Open to school and college students, as well as beginners interested in AI, Machine Learning, and Computer Vision Basic Python program…"
-  },
-  {
-   "id": "unstop:1823190",
-   "source": "Unstop",
-   "title": "Novel Architecture and Visual Novel Workshop",
-   "link": "https://unstop.com/workshops-webinars/novel-architecture-and-visual-novel-workshop-indian-institute-of-space-science-and-technology-iist-ke-1823190",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1fb406f3262_IIST-Logo.jpg",
-   "posted": "2026-12-14T09:18:04.000Z",
-   "start": "2026-11-21T18:30:00.000Z",
-   "end": "2026-12-27T00:30:00.000Z",
-   "deadline": "2026-12-27T00:30:00.000Z",
-   "organizer": "Indian Institute of Space Science and Technology (IIST), Kerala",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "workshop"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "What You Will Learn: Fundamentals of storytelling and creative writing techniques Architecture of narrative and structural frameworks Storytelling through complex character psychology Using structured story templates for hands-on story building Crafting visual novels and interactive fiction Exploring experimental forms of literature Key Takeaways: Practical, hands-on experience in developing an original story Access to structured story templates and reference materials Opportunity to participate in a post-workshop story competition (with a 1-week submission window) Insights into modern and non-traditional storytelling mediums Exposure to creative sessions hosted by Sarovar, the official Literature Club of IIST Eligibility: Open to all enthusiasts interested in creative writing, storytelling, and interactive narratives No prior formal writing experience or computer programming background required Participants only need a laptop, tablet, or mobile device with internet access Mode: Online Important Information: Date: 27 December 2026 Time: 10:00 AM to 5:00 PM Registration Fee: ₹199 (non-refundable)"
   },
   {
    "id": "unstop:1823179",
