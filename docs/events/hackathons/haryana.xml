@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Haryana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/haryana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 29 Dec 2026 07:43:41 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:35:07 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>The Flutter Protocol </title>
+<link>https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760</link>
+<guid isPermaLink="false">unstop:1883760</guid>
+<pubDate>Mon, 28 Dec 2026 12:44:52 GMT</pubDate>
+<dc:creator><![CDATA[Hackers Cult]]></dc:creator>
+<category>Hackathons</category>
+<category>Gurugram</category>
+<category>Haryana</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30096a025a1_untitled_design_71.png" alt="" style="max-width:100%;height:auto"><br>27 Dec 2026 – 16 Jan 2027 · Gurugram, Haryana · The Flutter Protocol is an 8-hour offline hackathon organized by Hackers Cult, in collaboration with Serverpod, bringing together developers, innovators, students and technology enthusiasts to build real-world applications using Flutter and Serverpod. Participants will explore full-stack mobile app…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30096a025a1_untitled_design_71.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 27 Dec 2026 – 16 Jan 2027</li><li><b>📍 Where:</b> Gurugram, Haryana</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Hackers Cult</li><li><b>⏳ Register by:</b> 14 Jan 2027</li><li><b>👥 Team:</b> 1–2 members</li></ul><p>The Flutter Protocol is an 8-hour offline hackathon organized by Hackers Cult, in collaboration with Serverpod, bringing together developers, innovators, students and technology enthusiasts to build real-world applications using Flutter and Serverpod. Participants will explore full-stack mobile application development, transform innovative ideas into functional applications, receive technical guidance and showcase their solutions before a jury. Event Details: Date: 16 January 2027 Location: Delhi NCR, India Duration: 8 Hours Mode: Offline Prize Pool: $300+ Organizer: Hackers Cult Title Partner: Serverpod Eligibility: Open to undergraduate and postgraduate students, developers and technology enthusiasts. Participants from all academic backgrounds and specializations are eligible. Inter-college teams are allowed. Inter-specialization teams are allowed. Beginners and experienced developers are welcome. Prior experience with Flutter or Serverpod is beneficial but not mandatory. Hackathon Format: Round 1: Registration and Shortlisting Shortlisted participants will receive confirmation and further event instructions through official communication channels. Round 2: Offline Hackathon – 8…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30096a025a1_untitled_design_71.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30096a025a1_untitled_design_71.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30096a025a1_untitled_design_71.png"/>
+</item>
 <item>
 <title>HACKMoR 2027</title>
 <link>https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375</link>

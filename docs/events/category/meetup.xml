@@ -6,48 +6,9 @@
 <description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 29 Dec 2026 07:43:41 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:35:07 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Data Engineering with Microsoft Fabric</title>
-<link>https://techsnap.in/events/data-engineering-with-microsoft-fabric-8eb30497</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/data-engineering-with-microsoft-fabric-8eb30497</guid>
-<pubDate>Sun, 27 Dec 2026 20:06:48 GMT</pubDate>
-<dc:creator><![CDATA[Indian Data Club]]></dc:creator>
-<category>Meetups</category>
-<category>Online</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/b/0/a/e/600_537705230.jpeg" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 · Online · Microsoft Fabric brings data engineering, warehousing and analytics together on one platform. In this session, you&#39;ll learn how data engineering works in Fabric and where it fits in a modern data stack. Speaker: Shivansh Mishra, Sr. Consultant @ Protiviti Global Consulting Pvt Ltd. https://www.link…]]></description>
-<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/b/0/a/e/600_537705230.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Indian Data Club</li></ul><p>Microsoft Fabric brings data engineering, warehousing and analytics together on one platform. In this session, you&#39;ll learn how data engineering works in Fabric and where it fits in a modern data stack. Speaker: Shivansh Mishra, Sr. Consultant @ Protiviti Global Consulting Pvt Ltd. https://www.linkedin.com/in/shivansh-mishra-a70929202/ How to join: RSVP here on Meetup and use the online event link on this page. Want the WhatsApp group link too? Register on Luma: https://luma.com/eaatt6jh Part of the Data Engineering Series (25–31 Dec) by Indian Data Club, in partnership with Codebasics.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/data-engineering-with-microsoft-fabric-8eb30497">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://secure.meetupstatic.com/photos/event/b/0/a/e/600_537705230.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/b/0/a/e/600_537705230.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/b/0/a/e/600_537705230.jpeg"/>
-</item>
-<item>
-<title>Raycafé Kottayam</title>
-<link>https://techsnap.in/events/raycaf-kottayam-45b63fce</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/raycaf-kottayam-45b63fce</guid>
-<pubDate>Sun, 27 Dec 2026 20:06:48 GMT</pubDate>
-<dc:creator><![CDATA[Raycast]]></dc:creator>
-<category>Meetups</category>
-<category>T Company Born 90s</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://images.lumacdn.com/uploads/pv/169f705d-d164-4d9b-b591-7744d97ef372.png" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 · T Company Born 90s · Raycafé is a small, informal meetup for people who&#39;d rather their computer handled the boring parts for them. What to expect: - A quick round of intros - Live demos of Raycast workflows people actually use - the launcher, clipboard history, snippets, extensions, AI commands - Show and tell: bring t…]]></description>
-<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/pv/169f705d-d164-4d9b-b591-7744d97ef372.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026</li><li><b>📍 Where:</b> T Company Born 90s</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> Raycast</li></ul><p>Raycafé is a small, informal meetup for people who&#39;d rather their computer handled the boring parts for them. What to expect: - A quick round of intros - Live demos of Raycast workflows people actually use - the launcher, clipboard history, snippets, extensions, AI commands - Show and tell: bring the one shortcut or extension you can&#39;t work without - Open floor for questions, then time to just talk Who it&#39;s for: students, developers, designers, and anyone curious about working faster at their keyboard. Beginners welcome - you don&#39;t need to be a power user to get something out of it.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/raycaf-kottayam-45b63fce">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://images.lumacdn.com/uploads/pv/169f705d-d164-4d9b-b591-7744d97ef372.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/pv/169f705d-d164-4d9b-b591-7744d97ef372.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/pv/169f705d-d164-4d9b-b591-7744d97ef372.png"/>
-</item>
-<item>
-<title>AWS re:Invent 2026 re:Cap — Agentic AI Edition (Online Meetup)</title>
-<link>https://techsnap.in/events/aws-re-invent-2026-re-cap-agentic-ai-edition-online-meetup-b1a659b9</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/aws-re-invent-2026-re-cap-agentic-ai-edition-online-meetup-b1a659b9</guid>
-<pubDate>Sun, 27 Dec 2026 20:06:48 GMT</pubDate>
-<dc:creator><![CDATA[AWS User Group Kolkata]]></dc:creator>
-<category>Meetups</category>
-<category>Online</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://secure.meetupstatic.com/photos/event/2/f/7/6/600_537672150.jpeg" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 · Online · Missed AWS re:Invent 2026—or want the signal without sifting through dozens of hours of keynotes? Join AWS User Group Kolkata for a focused 60-minute online re:Cap dedicated to the biggest Agentic AI launches, architectures, and takeaways. As AI agents move from demos to production, the conversatio…]]></description>
-<content:encoded><![CDATA[<p><img src="https://secure.meetupstatic.com/photos/event/2/f/7/6/600_537672150.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Meetups</li><li><b>🏢 Organizer:</b> AWS User Group Kolkata</li></ul><p>Missed AWS re:Invent 2026—or want the signal without sifting through dozens of hours of keynotes? Join AWS User Group Kolkata for a focused 60-minute online re:Cap dedicated to the biggest Agentic AI launches, architectures, and takeaways. As AI agents move from demos to production, the conversation at re:Invent 2026 centered on cost control, trust, identity, governance, and data foundations. We’ll break down what matters most for builders, architects, and platform teams heading into 2027.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/aws-re-invent-2026-re-cap-agentic-ai-edition-online-meetup-b1a659b9">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://secure.meetupstatic.com/photos/event/2/f/7/6/600_537672150.jpeg" length="0" type="image/jpeg"/><media:content url="https://secure.meetupstatic.com/photos/event/2/f/7/6/600_537672150.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://secure.meetupstatic.com/photos/event/2/f/7/6/600_537672150.jpeg"/>
-</item>
 <item>
 <title>STUDENT COMMUNITY DAY AFTER PARTY</title>
 <link>https://techsnap.in/events/student-community-day-after-party-7d2a8e05</link>
