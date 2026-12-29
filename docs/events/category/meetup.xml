@@ -6,9 +6,21 @@
 <description>Upcoming meetups in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/meetup.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 29 Dec 2026 17:35:07 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:57:44 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Cafe Compute Meetup: Vidisha</title>
+<link>https://techsnap.in/events/cafe-compute-meetup-vidisha-378b82a5</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/cafe-compute-meetup-vidisha-378b82a5</guid>
+<pubDate>Tue, 29 Dec 2026 23:56:50 GMT</pubDate>
+<dc:creator><![CDATA[TechSnap]]></dc:creator>
+<category>Meetups</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wg/f16a7f42-4b1d-4fbc-a50a-c5374d4fc75d.png" alt="" style="max-width:100%;height:auto"><br>31 Dec 2026 · Not given · One last Cafe Compute before we wrap up the year! Join us in Vidisha on December 31 for an afternoon of building, sharing ideas and catching up with people who enjoy making things. We’ll explore fast AI inference with Cerebras and OpenAI Codex, try a small hands-on challenge, and leave plenty of ti…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wg/f16a7f42-4b1d-4fbc-a50a-c5374d4fc75d.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 31 Dec 2026</li><li><b>📍 Where:</b> Not given</li><li><b>🏷️ Category:</b> Meetups</li></ul><p>One last Cafe Compute before we wrap up the year! Join us in Vidisha on December 31 for an afternoon of building, sharing ideas and catching up with people who enjoy making things. We’ll explore fast AI inference with Cerebras and OpenAI Codex, try a small hands-on challenge, and leave plenty of time for chai and conversations. Built something this year? Bring it along. Have an unfinished project or an idea you haven’t started? That’s welcome too. You don’t need a polished demo to join in. hosted by Cerebras Ambassador Aniket Sahu.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/cafe-compute-meetup-vidisha-378b82a5">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wg/f16a7f42-4b1d-4fbc-a50a-c5374d4fc75d.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wg/f16a7f42-4b1d-4fbc-a50a-c5374d4fc75d.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wg/f16a7f42-4b1d-4fbc-a50a-c5374d4fc75d.png"/>
+</item>
 <item>
 <title>STUDENT COMMUNITY DAY AFTER PARTY</title>
 <link>https://techsnap.in/events/student-community-day-after-party-7d2a8e05</link>

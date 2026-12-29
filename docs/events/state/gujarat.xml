@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 29 Dec 2026 17:35:07 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:57:45 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Studio Hour 5</title>
+<link>https://techsnap.in/events/studio-hour-5-cbb98037</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/studio-hour-5-cbb98037</guid>
+<pubDate>Tue, 29 Dec 2026 23:56:50 GMT</pubDate>
+<dc:creator><![CDATA[Prachita Bhatia]]></dc:creator>
+<category>Other Events</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/u3/cd8a78bd-e081-40de-883d-dae642db162d.png" alt="" style="max-width:100%;height:auto"><br>30 Dec 2026 · Ahmedabad, Gujarat · Participants are encouraged to bring their own ideas, explore different AI tools and features, work on personal or academic projects, and discover practical applications of AI beyond conventional use cases. This Studio Hour offers a flexible, peer-driven environment where students can learn at thei…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/u3/cd8a78bd-e081-40de-883d-dae642db162d.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 30 Dec 2026</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Prachita Bhatia</li></ul><p>Participants are encouraged to bring their own ideas, explore different AI tools and features, work on personal or academic projects, and discover practical applications of AI beyond conventional use cases. This Studio Hour offers a flexible, peer-driven environment where students can learn at their own pace, exchange ideas, ask questions and experiment with different approaches. The session aims to foster curiosity, innovation and meaningful engagement with AI.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/studio-hour-5-cbb98037">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/u3/cd8a78bd-e081-40de-883d-dae642db162d.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/uploads/u3/cd8a78bd-e081-40de-883d-dae642db162d.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/uploads/u3/cd8a78bd-e081-40de-883d-dae642db162d.png"/>
+</item>
 <item>
 <title>Build Your Own Merch | Ahmedabad Prelims</title>
 <link>https://unstop.com/competitions/build-your-own-merch-ahmedabad-prelims-iit-roorkee-1901911</link>
