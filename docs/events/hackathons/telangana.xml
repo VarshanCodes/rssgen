@@ -6,23 +6,9 @@
 <description>Upcoming hackathons in Telangana</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/telangana.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Mon, 28 Dec 2026 23:01:57 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:43:41 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Gemini 4 Sprints - Hyderabad Edition</title>
-<link>https://techsnap.in/hackathons/gemini-4-sprints-hyderabad-edition-41beb59e</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/hackathons/gemini-4-sprints-hyderabad-edition-41beb59e</guid>
-<pubDate>Sun, 27 Dec 2026 20:06:48 GMT</pubDate>
-<dc:creator><![CDATA[GDG Cloud Hyderabad]]></dc:creator>
-<category>Hackathons</category>
-<category>Hyderabad</category>
-<category>Telangana</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_xkg068D" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 · Hyderabad, Telangana · Great ideas deserve more than a slide deck; they deserve to be built, tested, and launched. We are inviting you to register for Gemini 4 Sprints on December 27, 2026, a full-day hybrid sprint presented by Google DeepMind and Google Cloud. Join fellow builders for an action-packed sprint where you w…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_xkg068D" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026</li><li><b>📍 Where:</b> Hyderabad, Telangana</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> GDG Cloud Hyderabad</li></ul><p>Great ideas deserve more than a slide deck; they deserve to be built, tested, and launched. We are inviting you to register for Gemini 4 Sprints on December 27, 2026, a full-day hybrid sprint presented by Google DeepMind and Google Cloud. Join fellow builders for an action-packed sprint where you will get dedicated mentorship and cloud resources to build, iterate, and deploy next-generation AI agents and applications alongside Google experts. How to Register (RSVP &amp; Idea Submission) Because on-site capacity is strictly curated, registration requires an idea pitch.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/gemini-4-sprints-hyderabad-edition-41beb59e">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_xkg068D" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_xkg068D" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_xkg068D"/>
-</item>
 <item>
 <title>UNHACKABLE 2027</title>
 <link>https://www.knowafest.com/event/unhackable-2027</link>
