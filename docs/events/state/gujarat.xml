@@ -6,9 +6,23 @@
 <description>Upcoming events in Gujarat</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/gujarat.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 30 Dec 2026 07:22:20 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:00:48 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Ahmedabad Startup Day</title>
+<link>https://techsnap.in/events/ahmedabad-startup-day-8d206b8d</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/ahmedabad-startup-day-8d206b8d</guid>
+<pubDate>Wed, 30 Dec 2026 20:59:04 GMT</pubDate>
+<dc:creator><![CDATA[eChai Ventures]]></dc:creator>
+<category>Workshops</category>
+<category>Ahmedabad</category>
+<category>Gujarat</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/uploads/zq/157c6784-8005-40d7-91b9-bbddbcfd75b1.jpg" alt="" style="max-width:100%;height:auto"><br>1 Jan 2027 · Ahmedabad, Gujarat · eChai Ventures and iHub host Ahmedabad Startup Day, a city-wide gathering of founders, investors, enablers, and startup folks coming together to connect, learn, and share. The day features multiple parallel tracks focused on key themes: &gt;&gt; How Founders Use AI &gt;&gt; Physical AI and Robotics &gt;&gt; Marketin…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/uploads/zq/157c6784-8005-40d7-91b9-bbddbcfd75b1.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 1 Jan 2027</li><li><b>📍 Where:</b> Ahmedabad, Gujarat</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> eChai Ventures</li></ul><p>eChai Ventures and iHub host Ahmedabad Startup Day, a city-wide gathering of founders, investors, enablers, and startup folks coming together to connect, learn, and share. The day features multiple parallel tracks focused on key themes: &gt;&gt; How Founders Use AI &gt;&gt; Physical AI and Robotics &gt;&gt; Marketing for Startups &gt;&gt; Consumer &amp; D2C Brands &gt;&gt; FinTech &gt;&gt; Healthcare &gt;&gt; Fundraising for Startups Each track brings together founders and operators who are shaping these sectors through hands-on experience and experimentation.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ahmedabad-startup-day-8d206b8d">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/uploads/zq/157c6784-8005-40d7-91b9-bbddbcfd75b1.jpg" length="0" type="image/jpeg"/><media:content url="https://images.lumacdn.com/uploads/zq/157c6784-8005-40d7-91b9-bbddbcfd75b1.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://images.lumacdn.com/uploads/zq/157c6784-8005-40d7-91b9-bbddbcfd75b1.jpg"/>
+</item>
 <item>
 <title>Studio Hour 5</title>
 <link>https://techsnap.in/events/studio-hour-5-cbb98037</link>

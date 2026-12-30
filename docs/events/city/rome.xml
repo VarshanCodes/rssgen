@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Rome</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Rome</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/rome.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Wed, 30 Dec 2026 21:00:48 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>World Forum on Neurology and Brain Disorders Neurology 2027</title>
+<link>https://www.knowafest.com/event/world-forum-on-neurology-and-brain-disorders-neurology-2027</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/world-forum-on-neurology-and-brain-disorders-neurology-2027</guid>
+<pubDate>Wed, 30 Dec 2026 15:15:06 GMT</pubDate>
+<dc:creator><![CDATA[Scynex Conferences]]></dc:creator>
+<category>Conferences &amp; Summits</category>
+<category>Rome</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/files/uploads/Neurology-2026062404.png" alt="" style="max-width:100%;height:auto"><br>19 Apr 2027 – 20 Apr 2027 · Rome, Italy · The World Forum on Neurology and Brain Disorders, will be held under the theme “Neurology Beyond Boundaries: Advancing Global Brain Health.” This premier international conference brings together neurologists, neuroscientists, clinicians, researchers, healthcare professionals, academicians, industry…]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/files/uploads/Neurology-2026062404.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 19 Apr 2027 – 20 Apr 2027</li><li><b>📍 Where:</b> Rome, Italy</li><li><b>🏷️ Category:</b> Conferences &amp; Summits</li><li><b>🏢 Organizer:</b> Scynex Conferences</li></ul><p>The World Forum on Neurology and Brain Disorders, will be held under the theme “Neurology Beyond Boundaries: Advancing Global Brain Health.” This premier international conference brings together neurologists, neuroscientists, clinicians, researchers, healthcare professionals, academicians, industry experts, and students from around the world. Scheduled for February 22–23, 2027, in Rome, Italy, the forum serves as a global platform for advancing knowledge, fostering collaboration, and driving innovation in neurology, neuroscience, and brain health.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/world-forum-on-neurology-and-brain-disorders-neurology-2027">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/files/uploads/Neurology-2026062404.png" length="0" type="image/png"/><media:content url="https://www.knowafest.com/files/uploads/Neurology-2026062404.png" medium="image" type="image/png"/><media:thumbnail url="https://www.knowafest.com/files/uploads/Neurology-2026062404.png"/>
+</item>
+</channel>
+</rss>

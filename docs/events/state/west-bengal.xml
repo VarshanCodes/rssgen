@@ -6,23 +6,9 @@
 <description>Upcoming events in West Bengal</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/west-bengal.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Wed, 30 Dec 2026 07:22:20 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:00:48 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>ML 101: Before You Import Anything</title>
-<link>https://techsnap.in/events/ml-101-before-you-import-anything-d3c92616</link>
-<guid isPermaLink="false">techsnap:https://techsnap.in/events/ml-101-before-you-import-anything-d3c92616</guid>
-<pubDate>Mon, 28 Dec 2026 23:01:03 GMT</pubDate>
-<dc:creator><![CDATA[GDG on Campus Heritage Institute of Technology - Kolkata, India]]></dc:creator>
-<category>Other Events</category>
-<category>Kolkata</category>
-<category>West Bengal</category>
-<category>TechSnap</category>
-<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QlGw0ZC" alt="" style="max-width:100%;height:auto"><br>29 Dec 2026 · Kolkata, West Bengal · Machine Learning is more than just importing libraries, calling functions, and training models. But have you ever wondered what actually happens behind those few lines of code? Join us for ML 101: Before You Import Anything, an interactive, beginner-friendly session designed to break down the funda…]]></description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QlGw0ZC" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 29 Dec 2026</li><li><b>📍 Where:</b> Kolkata, West Bengal</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Heritage Institute of Technology - Kolkata, India</li></ul><p>Machine Learning is more than just importing libraries, calling functions, and training models. But have you ever wondered what actually happens behind those few lines of code? Join us for ML 101: Before You Import Anything, an interactive, beginner-friendly session designed to break down the fundamentals of Machine Learning in a simple and intuitive way. Instead of diving straight into libraries and complex implementations, we&#39;ll focus on understanding how machines actually learn, how different models make predictions, and the fundamental concepts that power Machine Learning.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/ml-101-before-you-import-anything-d3c92616">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QlGw0ZC" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QlGw0ZC" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_QlGw0ZC"/>
-</item>
 <item>
 <title>COIL-N-CONTACT – INSTRONOVA 2K27</title>
 <link>https://unstop.com/competitions/coil-n-contact-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881637</link>

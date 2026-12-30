@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Tirupur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Tirupur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/tirupur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Wed, 30 Dec 2026 21:00:48 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>E-Sevai training 2027</title>
+<link>https://www.knowafest.com/event/e-sevai-training</link>
+<guid isPermaLink="false">knowafest:https://www.knowafest.com/event/e-sevai-training</guid>
+<pubDate>Wed, 30 Dec 2026 15:24:05 GMT</pubDate>
+<dc:creator><![CDATA[Jai Shriram Engineering College]]></dc:creator>
+<category>Other Events</category>
+<category>Tirupur</category>
+<category>Tamil Nadu</category>
+<category>KnowAFest</category>
+<description><![CDATA[<img src="https://www.knowafest.com/storage/491/IMG-20261211-WA0015.jpg" alt="" style="max-width:100%;height:auto"><br>8 Jan 2027 · Tirupur, Tamil Nadu · E-Sevai training provides practical knowledge and skills to access various Tamil Nadu Government online services.]]></description>
+<content:encoded><![CDATA[<p><img src="https://www.knowafest.com/storage/491/IMG-20261211-WA0015.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 8 Jan 2027</li><li><b>📍 Where:</b> Tirupur, Tamil Nadu</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> Jai Shriram Engineering College</li><li><b>💳 Fee:</b> ₹1000</li></ul><p>E-Sevai training provides practical knowledge and skills to access various Tamil Nadu Government online services.</p><p>Source: KnowAFest · <a href="https://www.knowafest.com/event/e-sevai-training">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://www.knowafest.com/storage/491/IMG-20261211-WA0015.jpg" length="0" type="image/jpeg"/><media:content url="https://www.knowafest.com/storage/491/IMG-20261211-WA0015.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://www.knowafest.com/storage/491/IMG-20261211-WA0015.jpg"/>
+</item>
+</channel>
+</rss>
