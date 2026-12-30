@@ -6,9 +6,22 @@
 <description>Upcoming webinars in India and online</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/category/webinar.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Tue, 29 Dec 2026 23:57:44 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 07:22:19 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>LLM in Red Teaming</title>
+<link>https://techsnap.in/events/llm-in-red-teaming-5a7d37b7</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/llm-in-red-teaming-5a7d37b7</guid>
+<pubDate>Wed, 30 Dec 2026 07:21:35 GMT</pubDate>
+<dc:creator><![CDATA[Cyber Intelligence Community (CIC) Lucknow]]></dc:creator>
+<category>Webinars</category>
+<category>Online</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOS8yQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6331fff1d400999fc6982d051dbe889f291d49d8/com_517df4adc74a1202_20261226163036.png" alt="" style="max-width:100%;height:auto"><br>30 Dec 2026 · Online · LLM in Red-Teaming | CIC Lucknow What happens when Artificial Intelligence meets Offensive Security? Join Cyber Intelligence Community (CIC) Lucknow for an exciting online session exploring the role of Large Language Models (LLMs) in modern red teaming and the evolving landscape of AI-powered cyber…]]></description>
+<content:encoded><![CDATA[<p><img src="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOS8yQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6331fff1d400999fc6982d051dbe889f291d49d8/com_517df4adc74a1202_20261226163036.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 30 Dec 2026</li><li><b>📍 Where:</b> Online</li><li><b>🏷️ Category:</b> Webinars</li><li><b>🏢 Organizer:</b> Cyber Intelligence Community (CIC) Lucknow</li></ul><p>LLM in Red-Teaming | CIC Lucknow What happens when Artificial Intelligence meets Offensive Security? Join Cyber Intelligence Community (CIC) Lucknow for an exciting online session exploring the role of Large Language Models (LLMs) in modern red teaming and the evolving landscape of AI-powered cybersecurity. As AI continues to reshape cybersecurity, understanding its capabilities, limitations, and ethical implications is becoming increasingly important for security professionals and enthusiasts alike.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/llm-in-red-teaming-5a7d37b7">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOS8yQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6331fff1d400999fc6982d051dbe889f291d49d8/com_517df4adc74a1202_20261226163036.png" length="0" type="image/png"/><media:content url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOS8yQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6331fff1d400999fc6982d051dbe889f291d49d8/com_517df4adc74a1202_20261226163036.png" medium="image" type="image/png"/><media:thumbnail url="https://json.commudle.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOS8yQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6331fff1d400999fc6982d051dbe889f291d49d8/com_517df4adc74a1202_20261226163036.png"/>
+</item>
 <item>
 <title>Why Get AWS Certified?</title>
 <link>https://techsnap.in/events/why-get-aws-certified-52dd0d9a</link>
