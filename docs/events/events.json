@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-30T20:59:04.010Z",
- "count": 1154,
+ "updated": "2026-12-31T00:06:13.145Z",
+ "count": 1155,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/events/consumer-brands-d2c-startup-meetup-pune-4f4002bc",
+   "source": "TechSnap",
+   "title": "Consumer Brands & D2C Startup Meetup Pune",
+   "link": "https://techsnap.in/events/consumer-brands-d2c-startup-meetup-pune-4f4002bc",
+   "image": "https://secure.meetupstatic.com/photos/event/6/9/6/4/600_537746980.jpeg",
+   "posted": "2026-12-31T00:06:13.145Z",
+   "start": "2027-01-02T10:30:00.000Z",
+   "end": null,
+   "organizer": "eChai Pune Startup Network",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "eChai Venture's \"D2C & Consumer Brands Pune Startup Growth Meetup\" on 2nd January, Saturday Evening from 4 pm to 6 pm w/ Ideas to Impact Hub, Baner. Register for Free. Open for All. Building a D2C & consumer brand startup can often feel like a lonely journey. The right conversations, connections, and insights can make all the difference. Join fellow D2C founders, consumer brand operators and startup enthusiasts from Pune for an engaging evening of conversations around startup growth."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/events/corise-women-entrepreneurs-startup-meetup-pune-21b71c13",
+   "source": "TechSnap",
+   "title": "CoRise Women Entrepreneurs Startup Meetup Pune",
+   "link": "https://techsnap.in/events/corise-women-entrepreneurs-startup-meetup-pune-21b71c13",
+   "image": "https://secure.meetupstatic.com/photos/event/5/9/5/a/600_536842874.jpeg",
+   "posted": "2026-12-31T00:06:13.145Z",
+   "start": "2027-01-02T05:30:00.000Z",
+   "end": null,
+   "organizer": "eChai Pune Startup Network",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "meetup"
+   ],
+   "fee": "",
+   "description": "eChai Ventures & Mauji will be hosting the \"CoRise Women Entrepreneurs Startup Meetup Pune\" happening on 2nd January, Saturday, Morning, from 11 am to 1 pm. Register for Free. Only women participants are allowed. Bringing curated gatherings, candid conversations & key insights. Startup open house, Panel discussion, 1-1 Networking & more... Date & Time \\- 2nd January\\, Saturday\\, Morning\\, from 11 am to 1 pm\\. Address \\- Mauji Time Cafe & Spaces\\, 11\\, Sahajeevan Society ICS Colony\\, Bhoslenagar\\, Ashok Nagar\\, Pune\\, Maharashtra 411007\\."
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/gemini-ai-hackathon-2026-367ec4fd",
    "source": "TechSnap",
@@ -698,7 +738,7 @@
    ],
    "prize": "",
    "team": "2–4 members",
-   "description": "Build. Innovate. Collaborate! Presented by Andropedia Club, SRM Institute of Science and Technology – Ramapuram Campus, ANDROFORGE ’27 is an inter-college, 24-hour hackathon that brings together creative minds, developers and innovators to transform ideas into practical solutions for real-world challenges. Join us for an exciting journey of innovation, problem-solving and technology! Register through the official event portal. ANDROFORGE ’27 follows a two-stage competition format, beginning with an online idea-submission and screening round, followed by a 24-hour, on-campus hackathon for shortlisted teams. Round 1 – Online Idea Submission and Shortlisting Participants are invited to form a team of 2 to 4 students from the same university and register under one of the five official hackathon domains. ANDROFORGE ’27 follows an Open Innovation format. Teams are free to identify a genuine problem within their selected domain and propose an original, technically feasible solution. There are no fixed problem statements. Teams must submit a presentation explaining their proposed idea for evaluation by the AndroForge Technical Team. Round 1 Submission Requirements Maximum of 9 slides usin…"
+   "description": "Build. Innovate. Collaborate! Presented by Andropedia Club, SRM Institute of Science and Technology – Ramapuram Campus, ANDROFORGE ’27 is an inter-college, 24-hour hackathon that brings together creative minds, developers and innovators to transform ideas into practical solutions for real-world challenges. Join us for an exciting journey of innovation, problem-solving and technology! Register through the official event portal - https://androforge.vercel.app/. ANDROFORGE ’27 follows a two-stage competition format, beginning with an online idea-submission and screening round, followed by a 24-hour, on-campus hackathon for shortlisted teams. Round 1 – Online Idea Submission and Shortlisting Participants are invited to form a team of 2 to 4 students from the same university and register under one of the five official hackathon domains. ANDROFORGE ’27 follows an Open Innovation format. Teams are free to identify a genuine problem within their selected domain and propose an original, technically feasible solution. There are no fixed problem statements. Teams must submit a presentation explaining their proposed idea for evaluation by the AndroForge Technical Team. Round 1 Submission Requ…"
   },
   {
    "id": "unstop:1883723",
@@ -1792,7 +1832,7 @@
    "country": "",
    "mode": "online",
    "categories": [
-    "hackathon"
+    "competition"
    ],
    "prize": "₹46,03,000",
    "team": "1–3 members",
@@ -1814,7 +1854,7 @@
    "country": "",
    "mode": "online",
    "categories": [
-    "hackathon"
+    "competition"
    ],
    "prize": "₹17,000",
    "team": "1–1 members",
@@ -18011,29 +18051,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Ever wondered how a miniature satellite makes it from a blueprint to orbit? Join the CubeSat Workshop by IIST and dive into end-to-end CubeSat design, mission architecture, and space science fundamentals, guided by experts who have worked on in-flight satellites. This workshop introduces students to the fundamentals of satellite technology, exploring how satellites are designed, how their subsystems function, and how small satellites such as CubeSats are developed for space missions. Event Details Date: 16th January 2027 Mode: Online Fee: ₹349/- Eligibility: Class 6 to UG"
-  },
-  {
-   "id": "unstop:1862074",
-   "source": "Unstop",
-   "title": "Learn Automation with Gen AI (4X your salary) - enroll limited seats Free Webinar.",
-   "link": "https://unstop.com/workshops-webinars/how-to-automate-your-work-flow-with-ai-agents-gen-ai-future-skill-quality-thought-1862074",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13b2ed7b273_qt_logo.webp",
-   "posted": "2026-12-14T06:20:31.000Z",
-   "start": "2026-12-05T07:30:00.000Z",
-   "end": "2026-12-29T22:31:01.000Z",
-   "deadline": "2026-12-21T01:30:00.000Z",
-   "organizer": "quality thought",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "workshop",
-    "webinar"
-   ],
-   "prize": "",
-   "team": "1–1 members",
-   "description": "FREE Gen AI Webinar on AI Agents and Workflow Automation What if you could complete your work in just a few minutes using AI Agents and Automation? The future of technology is moving beyond traditional coding and manual workflows. AI Agents and Generative AI are transforming how developers, data analysts, software engineers and IT professionals perform their everyday tasks. Quality Thought Software Training Institute invites you to an exclusive FREE Gen AI Webinar on AI Agents and Workflow Automation. This session will introduce you to practical ways of using AI-powered tools and intelligent agents to simplify repetitive tasks, accelerate development, improve productivity and reduce manual effort. Imagine automating tasks that traditionally take several hours and potentially completing suitable workflows in 10–30 minutes, depending on their complexity and the level of automation. Whether you work with Python, Java, PHP, web development, Data Science, Data Analytics, Snowflake or emerging technologies like Quantum Computing, discover how AI automation can transform your working approach. Don't just learn AI. Learn how to make AI work for you! WHAT WILL YOU LEARN? Participants will…"
   },
   {
    "id": "techsnap:https://techsnap.in/events/techfiesta-27-948fcd5a",
