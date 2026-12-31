@@ -6,9 +6,23 @@
 <description>Upcoming events in Jaipur</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/jaipur.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 31 Dec 2026 00:06:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:27:13 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Roots of LLMs: Hands-on workshop on LLMs</title>
+<link>https://techsnap.in/events/roots-of-llms-hands-on-workshop-on-llms-91c6ff24</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/roots-of-llms-hands-on-workshop-on-llms-91c6ff24</guid>
+<pubDate>Thu, 31 Dec 2026 07:26:36 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Birla Institute of Technology, Mesra - Jaipur, India]]></dc:creator>
+<category>Workshops</category>
+<category>Jaipur</category>
+<category>Rajasthan</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_q7jUNLG" alt="" style="max-width:100%;height:auto"><br>2 Jan 2027 · Jaipur, Rajasthan · Join us for Roots of LLMs, a beginner-friendly online workshop where we explore the architecture behind modern language models, dive into Transformers, and understand why LLMs work the way they do. Go beyond theory with a hands-on session where you&#39;ll learn to train a mini language model on the clo…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_q7jUNLG" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 2 Jan 2027</li><li><b>📍 Where:</b> Jaipur, Rajasthan</li><li><b>🏷️ Category:</b> Workshops</li><li><b>🏢 Organizer:</b> GDG on Campus Birla Institute of Technology, Mesra - Jaipur, India</li></ul><p>Join us for Roots of LLMs, a beginner-friendly online workshop where we explore the architecture behind modern language models, dive into Transformers, and understand why LLMs work the way they do. Go beyond theory with a hands-on session where you&#39;ll learn to train a mini language model on the cloud. Whether you&#39;re curious about LLMs or looking to build a strong foundation in AI, this workshop is a great place to start. RSVP now and begin your journey into the world of LLMs! 📅 Date: 2nd January 2027 📍 Venue: Online Mode (Google Meet) ⏰ Time: 3:00 PM</p><p>Source: TechSnap · <a href="https://techsnap.in/events/roots-of-llms-hands-on-workshop-on-llms-91c6ff24">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_q7jUNLG" length="0" type="image/jpeg"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_q7jUNLG" medium="image" type="image/jpeg"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_q7jUNLG"/>
+</item>
 <item>
 <title>Beyond Coding: Build Your Personal AI Assistant with Google Antigravity</title>
 <link>https://techsnap.in/events/beyond-coding-build-your-personal-ai-assistant-with-google-antigravity-bb00b500</link>

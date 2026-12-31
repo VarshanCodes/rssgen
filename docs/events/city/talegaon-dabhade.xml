@@ -1,27 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Hackathons &amp; Events in Talegaon Dabhade</title>
+<title>No upcoming events right now</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>Upcoming events in Talegaon Dabhade</description>
+<description>This feed fills again when new events are listed</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/talegaon-dabhade.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 31 Dec 2026 00:06:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:27:14 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-<item>
-<title>Punehacks</title>
-<link>https://unstop.com/hackathons/punehacks-dr-d-y-patil-technical-campus-1897608</link>
-<guid isPermaLink="false">unstop:1897608</guid>
-<pubDate>Mon, 28 Dec 2026 09:36:27 GMT</pubDate>
-<dc:creator><![CDATA[Dr D Y Patil Technical Campus]]></dc:creator>
-<category>Hackathons</category>
-<category>Talegaon Dabhade</category>
-<category>Maharashtra</category>
-<category>Unstop</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b329211814fc_hackaegis_logo_4k_transparent1.png" alt="" style="max-width:100%;height:auto"><br>28 Dec 2026 – 3 Jan 2027 · Talegaon Dabhade, Maharashtra (online + in person) · About PuneHacks IMPORTANT: MANDATORY MLH REGISTRATION All participants must complete registration on BOTH Unstop and MLH. Official MLH PuneHacks Registration: https://events.mlh.com/events/15841-punehacks Every team member must individually register on the MLH event page in addition to completing t…]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b329211814fc_hackaegis_logo_4k_transparent1.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 28 Dec 2026 – 3 Jan 2027</li><li><b>📍 Where:</b> Talegaon Dabhade, Maharashtra (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Dr D Y Patil Technical Campus</li><li><b>⏳ Register by:</b> 31 Dec 2026</li><li><b>👥 Team:</b> 1–1 members</li></ul><p>About PuneHacks IMPORTANT: MANDATORY MLH REGISTRATION All participants must complete registration on BOTH Unstop and MLH. Official MLH PuneHacks Registration: https://events.mlh.com/events/15841-punehacks Every team member must individually register on the MLH event page in addition to completing team registration on Unstop. Both registrations are mandatory for participation. JOIN OUR WHATSAPP COMMUNITY https://chat.whatsapp.com/GfebWQHxS1CKfm6VUmOuh4 PuneHacks is a platform for students and tech enthusiasts to come together, exchange ideas, collaborate, and build innovative solutions to real-world problems. The event provides participants with an opportunity to explore new technologies, work on practical challenges, collaborate with fellow developers and designers, and gain hands-on experience. Whether you are participating in your first hackathon or have prior experience, PuneHacks welcomes you. Our focus is simple: Learn by building, collaborate as a team, and create solutions that make an impact. Who Can Participate? Undergraduate and postgraduate students. Developers, designers, and technology enthusiasts. Beginners as well as experienced participants. How It Works Register y…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/punehacks-dr-d-y-patil-technical-campus-1897608">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b329211814fc_hackaegis_logo_4k_transparent1.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b329211814fc_hackaegis_logo_4k_transparent1.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b329211814fc_hackaegis_logo_4k_transparent1.png"/>
-</item>
+
 </channel>
 </rss>
