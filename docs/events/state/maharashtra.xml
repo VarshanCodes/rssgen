@@ -6,9 +6,23 @@
 <description>Upcoming events in Maharashtra</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/maharashtra.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 31 Dec 2026 17:32:22 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:55:36 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>How Founders Use AI : Mumbai edition</title>
+<link>https://techsnap.in/events/how-founders-use-ai-mumbai-edition-1dbf9209</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/how-founders-use-ai-mumbai-edition-1dbf9209</guid>
+<pubDate>Thu, 31 Dec 2026 23:54:47 GMT</pubDate>
+<dc:creator><![CDATA[eChai Ventures]]></dc:creator>
+<category>Other Events</category>
+<category>Mumbai</category>
+<category>Maharashtra</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/rw/8964d5c8-021f-4f45-9a5e-f665a06a1949.png" alt="" style="max-width:100%;height:auto"><br>2 Jan 2027 · Mumbai, Maharashtra · A gathering of builders who are actively working with the latest AI tools across coding, product, marketing, sales, and internal operations. The conversation centers on what tools people are trying, how they decide what to adopt, and how they stay current as things keep evolving. Founders share the…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/rw/8964d5c8-021f-4f45-9a5e-f665a06a1949.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 2 Jan 2027</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> eChai Ventures</li></ul><p>A gathering of builders who are actively working with the latest AI tools across coding, product, marketing, sales, and internal operations. The conversation centers on what tools people are trying, how they decide what to adopt, and how they stay current as things keep evolving. Founders share the stack they rely on, what they have dropped, and what has genuinely improved speed or output. Operators walk through the workflows they use day to day, how they structure prompts, where automation fits in, and what still requires human judgment.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/how-founders-use-ai-mumbai-edition-1dbf9209">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/rw/8964d5c8-021f-4f45-9a5e-f665a06a1949.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/rw/8964d5c8-021f-4f45-9a5e-f665a06a1949.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/rw/8964d5c8-021f-4f45-9a5e-f665a06a1949.png"/>
+</item>
 <item>
 <title>HACKATHON- BEYOND AI VERSE</title>
 <link>https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840</link>

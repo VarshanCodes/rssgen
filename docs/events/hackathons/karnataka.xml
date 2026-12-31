@@ -6,9 +6,23 @@
 <description>Upcoming hackathons in Karnataka</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/hackathons/karnataka.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Thu, 31 Dec 2026 17:32:23 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:55:37 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Build With Voqalize</title>
+<link>https://techsnap.in/events/build-with-voqalize-50499a79</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/build-with-voqalize-50499a79</guid>
+<pubDate>Thu, 31 Dec 2026 23:54:47 GMT</pubDate>
+<dc:creator><![CDATA[OSCode]]></dc:creator>
+<category>Hackathons</category>
+<category>Bengaluru</category>
+<category>Karnataka</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9w/2d010442-0d12-4409-ab06-43ca654fd81f.png" alt="" style="max-width:100%;height:auto"><br>2 Jan 2027 · Bengaluru, Karnataka · Build With Voqalize 1.0 An In-Person, Hands-on Building Experience in Bangalore Voqalize Presents Developers Assemble | Powered by OSCode Build With Voqalize 1.0 is a hands-on pre-event experience for the Developers Assemble Virtual Buildathon, designed to help developers, students and builders in…]]></description>
+<content:encoded><![CDATA[<p><img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9w/2d010442-0d12-4409-ab06-43ca654fd81f.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 2 Jan 2027</li><li><b>📍 Where:</b> Bengaluru, Karnataka</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> OSCode</li></ul><p>Build With Voqalize 1.0 An In-Person, Hands-on Building Experience in Bangalore Voqalize Presents Developers Assemble | Powered by OSCode Build With Voqalize 1.0 is a hands-on pre-event experience for the Developers Assemble Virtual Buildathon, designed to help developers, students and builders in Bangalore explore Voqalize&#39;s technology, understand its capabilities and get started with building real-world applications.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/build-with-voqalize-50499a79">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9w/2d010442-0d12-4409-ab06-43ca654fd81f.png" length="0" type="image/png"/><media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9w/2d010442-0d12-4409-ab06-43ca654fd81f.png" medium="image" type="image/png"/><media:thumbnail url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9w/2d010442-0d12-4409-ab06-43ca654fd81f.png"/>
+</item>
 <item>
 <title>Last Commit 2026 · New Year&#39;s Eve at Hackyard House</title>
 <link>https://techsnap.in/hackathons/last-commit-2026-new-year-s-eve-at-hackyard-house-09da5d16</link>
