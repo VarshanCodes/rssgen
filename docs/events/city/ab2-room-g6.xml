@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Ab2, Room G6</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Ab2, Room G6</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/ab2-room-g6.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Fri, 01 Jan 2027 07:42:02 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>How Computers See: From Pixels to AI | International Lecture Series</title>
+<link>https://techsnap.in/events/how-computers-see-from-pixels-to-ai-international-lecture-series-0cff2f3d</link>
+<guid isPermaLink="false">techsnap:https://techsnap.in/events/how-computers-see-from-pixels-to-ai-international-lecture-series-0cff2f3d</guid>
+<pubDate>Fri, 01 Jan 2027 07:41:35 GMT</pubDate>
+<dc:creator><![CDATA[GDG on Campus Rajkiya Engineering College - Sonbhadra, India]]></dc:creator>
+<category>Other Events</category>
+<category>Ab2, Room G6</category>
+<category>TechSnap</category>
+<description><![CDATA[<img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"><br>1 Jan 2027 · Ab2, Room G6 · How Computers See: From Pixels to AI An Engaging Introduction to Computer Vision Have you ever wondered how computers recognize faces, detect objects, or understand images just like humans? Join us for an exciting guest lecture organized by GDG on Campus – Rajkiya Engineering College, Sonbhadra, fe…]]></description>
+<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 1 Jan 2027</li><li><b>📍 Where:</b> Ab2, Room G6</li><li><b>🏷️ Category:</b> Other Events</li><li><b>🏢 Organizer:</b> GDG on Campus Rajkiya Engineering College - Sonbhadra, India</li></ul><p>How Computers See: From Pixels to AI An Engaging Introduction to Computer Vision Have you ever wondered how computers recognize faces, detect objects, or understand images just like humans? Join us for an exciting guest lecture organized by GDG on Campus – Rajkiya Engineering College, Sonbhadra, featuring Dr. Rajkumar Saini, Assistant Professor at LTU, Sweden. In this session, we will explore the fascinating world of Computer Vision and understand how machines interpret and analyze visual information using Artificial Intelligence.</p><p>Source: TechSnap · <a href="https://techsnap.in/events/how-computers-see-from-pixels-to-ai-international-lecture-series-0cff2f3d">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" length="0" type="image/png"/><media:content url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png" medium="image" type="image/png"/><media:thumbnail url="https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png"/>
+</item>
+</channel>
+</rss>
