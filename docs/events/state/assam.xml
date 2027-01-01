@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Hackathons &amp; Events in Assam</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming events in Assam</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/state/assam.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Fri, 01 Jan 2027 07:42:02 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:46:14 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>TIH Aqua Venture</title>
+<link>https://unstop.com/competitions/tih-aqua-venture-udgam27-iit-guwahati-1909716</link>
+<guid isPermaLink="false">unstop:1909716</guid>
+<pubDate>Fri, 01 Jan 2027 14:19:06 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Technology (IIT), Guwahati]]></dc:creator>
+<category>Competitions</category>
+<category>Guwahati</category>
+<category>Assam</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37b59f7a5db_" alt="" style="max-width:100%;height:auto"><br>1 Jan 2027 – 24 Jan 2027 · Guwahati, Assam (online + in person) · Rivers, reservoirs, ports and pipelines all need better ways to be monitored, cleaned and inspected. Can you design the machine that does it? The TIH AquaVenture Challenge invites teams from across India to design an underwater robotic system that solves a real problem and could grow into a product…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37b59f7a5db_" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 1 Jan 2027 – 24 Jan 2027</li><li><b>📍 Where:</b> Guwahati, Assam (online + in person)</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Indian Institute of Technology (IIT), Guwahati</li><li><b>⏳ Register by:</b> 11 Jan 2027</li><li><b>👥 Team:</b> 1–4 members</li></ul><p>Rivers, reservoirs, ports and pipelines all need better ways to be monitored, cleaned and inspected. Can you design the machine that does it? The TIH AquaVenture Challenge invites teams from across India to design an underwater robotic system that solves a real problem and could grow into a product, service or startup. It can be an ROV, an AUV, a multi-thruster robot, a bio-inspired swimmer, an underwater glider or something entirely new. No prototype is required at any stage. Choose Your Problem: Pick one of these areas or propose your own: Environmental monitoring: Water quality, pollution and sediment Aquatic wildlife: Habitats, biodiversity and fish populations Mapping and exploration: Riverbeds, lakebeds, reservoirs and submerged objects Cleaning and waste management: Finding and removing underwater debris Infrastructure inspection: Dams, bridges, ports, ships and pipelines Safety and security: Search and rescue support, and authorised surveillance Be specific about the problem, the user, the operating environment and the measurable value you deliver. What to Submit: Pitch Deck: Problem, solution and key differentiators Target users and operating environment How the system wo…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/tih-aqua-venture-udgam27-iit-guwahati-1909716">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37b59f7a5db_" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37b59f7a5db_" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37b59f7a5db_"/>
+</item>
 </channel>
 </rss>
