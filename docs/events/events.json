@@ -1,7 +1,201 @@
 {
- "updated": "2027-01-02T00:14:44.390Z",
- "count": 1183,
+ "updated": "2027-01-02T07:13:31.996Z",
+ "count": 1185,
  "events": [
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/hackieee-2027-nirma-university-e2470cd4",
+   "source": "TechSnap",
+   "title": "HackIEEE 2027 – Nirma University",
+   "link": "https://techsnap.in/hackathons/hackieee-2027-nirma-university-e2470cd4",
+   "image": "https://internshala-competitions.s3.ap-south-1.amazonaws.com/competitions/wp-content/uploads/2026/12/10113658/HackIEEE-2027-Tech-Event-Banner-1.png",
+   "posted": "2027-01-02T07:13:31.996Z",
+   "start": "2027-01-01T18:30:00.000Z",
+   "end": "2027-01-04T18:29:59.000Z",
+   "organizer": "IEEE Computer Society, Nirma University",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "online",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "Register for HackIEEE 2027, a free 48-hour online hackathon by IEEE Computer Society at Nirma University. Build innovative solutions and collaborate with developers."
+  },
+  {
+   "id": "techsnap:https://techsnap.in/hackathons/webathon-3-0-88e7f379",
+   "source": "TechSnap",
+   "title": "WEBATHON 3.0",
+   "link": "https://techsnap.in/hackathons/webathon-3-0-88e7f379",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6b11f0e2084ad_webathon-30.jpeg",
+   "posted": "2027-01-02T07:13:31.996Z",
+   "start": "2027-01-02T04:30:00.000Z",
+   "end": "2027-01-21T12:30:00.000Z",
+   "organizer": "ACM Student Chapter, M.H. Saboo Siddik College of Engineering",
+   "city": "",
+   "state": "",
+   "country": "",
+   "mode": "hybrid",
+   "categories": [
+    "hackathon"
+   ],
+   "fee": "",
+   "description": "A national-level hackathon from the ACM Student Chapter of M.H. Saboo Siddik College of Engineering, Mumbai, with 66 problem statements across 9 tracks. Online evaluation on 2 January 2027, offline grand finale on 21 January 2027. Undergraduate and diploma students, teams of exactly 4, cross-college teams allowed. Rs 50,000 prize pool. Apply by 18 December 2026 on Unstop."
+  },
+  {
+   "id": "unstop:1910789",
+   "source": "Unstop",
+   "title": "IPL Auction",
+   "link": "https://unstop.com/competitions/ipl-auction-e-summit-2027-iiitn-1910789",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3897e920ea7_A.png",
+   "posted": "2027-01-02T06:27:05.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-14T18:30:09.000Z",
+   "deadline": "2027-01-14T18:30:09.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur Division",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹10,000",
+   "team": "3–4 members",
+   "description": "Bid Smart. Build Strong. Rule the Game. IPL Auction 2027 is a team-based competition hosted by E-Cell, IIIT Nagpur, as part of E-Summit 2027, where participants step into the shoes of IPL franchise owners. Teams compete to build the strongest cricket squad by bidding for players while managing a fixed virtual budget. The event tests cricket knowledge, strategic thinking, financial management, decision-making, and teamwork in a competitive, live auction environment. Event Highlights Experience the excitement of a live IPL-style auction. Represent an IPL franchise with a virtual budget of ₹70 Crores. Bid across approximately 150–160 players organised into sets, categories, and strategic tiers. Test strategic player selection, squad building, and budget management. Compete to become the ultimate IPL Auction Champion. Competition Structure Round 1 – Online Quiz (Elimination Round) All registered teams participate in an online quiz round. The top 10 teams based on quiz performance qualify for the offline IPL Auction at IIIT Nagpur. Round 2 – Live IPL Auction (Offline Finale) Each shortlisted team represents an IPL franchise and receives a virtual budget of ₹70 Crores. Around 150–160 pl…"
+  },
+  {
+   "id": "unstop:1910637",
+   "source": "Unstop",
+   "title": "ArthNiti",
+   "link": "https://unstop.com/competitions/arthniti-e-summit-2027-iiitn-1910637",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3896cb795fe_A.png",
+   "posted": "2027-01-02T06:27:05.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-20T18:29:00.000Z",
+   "deadline": "2027-01-14T18:30:44.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur Division",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹10,000",
+   "team": "2–3 members",
+   "description": "अर्थNITI (Arthniti) is an experiential business board game of strategy and luck hosted by E-Cell, IIIT Nagpur, as part of E-Summit 2027. Teams buy companies, trade stocks, survive risks and crises, and compete to build the most wealth. Unlike traditional business competitions that focus on presentations and plans, Arthniti focuses on real-time decision-making. Teams move around the board, acquire companies, invest in stocks, and respond to unexpected events, just like in the real market. Event Highlights Experience the thrill of building a business empire on the board. Strategic buying, trading, and investing in companies and stocks. Unexpected Risk Boxes, Common Crisis Cards, and game-changing Shields. Live, high-stakes competition testing negotiation, teamwork, and financial management. Expected event duration of approximately 8 hours, with a maximum of 2 hours per round. How to Play Turn Order & Movement: A maximum of 6 teams play at a time in a fixed turn order. Every team starts with ₹10,00,000 given by the bank. On each turn, teams throw both dice and move their tokens by the number of boxes indicated. Companies & Stocks: If a team lands on an unowned company, it may buy it…"
+  },
+  {
+   "id": "unstop:1910704",
+   "source": "Unstop",
+   "title": "MergeX",
+   "link": "https://unstop.com/competitions/mergex-e-summit-2027-iiitn-1910704",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b389846551db_A.png",
+   "posted": "2027-01-02T06:27:05.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-30T18:29:00.000Z",
+   "deadline": "2027-01-09T04:41:15.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur Division",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹30,000",
+   "team": "2–3 members",
+   "description": "Think Different. Merge Boldly. Build What Works. MergeX is a corporate merger business simulation event hosted by E-Cell, IIIT Nagpur, as part of E-Summit 2027, where teams combine two completely different companies and transform them into one successful venture. The event challenges participants to think beyond conventional business models, combine unrelated industries, overcome unexpected challenges, and pitch a realistic business model. Across three rounds, it tests creativity, strategic thinking, adaptability, marketing, decision-making, feasibility analysis, and pitching skills. Event Highlights Three-round corporate merger simulation combining unrelated industries. Spin-the-wheel company allocation and real-time strategy development. Task cards (Level 1: 5 points, Level 2: 10 points) that impact the final evaluation. Create a brand-new merged company identity, logo, and advertisement video. Pitch live before Product Management and Marketing Management experts. Competition Structure Round 1 – Online Screening Conducted online through a PPT-based assessment. Teams choose two companies themselves, merge them, and plan the marketing strategy and other necessities of a merger. Ro…"
+  },
+  {
+   "id": "unstop:1910745",
+   "source": "Unstop",
+   "title": "CaseZero",
+   "link": "https://unstop.com/competitions/casezero-e-summit-2027-iiitn-1910745",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b38974fa6a9b_A.png",
+   "posted": "2027-01-02T06:27:05.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-29T07:01:00.000Z",
+   "deadline": "2027-01-14T18:30:14.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur Division",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹25,000",
+   "team": "2–4 members",
+   "description": "Case Zero is a business case-solving competition organised by Udyam – E-Cell, IIIT Nagpur, where teams analyse a real-world business situation, identify the challenges faced by a company, and develop practical strategies to address them. The case study and problem statement will be provided by the participating company. Shortlisted teams will present their recommendations to a panel of judges. Competition Structure Round 1 – The Case File (Online Preliminary Round) Registered teams receive the official case study and problem statement from the company. Teams analyse the case, identify key business challenges, and prepare a presentation proposing suitable solutions. Areas to Address: Understanding of the company and current situation, key challenges and root causes, relevant market/industry/competitor analysis, proposed strategic solutions and reasoning, feasibility (including financial/resource considerations), implementation plan, expected impact, possible risks, and assumptions made. Submission Format: PDF. Suggested Slide Limit: 8 content slides, excluding the cover slide and references. File Naming Format: CaseZero_TeamName.pdf. All external data, reports, and sources must be…"
+  },
+  {
+   "id": "unstop:1910446",
+   "source": "Unstop",
+   "title": "Startup Street 2.0",
+   "link": "https://unstop.com/competitions/startup-street-20-e-summit-2027-iiitn-1910446",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b389513b57d7_A.png",
+   "posted": "2027-01-02T06:14:58.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-30T18:29:00.000Z",
+   "deadline": "2027-01-08T18:30:00.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹30,000",
+   "team": "1–4 members",
+   "description": "Startup Street 2.0 is an interactive, experiential entrepreneurship competition where students transform into micro-entrepreneurs and run their own mini-businesses right on campus for two days. Participants set up game stalls, interactive challenges, or innovative earning-based experience stalls, each functioning like a mini-startup. Using a custom-built official event application, visitors interact with stalls through a virtual currency system, creating a complete simulated economy. Unlike traditional entrepreneurship competitions focused on business plans and presentations, Startup Street 2.0 focuses on real-time execution. The objective is to foster entrepreneurial thinking, creativity, marketing skills, financial management, adaptability, and business decision-making under live market conditions. Startup Street 2.0 blends entrepreneurship, creativity, strategy, and fun into one dynamic on-campus street experience. Event Highlights Run your own mini-business stall on campus for 2 days. Compete using a virtual currency system through the custom-built event app. Live revenue tracking and real-time leaderboard competition. Surprise business challenges and crisis rounds during the…"
+  },
+  {
+   "id": "unstop:1910594",
+   "source": "Unstop",
+   "title": "Pitchers",
+   "link": "https://unstop.com/competitions/pitchers-e-summit-2027-iiitn-1910594",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3892b64b3dd_A.png",
+   "posted": "2027-01-02T06:14:58.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-30T18:02:00.000Z",
+   "deadline": "2027-01-15T18:30:24.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur Division",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹45,000",
+   "team": "2–4 members",
+   "description": "Pitchers is the flagship startup pitching competition of IIIT Nagpur's annual E-Summit, organised by Udyam, the institute's Entrepreneurship Cell. It provides student founders with a platform to present early-stage ideas, communicate business potential, receive expert feedback, and connect with the startup ecosystem. Participants are expected to demonstrate a clear understanding of the problem they aim to solve, the solution they propose, the customers they intend to serve, and the potential of their business model. Event Highlights Flagship two-stage startup pitching competition at E-Summit, IIIT Nagpur. Pitch live before a panel of founders, mentors, industry professionals, and investors. Opportunity to showcase prototypes, product demos, mock-ups, or research findings. Receive expert feedback and connect with the startup ecosystem. Competition Structure Round 1 – Online Screening (Idea PPT Submission) All registered teams must submit a PowerPoint presentation (PPT/PPTX or PDF) clearly explaining their startup idea. The first slide must mention the startup/project name, team name, and names of all team members. Recommended slide flow: Title & Team, Problem, Proposed Solution, Ta…"
+  },
+  {
+   "id": "unstop:1910370",
+   "source": "Unstop",
+   "title": "Rebranding Wars",
+   "link": "https://unstop.com/competitions/rebranding-wars-e-summit-2027-iiitn-1910370",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b38949702985_A.png",
+   "posted": "2027-01-02T06:14:57.000Z",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-15T18:30:01.000Z",
+   "deadline": "2027-01-15T18:30:01.000Z",
+   "organizer": "Indian Institute of Information Technology (IIIT), Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "country": "India",
+   "mode": "offline",
+   "categories": [
+    "competition"
+   ],
+   "prize": "₹20,000",
+   "team": "2–4 members",
+   "description": "Rebranding Wars 2027 is an immersive, hybrid design competition where participants step into the role of brand revival strategists. Teams select real companies or startups, successful or failed, and reimagine their brand identity, website, or app experience to make them more impactful, functional, and user-friendly. This year, participants have complete freedom of choice to explore their creative strengths, whether they are passionate about logos, web interfaces, or app experiences. Rebranding Wars 2027 blends brand strategy, creativity, problem-solving, and high-pressure design execution into one dynamic competition. Event Highlights Rebrand a real-world company or startup, successful or failed. Choose your own track: Logo Redesign, Website Homepage Redesign, or App Homescreen Redesign. Complete creative freedom with no rigid slide structures or templates in Round 1. High-energy, on-campus Grand Finale design sprint at IIIT Nagpur. Real-time \"Crisis Twist\" challenge halfway through the finale. Pitch your final redesign and strategy live to a panel of judges. Competition Structure Round 1 – Case Study Submission (Online) Each team selects an existing company, startup, or brand and…"
+  },
   {
    "id": "techsnap:https://techsnap.in/hackathons/finance-next-hackathon-2026-7060b21a",
    "source": "TechSnap",
@@ -251,7 +445,7 @@
    "source": "Unstop",
    "title": "Echelon 2.0 AIxCyberSecurity Hackathon",
    "link": "https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37ad5349db3_organisation_image-QS8fZx1Udg1862173165Hf6HbX1thg.png",
+   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3896732136c_organisation_image-QS8fZx1Udg1862173165Hf6HbX1thg.png",
    "posted": "2027-01-01T13:44:05.000Z",
    "start": "2026-12-31T18:30:00.000Z",
    "end": "2027-03-21T18:29:00.000Z",
@@ -266,7 +460,7 @@
    ],
    "prize": "",
    "team": "3–4 members",
-   "description": "ECHELON is a month-long hackathon at the intersection of artificial intelligence and cybersecurity, organized by ACM NIT Surat and sponsored by ISEA Project Phase 3. Teams build tools that protect people online or apply machine learning to real-world problems. Teams that qualify spend one month building and coding their projects, then submit them for evaluation. Shortlisted teams present their projects at SVNIT, Surat. Key Details: Registration: 1 to 28 January 2027 Registration fee: None Team size: 3 or 4 members Prize pool: ₹3,00,000 (the prize distribution will be announced later) Final presentations: 20-21 March 2027 at SVNIT, Surat Themes: Theme 1: Privacy & Security in Online Social Media. Protect people's data and identities on social media. Theme 2: Artificial Intelligence & Machine Learning. Build AI tools for healthcare, finance or education. Problem statements will be announced later. Eligibility and Teams: Open to undergraduate students at recognized Indian institutions. Each team must have 3 or 4 members, and each person can be in only one team. Cross-college teams are allowed and encouraged. All team members must be registered participants. Timeline: 1 January 2027:…"
+   "description": "ECHELON is a month-long hackathon at the intersection of artificial intelligence and cybersecurity, organized by ACM NIT Surat and sponsored by ISEA Project Phase 3. Teams build tools that protect people online or apply machine learning to real-world problems. Teams that qualify spend one month building and coding their projects, then submit them for evaluation. Shortlisted teams present their projects at SVNIT, Surat. Key Details: Registration: 1 to 28 January 2027 Registration fee: None Team size: 3 or 4 members Prize pool: ₹3,00,000 (the prize distribution will be announced later) Certificates: For finalists only Final presentations: 20-21 March 2027 at SVNIT, Surat Themes: Theme 1: Privacy & Security in Online Social Media. Protect people's data and identities on social media. Theme 2: Artificial Intelligence & Machine Learning. Build AI tools for healthcare, finance or education. Problem statements will be announced later. Eligibility and Teams: Open to all undergraduate and postgraduate students at recognized Indian institutions. Each team must have 3 or 4 members, and each person can be in only one team. Cross-college teams are allowed and encouraged. All team members must…"
   },
   {
    "id": "unstop:1909340",
@@ -528,7 +722,7 @@
    "categories": [
     "competition"
    ],
-   "prize": "",
+   "prize": "₹3,50,000",
    "team": "1–3 members",
    "description": "HACK 60 is a free, in-person student hackathon at Government Polytechnic College, Attingal, Thiruvananthapuram, Kerala, during VEKTO ’27 × OSEN. Date and Time: 13 January 2027, 10 AM–12 PM IST Challenge: Build a working product in 60 minutes from scratch. Team and Rules: Teams of 1–3; bring laptop and charger. AI tools are permitted; no pre-built projects. Rewards and Certificates: Proposed non-cash AI-credit rewards worth ₹3.5 lakh, subject to sponsor confirmation. Digital participation certificates and physical winner certificates. Food and refreshments available. Registration: Registration closes 12 January. Important Links: WhatsApp Community: https://chat.whatsapp.com/J3sNma4mraGFnHPGHe3vr8"
   },
@@ -619,28 +813,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Overview: Date: 6th December Time: As per the event schedule Mode: Online Session Many of the products we use every day depend on software that operates quietly behind the scenes. Embedded systems bring together software, hardware, and engineering to make these products work reliably. Session Highlights: Exploring how software and hardware work together. Understanding the role of embedded systems in modern products. The challenges of developing software for resource-constrained environments. Importance of reliability and performance in product engineering. How systems software supports real-world applications. Skills that can help students explore embedded technology careers. Get a closer look at the engineering concepts that connect software development with the physical products and systems used in everyday life."
-  },
-  {
-   "id": "unstop:1909499",
-   "source": "Unstop",
-   "title": "IPL Auction",
-   "link": "https://unstop.com/competitions/ipl-auction-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1909499",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b377f49a72e0_TSM-Logo__1_.png",
-   "posted": "2027-01-01T10:27:51.000Z",
-   "start": "2026-12-31T18:30:00.000Z",
-   "end": "2027-01-20T18:30:00.000Z",
-   "deadline": "2027-01-20T18:30:00.000Z",
-   "organizer": "Thiagarajar School of Management (TSM), Tamil Nadu",
-   "city": "Madurai",
-   "state": "Tamil Nadu",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "prize": "₹15,000",
-   "team": "3–5 members",
-   "description": "The excitement of cricket goes beyond the boundary rope. A successful franchise needs vision, smart decisions and an eye for talent. This event brings cricket enthusiasts and strategic thinkers together in a mix of sports knowledge, planning and competition. Demonstrate your cricketing awareness and decision-making, and experience the thrill of running a franchise. Make every decision count and build your path to victory! Rounds Round 1: Scout Mode – Quiz (Online) Round 2: Live Auction Rules & Regulations Each team must consist of 3–5 members. Teams must follow the auctioneer’s instructions and use only the approved bidding method. Bids cannot be withdrawn once confirmed. The auction desk’s recorded results will be considered final. Participants must maintain professional conduct throughout the event. Any disputes must be raised respectfully with the event coordinator. Each team is required to bring one laptop (Round 2). Registration is mandatory on the official YUKTI '27 website: https://www.yuktitsm.com. Please register there to take part."
   },
   {
    "id": "unstop:1909377",
@@ -817,26 +989,6 @@
    "description": "Horizon Fest 2027 is a two-day hackathon organised at Biratnagar International College on January 1–2, 2027."
   },
   {
-   "id": "techsnap:https://techsnap.in/events/how-computers-see-from-pixels-to-ai-international-lecture-series-0cff2f3d",
-   "source": "TechSnap",
-   "title": "How Computers See: From Pixels to AI | International Lecture Series",
-   "link": "https://techsnap.in/events/how-computers-see-from-pixels-to-ai-international-lecture-series-0cff2f3d",
-   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventBanner_g3sdRZ4.png",
-   "posted": "2027-01-01T07:41:35.532Z",
-   "start": "2027-01-01T06:30:47.000Z",
-   "end": null,
-   "organizer": "GDG on Campus Rajkiya Engineering College - Sonbhadra, India",
-   "city": "Ab2, Room G6",
-   "state": "",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "other"
-   ],
-   "fee": "",
-   "description": "How Computers See: From Pixels to AI An Engaging Introduction to Computer Vision Have you ever wondered how computers recognize faces, detect objects, or understand images just like humans? Join us for an exciting guest lecture organized by GDG on Campus – Rajkiya Engineering College, Sonbhadra, featuring Dr. Rajkumar Saini, Assistant Professor at LTU, Sweden. In this session, we will explore the fascinating world of Computer Vision and understand how machines interpret and analyze visual information using Artificial Intelligence."
-  },
-  {
    "id": "techsnap:https://techsnap.in/events/join-the-sap-ai-online-training-free-live-demo-on-jan-2nd-cd700232",
    "source": "TechSnap",
    "title": "Join the SAP AI Online Training Free Live Demo on Jan 2nd",
@@ -896,7 +1048,7 @@
    ],
    "prize": "",
    "team": "1–3 members",
-   "description": "Market a real startup for up to four weeks and see your own numbers. Alone or as a team of up to three, free, online, no experience needed. What you get: from 10 real accounts through your link, a certificate with your number for each member. Places 1 to 3 get a free month of Stuket Pro each. From 250 accounts there is also a recommendation letter after a talk with the founder. No cash prize, no promise of a job. What it takes: choose a team code, register, and your link, poster and texts are ready in two minutes. At the end you hand in one page about what worked. The startup is Stuket, a free search for jobs and internships in India, new and run by a student. What You Do: Register as a team of 1 to 3. Choose a team code of 4 to 12 letters and numbers, for example VSSUT07, and write it into the registration form. If two teams choose the same one, the earlier team keeps it. Bring people who look for a job or an internship: a list of openings for your course, a talk in class, a poster, a short video, your own idea. Every real account made through your link counts. Real means: a person made it for themself, with their own confirmed mail address or Google account, in the same browser…"
+   "description": "Market a real startup for up to four weeks and see your own numbers. Alone or as a team of up to three, free, online, no experience needed. What you get: from 10 real accounts through your link, a certificate with your number for each member. Places 1 to 3 get a free month of Stuket Pro each. From 250 accounts there is also a recommendation letter after a talk with the founder. No cash prize, no promise of a job. What it takes: choose a team code, register, and your link, poster and texts are ready in two minutes. At the end you hand in one page about what worked. The startup is Stuket, a free search for jobs and internships in India, new and run by a student. What You Do: Register as a team of 1 to 3. Choose a team code of 4 to 12 letters and numbers that only your team uses (the short name of your college and two digits is a good one), and write it into the registration form. If two teams choose the same one, the earlier team keeps it. Bring people who look for a job or an internship: a list of openings for your course, a talk in class, a poster, a short video, your own idea. Every real account made through your link counts. Real means: a person made it for themself, with their…"
   },
   {
    "id": "unstop:1908350",
@@ -1955,8 +2107,8 @@
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f8984b74f1_logo_variation-updated-22.png",
    "posted": "2026-12-31T07:14:31.000Z",
    "start": "2026-12-13T18:30:00.000Z",
-   "end": "2027-01-01T18:30:00.000Z",
-   "deadline": "2027-01-01T18:30:00.000Z",
+   "end": "2027-01-19T18:30:00.000Z",
+   "deadline": "2027-01-19T18:30:00.000Z",
    "organizer": "KPR Institute of Engineering and Technology Coimbatore",
    "city": "Coimbatore",
    "state": "Tamil Nadu",
@@ -1967,7 +2119,7 @@
    ],
    "prize": "",
    "team": "2–4 members",
-   "description": "Ready to innovate, code, collaborate, and compete? Get your team together and turn your ideas into impactful solutions! Hackathon Tracks: Generative AI Machine & Deep Learning Computer Vision Internet of Things (IoT) Smart Automation Cyber Security Event Details: Date: February 5 & 6 Duration: 24 hours Online Development: 18 hours - Work from anywhere, starting from your registration date. Offline Hackathon: 6 hours - At KPRIET on 06 February 2027. Venue: KPR Institute of Engineering and Technology (KPRIET) Team Size: 2-4 members Registration Fee: Rs. 300 per head Perks & Highlights: Exciting cash prizes! Certificates for all participants. Special certificates for winners. Complimentary afternoon lunch. 2 refreshment breaks during the offline hackathon."
+   "description": "Ready to innovate, code, collaborate, and compete? Get your team together and turn your ideas into impactful solutions! Hackathon Tracks: Generative AI Machine & Deep Learning Computer Vision Internet of Things (IoT) Smart Automation Cyber Security Event Details: Date: February 5 & 6 Duration: 24 hours Online Development: 18 hours - Work from anywhere, starting from your registration date. Offline Hackathon: 6 hours - At KPRIET on 06 February 2027. Venue: KPR Institute of Engineering and Technology (KPRIET) Team Size: 2-4 members Registration Fee: Rs. 300 per head Perks & Highlights: Exciting cash prizes! Certificates for all participants. Special certificates for winners. Complimentary afternoon lunch. 2 refreshment breaks during the offline hackathon. Dharshana Kumar K S [phone on event page] Gokulnanthan C [phone on event page] Jai Gautham S [phone on event page] Aswitha A [phone on event page]"
   },
   {
    "id": "unstop:1899795",
@@ -2434,7 +2586,7 @@
   {
    "id": "unstop:1906321",
    "source": "Unstop",
-   "title": "Navonmesh 2027",
+   "title": "Navonmesh 2027 National Level 24 Hours Hackathon",
    "link": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b355de95d6ca_mesc.png",
    "posted": "2026-12-31T04:51:11.000Z",
@@ -2447,7 +2599,7 @@
    "country": "India",
    "mode": "offline",
    "categories": [
-    "competition"
+    "hackathon"
    ],
    "prize": "₹3,00,000",
    "team": "2–4 members",
@@ -2729,26 +2881,6 @@
    ],
    "fee": "",
    "description": "Online hackathon in rounds from 1 to 19 January 2027: case study, video pitch, architecture blueprint and a 48-hour live build. Entry is ₹149 per solo participant or team."
-  },
-  {
-   "id": "techsnap:https://techsnap.in/events/inauguration-of-gdg-on-campus-vcet-puttur-tech-talk-8beed551",
-   "source": "TechSnap",
-   "title": "Inauguration of GDG on Campus VCET Puttur & Tech Talk",
-   "link": "https://techsnap.in/events/inauguration-of-gdg-on-campus-vcet-puttur-tech-talk-8beed551",
-   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_fxpAGd4",
-   "posted": "2026-12-30T20:59:04.010Z",
-   "start": "2027-01-01T03:30:00.000Z",
-   "end": null,
-   "organizer": "GDG on Campus Vivekananda College of Engineering & Technology - Puttur, India",
-   "city": "",
-   "state": "",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "other"
-   ],
-   "fee": "",
-   "description": "We invite you to join us for the exciting launch of Google Developer Groups on Campus (GDG on Campus) at VCET Puttur. Our opening will feature a captivating tech session titled “Beyond the Code: How Real-World Products Are Built and Where You Fit In.” We're honored to welcome Tejaswi Marakini, Head of Engineering at Aumovio and an esteemed VCET alumnus, as our featured speaker. With a remarkable 16 years of experience in the IT sector, Tejaswi will guide us through the intriguing process of creating state-of-the-art technology solutions."
   },
   {
    "id": "techsnap:https://techsnap.in/events/espresso-100-day-dsa-challenge-8aed186e",
@@ -11152,28 +11284,6 @@
    "description": "E-Stratega challenges teams to examine business situations, identify the issues that matter most and develop recommendations that balance impact with feasibility. Rules Each team needs a team name, and a participant may join only one team. Members may be from the same or different institutions, any discipline, and a mix of first and second years. An institution may enter multiple teams. Teams cannot be changed after registration. Teams must participate in all three rounds to be eligible for prizes. Participants must follow all organizing committee instructions. Breaching eligibility or team requirements, misconduct, plagiarism, unoriginal work or any other violation may lead to disqualification. Decisions of the jury and organizing committee are final and binding. Consiglio may modify the event or its rules or cancel the event if necessary. Team/Individual Participation Team only Team Size Exactly 3 members, including the team leader Mode of Event Online"
   },
   {
-   "id": "unstop:1887875",
-   "source": "Unstop",
-   "title": "MergeX",
-   "link": "https://unstop.com/competitions/mergex-ethos-2027-iim-sambalpur-1887875",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d31566346a_download.png",
-   "posted": "2026-12-24T14:53:16.000Z",
-   "start": "2026-12-23T18:30:00.000Z",
-   "end": "2027-01-23T06:30:00.000Z",
-   "deadline": "2026-12-29T18:29:00.000Z",
-   "organizer": "Indian Institute of Management (IIM), Sambalpur",
-   "city": "",
-   "state": "",
-   "country": "",
-   "mode": "online",
-   "categories": [
-    "competition"
-   ],
-   "prize": "₹15,000",
-   "team": "2–3 members",
-   "description": "The Cross-Border M&A and Corporate Finance case study competition at BnB, IIM Sambalpur brings together strategic minds from MBA and undergraduate programs to step into the shoes of M&A advisers. Through Project ChemInd, teams will evaluate an Indian specialty chemicals company’s proposed acquisition of a German manufacturer, covering valuation, synergies, deal financing, FX risk, and post-merger integration, and make a clear recommendation to the Board. Guidelines: Eligibility: MBA students, Undergraduates Team: Inter-college team members are not allowed. Inter-specialization team members are allowed. Team Size: 2 to 3 members (A person can be associated with only one team) Number of rounds: 3 Mode: Completely Online via Unstop. Submission details: Round 1: Online Quiz (Start: 3 Jan 2027, 11:30 AM IST | End: 4 Jan 2027, 11:59 PM IST) Put your financial and technical knowledge to the test with a challenging quiz on financial accounting, corporate finance, valuation, M&A, international finance, and financial markets. Registered teams should complete the quiz in the stipulated time. Slot for the quiz (Round 1): (Start: 3 Jan 2027, 11:30 AM IST | End: 4 Jan 2027, 11:59 PM IST) Result…"
-  },
-  {
    "id": "unstop:1887703",
    "source": "Unstop",
    "title": "Integration Bee",
@@ -18425,28 +18535,6 @@
    "description": "HACKnSKY is a national-level 24-hour destination hackathon featuring a signature cable-car final, organised by DELTA — Data Oriented Thinkers’ Association, Department of Computer Science and Engineering (Data Science), Christ College of Engineering (Autonomous), Irinjalakuda, as a flagship event of DATARA ’27. Taking innovation beyond conventional boundaries, HACKnSKY brings together passionate student innovators for an extraordinary experience combining technology, creativity, collaboration and adventure. Event Highlights: ₹50,000 total prize pool Free registration National-level 24-hour destination hackathon 20 shortlisted teams and 40 innovators Exactly two members per team Two extraordinary destinations Signature cable-car final for the top 10 teams Food and accommodation provided Innovation Tracks: Artificial Intelligence & Data Science Sustainability & Climate Tech Healthcare & Wellbeing Smart Systems & Automation Open Innovation Participants must submit a proposed project idea under one of the innovation tracks for the initial shortlisting process. Final problem statements will be released on 20 January 2027. Event Format: Phase 1 — Application & Idea Screening Teams must s…"
   },
   {
-   "id": "unstop:1865419",
-   "source": "Unstop",
-   "title": "ARTHNITI ",
-   "link": "https://unstop.com/competitions/arthniti-ibs-hyderabad-1865419",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2165a36964f_",
-   "posted": "2026-12-15T15:31:55.000Z",
-   "start": "2026-12-14T18:30:00.000Z",
-   "end": "2027-01-08T11:00:00.000Z",
-   "deadline": "2027-01-06T06:29:32.000Z",
-   "organizer": "ICFAI Business School (IBS), Hyderabad",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "prize": "₹15,000",
-   "team": "2–3 members",
-   "description": "Arthniti is a finance-themed event organized by the Money Matters Club, the official finance club of ICFAI Business School (IBS) Hyderabad. Contested in teams of 2 to 3 members, the main competition tests participants’ financial acumen and strategic thinking across rounds inspired by the classical elements; covering accounting, banking, and finance in Round 1 (Prithvi, Jal, and Agni), a brand logo identification filler round, and corporate fund distribution in Round 2’s Budget Allocation Challenge (Akash). Laptop is Mandatory for the event. Rules and guidelines – Team Size: Main event rounds require teams of 2–3 members, while parallel fun games adjust to individual or 4-player formats. Participation: Active involvement is mandatory from all team members throughout the competition. Time Limits: All quiz answers, tasks, and budget sheets must be completed and submitted within the stipulated time. Fair Play: External assistance, prompting from other teams, and unfair practices are strictly prohibited. Turn-Taking: During the logo round, teams may only speak and share answers when permitted by the coordinators. Budget Rules: Round 2 fund allocations must total 100% on the provided sh…"
-  },
-  {
    "id": "unstop:1865648",
    "source": "Unstop",
    "title": "RAMP X Kaptaan - Business Strategy Competition",
@@ -19234,28 +19322,6 @@
    ],
    "fee": "",
    "description": "Join us for 'Opensource Bytes,' an exciting month-long journey into the world of open source! Starting on December 15th, 2026, we'll share a captivating poster every Tuesday at 8 PM. Dive into intriguing open-source facts, explore popular tools, and get insights into thriving communities. This is your chance to ignite your curiosity and discover how you can contribute. Get ready to unlock the potential of open source. See you online! Join WhatsApp Channel to get Open Source Bytes: https://whatsapp.com/channel/0029VbA1AWR2ER6qXU5jop1g"
-  },
-  {
-   "id": "unstop:1851396",
-   "source": "Unstop",
-   "title": "Stratagem 2026 - 27",
-   "link": "https://unstop.com/competitions/stratagem-2026-27-fore-school-of-management-new-delhi-1851396",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f08cfe63ab_whatsapp_image_2026-12-14_at_02_30_37.jpeg",
-   "posted": "2026-12-14T04:14:13.000Z",
-   "start": "2026-12-13T18:29:00.000Z",
-   "end": "2027-01-01T06:30:00.000Z",
-   "deadline": "2027-01-01T06:30:00.000Z",
-   "organizer": "FORE School of Management (FSM), New Delhi",
-   "city": "South Delhi",
-   "state": "Delhi",
-   "country": "India",
-   "mode": "offline",
-   "categories": [
-    "competition"
-   ],
-   "prize": "",
-   "team": "1–4 members",
-   "description": "Every office has its share of drama, unexpected twists, questionable decisions and the occasional genius idea. And if there’s one place that knows this better than anyone, it’s Dunder Mifflin! STRATAGEM 2026 - 27: The Office Edition brings the madness of the workplace sitcom into the exciting world of Public Relations, Branding and Marketing. Inspired by the iconic characters, hilarious situations and unforgettable moments of The Office, this edition challenges participants to think beyond the ordinary, decode brand identities and tackle challenges with creativity and strategy. From surviving the Scranton Survival Test to cracking The Office Investigation and battling it out for the Ultimate Dundie Showdown, get ready for three rounds of wit, teamwork and strategic thinking. Participant Journey: Welcome to Scranton Participants move through three rounds inspired by the world of The Office, with each stage testing a different aspect of their PR, Branding and Marketing knowledge, creativity and strategic thinking. Event Structure Round 1: Scranton Survival Test Objective: Assess participants’ foundational understanding of Public Relations, Marketing and Branding. Nature of Round: Te…"
   },
   {
    "id": "unstop:1861257",
@@ -23214,28 +23280,6 @@
    "prize": "",
    "team": "1–1 members",
    "description": "Shaastra, IIT Madras: Essential Skills for Career Success in the AI Era - Get Hired for How You Think Workshop About Shaastra Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back with a stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants. Most of them have qualified through rigorous selection procedures for research programmes and elite companies and can provide an overview of the topics from a career perspective as well. Stand out from the crowd in job applications by showcasing your certificate from Shaastra, IIT Madras! Gear up to be a champion in competitions by building strong fundamentals! Learn from the masters of the trade who have proved their mettle. About the Workshop Develop essential thinking capabilities for career success in the AI era. Explore First Principles Thinking, Systems Thinking and Creative Thinking through interactive activities, hands-on demonstrations, games and real-world challenges. Learn to question assumptions, solve complex problems, discover innovative solutions and use AI as a partner in thinking. Exper…"
-  },
-  {
-   "id": "unstop:1842576",
-   "source": "Unstop",
-   "title": "WEBATHON 3.0",
-   "link": "https://unstop.com/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576",
-   "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg",
-   "posted": "2026-12-06T12:25:29.000Z",
-   "start": "2026-12-04T18:30:00.000Z",
-   "end": "2027-01-21T12:30:00.000Z",
-   "deadline": "2026-12-18T18:29:00.000Z",
-   "organizer": "M.H. Saboo Siddik College Of Engineering",
-   "city": "Mumbai",
-   "state": "Maharashtra",
-   "country": "India",
-   "mode": "hybrid",
-   "categories": [
-    "hackathon"
-   ],
-   "prize": "₹50,000",
-   "team": "4–4 members",
-   "description": "WEBATHON 3.0 - National-Level Hackathon Identify real problems. Build practical solutions. Present your ideas to experts. Webathon 3.0 is a national-level hackathon organised by the ACM Student Chapter of M.H. Saboo Siddik College of Engineering, Mumbai, and sponsored by ACM India and others. Explore 66 real-world problem statements across 9 tracks, collaborate with your team, and compete for a total prize pool of ₹50,000. Problem statements will be released after registration. ELIGIBILITY AND TEAM COMPOSITION Open to undergraduate and diploma students. Teams must have exactly 4 members. Cross-college teams are permitted. Provide accurate academic and contact details during registration. COMPETITION PROCESS AND FORMAT Round 1 - Online Evaluation | 2 January 2027 Teams submit a presentation using the format that will be shared by the organisers. Teams may also demonstrate a prototype. Submissions will be assessed by the organising and evaluation panel. Shortlisting | 5 January 2027 Shortlisted teams will be notified using the email address and phone number provided during registration. Round 2 - Offline Grand Finale | 21 January 2027 Shortlisted teams present their solutions to the…"
   },
   {
    "id": "unstop:1845342",

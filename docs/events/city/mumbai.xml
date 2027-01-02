@@ -6,7 +6,7 @@
 <description>Upcoming events in Mumbai</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/mumbai.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 02 Jan 2027 00:15:26 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 07:14:03 GMT</lastBuildDate>
 <ttl>15</ttl>
 
 <item>
@@ -204,20 +204,6 @@
 <description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6ad94de425c68_hacknova27-20.jpg" alt="" style="max-width:100%;height:auto"><br>11 Dec 2026 – 7 Feb 2027 · Mumbai, Maharashtra · Hacknova&#39;27 2.0 is a hackathon organised by Bharati Vidyapeeth (Deemed to be University), listed on Unstop. Applications close on 10 Dec 2026.]]></description>
 <content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6ad94de425c68_hacknova27-20.jpg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 11 Dec 2026 – 7 Feb 2027</li><li><b>📍 Where:</b> Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Bharati Vidyapeeth (Deemed to be University)</li></ul><p>Hacknova&#39;27 2.0 is a hackathon organised by Bharati Vidyapeeth (Deemed to be University), listed on Unstop. Applications close on 10 Dec 2026.</p><p>Source: TechSnap · <a href="https://techsnap.in/hackathons/hacknova-27-2-0-15164151">View details and register</a></p>]]></content:encoded>
 <enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6ad94de425c68_hacknova27-20.jpg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6ad94de425c68_hacknova27-20.jpg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/banner/6ad94de425c68_hacknova27-20.jpg"/>
-</item>
-<item>
-<title>WEBATHON 3.0</title>
-<link>https://unstop.com/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576</link>
-<guid isPermaLink="false">unstop:1842576</guid>
-<pubDate>Sun, 06 Dec 2026 12:25:29 GMT</pubDate>
-<dc:creator><![CDATA[M.H. Saboo Siddik College Of Engineering]]></dc:creator>
-<category>Hackathons</category>
-<category>Mumbai</category>
-<category>Maharashtra</category>
-<category>Unstop</category>
-<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg" alt="" style="max-width:100%;height:auto"><br>5 Dec 2026 – 21 Jan 2027 · Mumbai, Maharashtra (online + in person) · WEBATHON 3.0 - National-Level Hackathon Identify real problems. Build practical solutions. Present your ideas to experts. Webathon 3.0 is a national-level hackathon organised by the ACM Student Chapter of M.H. Saboo Siddik College of Engineering, Mumbai, and sponsored by ACM India and others. Explo…]]></description>
-<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 5 Dec 2026 – 21 Jan 2027</li><li><b>📍 Where:</b> Mumbai, Maharashtra (online + in person)</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> M.H. Saboo Siddik College Of Engineering</li><li><b>⏳ Register by:</b> 18 Dec 2026</li><li><b>🏆 Prizes:</b> ₹50,000</li><li><b>👥 Team:</b> 4–4 members</li></ul><p>WEBATHON 3.0 - National-Level Hackathon Identify real problems. Build practical solutions. Present your ideas to experts. Webathon 3.0 is a national-level hackathon organised by the ACM Student Chapter of M.H. Saboo Siddik College of Engineering, Mumbai, and sponsored by ACM India and others. Explore 66 real-world problem statements across 9 tracks, collaborate with your team, and compete for a total prize pool of ₹50,000. Problem statements will be released after registration. ELIGIBILITY AND TEAM COMPOSITION Open to undergraduate and diploma students. Teams must have exactly 4 members. Cross-college teams are permitted. Provide accurate academic and contact details during registration. COMPETITION PROCESS AND FORMAT Round 1 - Online Evaluation | 2 January 2027 Teams submit a presentation using the format that will be shared by the organisers. Teams may also demonstrate a prototype. Submissions will be assessed by the organising and evaluation panel. Shortlisting | 5 January 2027 Shortlisted teams will be notified using the email address and phone number provided during registration. Round 2 - Offline Grand Finale | 21 January 2027 Shortlisted teams present their solutions to the…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576">View details and register</a></p>]]></content:encoded>
-<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg"/>
 </item>
 <item>
 <title>Realms 2.0 – National XR Hackathon</title>
