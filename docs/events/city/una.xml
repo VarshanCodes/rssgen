@@ -6,9 +6,23 @@
 <description>Upcoming events in Una</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/una.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 02 Jan 2027 07:14:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:39:12 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>REEL-O-THON</title>
+<link>https://unstop.com/competitions/reel-o-thon-meraki-2027-indian-institute-of-information-technology-iiit-una-1910634</link>
+<guid isPermaLink="false">unstop:1910634</guid>
+<pubDate>Sat, 02 Jan 2027 07:13:48 GMT</pubDate>
+<dc:creator><![CDATA[Indian Institute of Information Technology (IIIT), Una]]></dc:creator>
+<category>Competitions</category>
+<category>Una</category>
+<category>Himachal Pradesh</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b37d720b0851_meraki_logo_1.png" alt="" style="max-width:100%;height:auto"><br>1 Jan 2027 – 31 Jan 2027 · Una, Himachal Pradesh · REEL-O-THON is an inter-college short-form video-making competition that provides a platform for aspiring filmmakers and content creators to showcase their creativity and storytelling skills. Participants will create engaging reels based on themes announced by the organising committee. Competition…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b37d720b0851_meraki_logo_1.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 1 Jan 2027 – 31 Jan 2027</li><li><b>📍 Where:</b> Una, Himachal Pradesh</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Indian Institute of Information Technology (IIIT), Una</li><li><b>⏳ Register by:</b> 31 Jan 2027</li><li><b>👥 Team:</b> 1–3 members</li></ul><p>REEL-O-THON is an inter-college short-form video-making competition that provides a platform for aspiring filmmakers and content creators to showcase their creativity and storytelling skills. Participants will create engaging reels based on themes announced by the organising committee. Competition Format Round 1 – Qualifier Round Teams create and submit a reel based on the announced theme within the given deadline. Entries will be evaluated by the judging panel. The top 10 teams will qualify for the final round. Round 2 – Final Round Finalist teams will create a new reel based on a fresh theme. Entries must be submitted within the specified deadline. The judging panel will evaluate the final submissions and declare the top three winners. Eligibility &amp; Team Formation Open to students from recognised colleges and institutions. Each team can have a maximum of 3 members. Judging Criteria Submissions will be evaluated based on: Implementation: Execution of the assigned theme. Cinematography: Camera work, framing, lighting, and visual presentation. Editing: Transitions, pacing, colour grading, and sound synchronisation. Originality: Creativity and uniqueness of the concept. Storytelling…</p><p>Source: Unstop · <a href="https://unstop.com/competitions/reel-o-thon-meraki-2027-indian-institute-of-information-technology-iiit-una-1910634">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b37d720b0851_meraki_logo_1.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b37d720b0851_meraki_logo_1.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b37d720b0851_meraki_logo_1.png"/>
+</item>
 <item>
 <title>Robo Drive</title>
 <link>https://unstop.com/competitions/robo-drive-meraki-2027-indian-institute-of-information-technology-iiit-una-1906285</link>

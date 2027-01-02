@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Hackathons &amp; Events in Tezpur</title>
+<link>https://varshancodes.github.io/rssgen/events/</link>
+<description>Upcoming events in Tezpur</description>
+<atom:link href="https://varshancodes.github.io/rssgen/events/city/tezpur.xml" rel="self" type="application/rss+xml"/>
+<generator>rssgen</generator>
+<lastBuildDate>Sat, 02 Jan 2027 16:39:12 GMT</lastBuildDate>
+<ttl>15</ttl>
+
+<item>
+<title>HackXetra | TechXetra 2027 x Tezpur University</title>
+<link>https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309</link>
+<guid isPermaLink="false">unstop:1911309</guid>
+<pubDate>Sat, 02 Jan 2027 08:57:15 GMT</pubDate>
+<dc:creator><![CDATA[Tezpur University]]></dc:creator>
+<category>Competitions</category>
+<category>Tezpur</category>
+<category>Assam</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b387cf2cacc5_logo_color.png" alt="" style="max-width:100%;height:auto"><br>2 Jan 2027 – 28 Jan 2027 · Tezpur, Assam · HackXetra 2027 is a 48-hour product development sprint held under TechXetra, the annual technical festival of Tezpur University. Teams choose a real-world problem statement and build a working product. There are no slide presentations: teams are judged on a live product demonstration. Competition F…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b387cf2cacc5_logo_color.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 2 Jan 2027 – 28 Jan 2027</li><li><b>📍 Where:</b> Tezpur, Assam</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Tezpur University</li><li><b>⏳ Register by:</b> 28 Jan 2027</li><li><b>👥 Team:</b> 2–5 members</li></ul><p>HackXetra 2027 is a 48-hour product development sprint held under TechXetra, the annual technical festival of Tezpur University. Teams choose a real-world problem statement and build a working product. There are no slide presentations: teams are judged on a live product demonstration. Competition Format Phase 1: Build After the opening session and briefing, teams choose a problem statement and design, build and test their product, pushing code to GitHub as they progress. Phase 2: Submission and Live Demo Every team submits its code and demonstrates the product live to the judges. There is no shortlisting round. Event Details Duration: 48 hours Starts On: 29 January 2027 Ends On: 31 January 2027 Total Prize Pool: 600 USD Themes AI &amp; Automation: Agents, copilots and workflow automation. Cloud &amp; Domain: Cloud-native tools, infrastructure and domain-specific platforms. Agentic Workflow: Multi-step autonomous agents, task orchestration and AI-driven pipelines. Sustainability: Carbon emission control, cost and energy efficiency, resource and waste management. Eligibility Open to participants under 26 years of age. Teams must consist of 2–5 members. Open to undergraduate, postgraduate, a…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b387cf2cacc5_logo_color.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b387cf2cacc5_logo_color.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b387cf2cacc5_logo_color.png"/>
+</item>
+</channel>
+</rss>

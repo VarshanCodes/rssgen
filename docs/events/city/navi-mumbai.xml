@@ -6,9 +6,23 @@
 <description>Upcoming events in Navi Mumbai</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/navi-mumbai.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 02 Jan 2027 07:14:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:39:12 GMT</lastBuildDate>
 <ttl>15</ttl>
 
+<item>
+<title>Hack With Mumbai 4.0</title>
+<link>https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868</link>
+<guid isPermaLink="false">unstop:1889868</guid>
+<pubDate>Sat, 02 Jan 2027 07:26:38 GMT</pubDate>
+<dc:creator><![CDATA[Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai]]></dc:creator>
+<category>Competitions</category>
+<category>Navi Mumbai</category>
+<category>Maharashtra</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb5efd488c_hwm_logo.png" alt="" style="max-width:100%;height:auto"><br>25 Dec 2026 – 15 Feb 2027 · Navi Mumbai, Maharashtra · 36 Hours. Limitless Innovation. Real-World Impact. Get ready to turn your ideas into impactful solutions at HackWithMumbai 4.0, a 36-hour national-level innovation hackathon bringing together passionate innovators, developers, designers, problem-solvers and aspiring entrepreneurs. Organised by Bhar…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb5efd488c_hwm_logo.png" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 25 Dec 2026 – 15 Feb 2027</li><li><b>📍 Where:</b> Navi Mumbai, Maharashtra</li><li><b>🏷️ Category:</b> Competitions</li><li><b>🏢 Organizer:</b> Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai</li><li><b>⏳ Register by:</b> 15 Feb 2027</li><li><b>👥 Team:</b> 2–4 members</li></ul><p>36 Hours. Limitless Innovation. Real-World Impact. Get ready to turn your ideas into impactful solutions at HackWithMumbai 4.0, a 36-hour national-level innovation hackathon bringing together passionate innovators, developers, designers, problem-solvers and aspiring entrepreneurs. Organised by Bharati Vidyapeeth (Deemed to be University), Department of Engineering and Technology, Navi Mumbai, in association with HackWithIndia – BVUDET Student Chapter, HackWithMumbai 4.0 is an opportunity to collaborate, experiment with emerging technologies and build solutions to real-world challenges. Whether you are passionate about technology, innovation, entrepreneurship or problem-solving, this is your platform to transform ideas into working prototypes. Event Details Event: HackWithMumbai 4.0 Dates: 27–28 February 2027 Duration: 36 Continuous Hours Mode: Offline – On Campus Venue: Bharati Vidyapeeth (Deemed to be University), Department of Engineering and Technology, Navi Mumbai Organised By: Department of Engineering and Technology, Bharati Vidyapeeth (Deemed to be University) In Association With: HackWithIndia – BVUDET Student Chapter Registration Opens: 25 December 2026 Registration Deadl…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb5efd488c_hwm_logo.png" length="0" type="image/png"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb5efd488c_hwm_logo.png" medium="image" type="image/png"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb5efd488c_hwm_logo.png"/>
+</item>
 <item>
 <title>DataDecoded - Data Engineering Workshop</title>
 <link>https://unstop.com/workshops-webinars/datadecoded-data-engineering-workshop-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1889419</link>

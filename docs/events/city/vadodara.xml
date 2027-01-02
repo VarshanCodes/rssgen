@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>No upcoming events right now</title>
+<title>Hackathons &amp; Events in Vadodara</title>
 <link>https://varshancodes.github.io/rssgen/events/</link>
-<description>This feed fills again when new events are listed</description>
+<description>Upcoming events in Vadodara</description>
 <atom:link href="https://varshancodes.github.io/rssgen/events/city/vadodara.xml" rel="self" type="application/rss+xml"/>
 <generator>rssgen</generator>
-<lastBuildDate>Sat, 02 Jan 2027 07:14:03 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:39:12 GMT</lastBuildDate>
 <ttl>15</ttl>
 
-
+<item>
+<title>PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool</title>
+<link>https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958</link>
+<guid isPermaLink="false">unstop:1906958</guid>
+<pubDate>Sat, 02 Jan 2027 08:51:14 GMT</pubDate>
+<dc:creator><![CDATA[Parul University]]></dc:creator>
+<category>Hackathons</category>
+<category>Vadodara</category>
+<category>Gujarat</category>
+<category>Unstop</category>
+<description><![CDATA[<img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35f1a5e3117_whatsapp_image_2026-12-31_at_11_34_43_am.jpeg" alt="" style="max-width:100%;height:auto"><br>1 Jan 2027 – 26 Feb 2027 · Vadodara, Gujarat · 30 Hours to Build Something That Matters A delayed diagnosis. A fraudulent UPI request. A crop disease spotted too late. A campus bus you cannot track. These are real problems, and your next line of code could help solve one of them. Parul University is proud to announce PU Code Hackathon 4.0. Even…]]></description>
+<content:encoded><![CDATA[<p><img src="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35f1a5e3117_whatsapp_image_2026-12-31_at_11_34_43_am.jpeg" alt="" style="max-width:100%;height:auto"></p><ul><li><b>📅 When:</b> 1 Jan 2027 – 26 Feb 2027</li><li><b>📍 Where:</b> Vadodara, Gujarat</li><li><b>🏷️ Category:</b> Hackathons</li><li><b>🏢 Organizer:</b> Parul University</li><li><b>⏳ Register by:</b> 25 Jan 2027</li><li><b>🏆 Prizes:</b> ₹3,00,000</li><li><b>👥 Team:</b> 1–4 members</li></ul><p>30 Hours to Build Something That Matters A delayed diagnosis. A fraudulent UPI request. A crop disease spotted too late. A campus bus you cannot track. These are real problems, and your next line of code could help solve one of them. Parul University is proud to announce PU Code Hackathon 4.0. Event Details Dates: 26–27 February 2027 Duration: 30 hours Venue: Parul University, Vadodara Prize Pool: ₹3 Lakh Last Date to Register and Submit PPT: 25 January 2027 About the Hackathon Participating teams will take on real-world problem statements across five innovation tracks and develop technology-driven solutions. The goal is to go beyond the conventional coding project: understand a genuine need, design a practical response and build it. The Five Tracks Track 1: Swasthya &amp; Sustainable Bharat Build for earlier detection, preventive care and stronger public health. Track 2: Emerging Tech, Digital Ecosystems &amp; Rural Transformation Use AI and digital technology to make services more accessible, payments safer and agriculture stronger. Track 3: Future Mobility, Clean Energy &amp; Net-Zero Infrastructure Design cleaner transport, smarter energy use and more resilient cities. Track 4: Atmanirbha…</p><p>Source: Unstop · <a href="https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958">View details and register</a></p>]]></content:encoded>
+<enclosure url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35f1a5e3117_whatsapp_image_2026-12-31_at_11_34_43_am.jpeg" length="0" type="image/jpeg"/><media:content url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35f1a5e3117_whatsapp_image_2026-12-31_at_11_34_43_am.jpeg" medium="image" type="image/jpeg"/><media:thumbnail url="https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35f1a5e3117_whatsapp_image_2026-12-31_at_11_34_43_am.jpeg"/>
+</item>
 </channel>
 </rss>
